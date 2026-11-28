@@ -318,8 +318,7 @@ https://stream.cinimo.ir/st/IRIB3.ir
 #EXTINF:-1 tvg-id="PersianaFight.fr" group-title="ایران • ورزش",Persiana Fight
 https://stream.cinimo.ir/st/PersianaFight.fr
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/f/f5/Iribvarzesh2022.png/960px-Iribvarzesh2022.png" tvg-id="VarzeshTV.ir" group-title="ایران • ورزش",Varzesh TV
-#EXTVLCOPT:http-referrer=https://www.parsatv.com/
-https://cp11.adabmedia.com/hls2/varzeshtest.m3u8
+https://stream.cinimo.ir/st/VarzeshTV.ir
 #EXTINF:-1 tvg-id="ClassicTV.ir" group-title="ایران • کلاسیک",Classic TV
 https://stream.cinimo.ir/st/ClassicTV.ir
 #EXTINF:-1 tvg-logo="https://i.imgur.com/25BhuOf.png" tvg-id="GEMClassic.tr" group-title="ایران • کلاسیک",GEM Classic
