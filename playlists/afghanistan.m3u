@@ -19,6 +19,8 @@ https://live.relentlessinnovations.net:1936/afghannobeltv/afghannobeltv/playlist
 https://dunyanhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/cK2eWUZ.png" tvg-id="HewadTV.af" group-title="افغانستان • عمومی",Hewad TV
 http://51.210.199.58/hls/stream.m3u8
+#EXTINF:-1 tvg-logo="https://maawj.tv/wp-content/uploads/2025/03/favicon.png" tvg-id="MaawjTV.af" group-title="افغانستان • عمومی",Maawj TV
+https://maawjhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/t9wYYY9.png" tvg-id="PayameAfghanTV.us" group-title="افغانستان • عمومی",Payam-e-Afghan TV
 #EXTVLCOPT:http-referrer=https://www.parsatv.com/
 https://g5nl6xx5lpq6-hls-live.5centscdn.com/live1234/2621b29e501b445fabf227b086123b70.sdp/playlist.m3u8
