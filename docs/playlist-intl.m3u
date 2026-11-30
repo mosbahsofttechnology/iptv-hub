@@ -12,7 +12,7 @@ https://api.polpeisa.arianadevs.com/st/IranInternational.uk
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ixgcgZY.png" tvg-id="IraneFardaTV.uk" group-title="ایران • خبری",IraneFarda TV
 https://api.polpeisa.arianadevs.com/st/IraneFardaTV.uk
 #EXTINF:-1 tvg-logo="https://i.imgur.com/8tzsC9h.png" tvg-id="IRINN.ir" group-title="ایران • خبری",IRINN
-https://ncdn.telewebion.ir/irinn/live/playlist.m3u8
+https://api.polpeisa.arianadevs.com/st/IRINN.ir
 #EXTINF:-1 tvg-logo="https://i.imgur.com/8tzsC9h.png" tvg-id="IRINN2.ir" group-title="ایران • خبری",IRINN 2
 https://api.polpeisa.arianadevs.com/st/IRINN2.ir
 #EXTINF:-1 tvg-logo="https://i.imgur.com/XEMsM7w.png" tvg-id="MihanTV.ir" group-title="ایران • خبری",Mihan TV
@@ -227,6 +227,8 @@ https://api.polpeisa.arianadevs.com/st/GoldStar.ir
 https://api.polpeisa.arianadevs.com/st/GrandCinema.tr
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b9/IFILM.png" tvg-id="iFilmPersian.ir" group-title="ایران • فیلم",iFilm Persian
 https://api.polpeisa.arianadevs.com/st/iFilmPersian.ir
+#EXTINF:-1 tvg-id="MetaFilmTV.ir" group-title="ایران • فیلم",Meta Film TV
+https://api.polpeisa.arianadevs.com/st/MetaFilmTV.ir
 #EXTINF:-1 tvg-id="NewFlix.ir" group-title="ایران • فیلم",NewFlix
 https://api.polpeisa.arianadevs.com/st/NewFlix.ir
 #EXTINF:-1 tvg-logo="https://i.imgur.com/hgIro9r.png" tvg-id="PersianaCinema.fr" group-title="ایران • فیلم",Persiana Cinema
@@ -265,12 +267,12 @@ https://api.polpeisa.arianadevs.com/st/IranJewishTV.ir
 https://api.polpeisa.arianadevs.com/st/KalemehTV.uk
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Ig0SPev.png" tvg-id="MohabatTV.ir" group-title="ایران • مذهبی",Mohabat TV (Iran)
 https://api.polpeisa.arianadevs.com/st/MohabatTV.ir
+#EXTINF:-1 tvg-logo="https://i.imgur.com/o2Ww77N.png" tvg-id="PayvandTV.ir" group-title="ایران • مذهبی",Payvand TV (Iran)
+https://api.polpeisa.arianadevs.com/st/PayvandTV.ir
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/d/df/Quarntvlogo.png" tvg-id="QuranTV.ir" group-title="ایران • مذهبی",Quran TV (Iran)
 https://api.polpeisa.arianadevs.com/st/QuranTV.ir
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Jh5ADee.png" tvg-id="RasoulallahTv.ir" group-title="ایران • مذهبی",RasoulallahTv
-https://api.polpeisa.arianadevs.com/st/RasoulallahTv.ir
-#EXTINF:-1 tvg-logo="https://i.imgur.com/BT7EtfB.png" tvg-id="WiseHumanTv.ir" group-title="ایران • مذهبی",WiseHumanTv
-https://api.polpeisa.arianadevs.com/st/WiseHumanTv.ir
+https://avr.host247.net/live/rasoulallahtv/playlist.m3u8
 #EXTINF:-1 tvg-id="EPlanetTV.ir" group-title="ایران • مستند",EPlanet TV
 https://api.polpeisa.arianadevs.com/st/EPlanetTV.ir
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ENvOMDQ.png" tvg-id="GEMNature.tr" group-title="ایران • مستند",GEM Nature
@@ -301,6 +303,8 @@ https://api.polpeisa.arianadevs.com/st/PersianaFolk.fr
 https://api.polpeisa.arianadevs.com/st/PersianaVibe.fr
 #EXTINF:-1 tvg-logo="https://i.imgur.com/a1zuW2C.png" tvg-id="RJTV.us" group-title="ایران • موسیقی",RJTV
 https://api.polpeisa.arianadevs.com/st/RJTV.us
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Wu8MBb7.png" tvg-id="T2TV.ir" group-title="ایران • موسیقی",T2 TV
+https://t2hls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/7FQxaII.png" tvg-id="GEMFit.tr" group-title="ایران • ورزش",GEM Fit
 https://api.polpeisa.arianadevs.com/st/GEMFit.tr
 #EXTINF:-1 tvg-logo="https://www.gemgroup.tv/assets/images/channels/icon_34.png" tvg-id="GEMSport.tr" group-title="ایران • ورزش",GEM Sport
