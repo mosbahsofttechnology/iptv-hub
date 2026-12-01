@@ -29,8 +29,6 @@ https://api.polpeisa.arianadevs.com/st/GEMLife.tr
 https://api.polpeisa.arianadevs.com/st/247BoxTV.ir
 #EXTINF:-1 tvg-logo="https://i.imgur.com/PexhKwp.png" tvg-id="4UTV.tr" group-title="ایران • سرگرمی",4U TV
 https://api.polpeisa.arianadevs.com/st/4UTV.tr
-#EXTINF:-1 tvg-id="FX1.ir" group-title="ایران • سرگرمی",FX 1
-https://api.polpeisa.arianadevs.com/st/FX1.ir
 #EXTINF:-1 tvg-id="FX2.ir" group-title="ایران • سرگرمی",FX 2
 https://api.polpeisa.arianadevs.com/st/FX2.ir
 #EXTINF:-1 tvg-logo="https://www.gemgroup.tv/assets/images/channels/icon_8.png" tvg-id="GEMEntertainment.tr" group-title="ایران • سرگرمی",GEM Entertainment
@@ -271,8 +269,6 @@ https://api.polpeisa.arianadevs.com/st/MohabatTV.ir
 https://api.polpeisa.arianadevs.com/st/PayvandTV.ir
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/d/df/Quarntvlogo.png" tvg-id="QuranTV.ir" group-title="ایران • مذهبی",Quran TV (Iran)
 https://api.polpeisa.arianadevs.com/st/QuranTV.ir
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Jh5ADee.png" tvg-id="RasoulallahTv.ir" group-title="ایران • مذهبی",RasoulallahTv
-https://avr.host247.net/live/rasoulallahtv/playlist.m3u8
 #EXTINF:-1 tvg-id="EPlanetTV.ir" group-title="ایران • مستند",EPlanet TV
 https://api.polpeisa.arianadevs.com/st/EPlanetTV.ir
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ENvOMDQ.png" tvg-id="GEMNature.tr" group-title="ایران • مستند",GEM Nature
@@ -304,7 +300,7 @@ https://api.polpeisa.arianadevs.com/st/PersianaVibe.fr
 #EXTINF:-1 tvg-logo="https://i.imgur.com/a1zuW2C.png" tvg-id="RJTV.us" group-title="ایران • موسیقی",RJTV
 https://api.polpeisa.arianadevs.com/st/RJTV.us
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Wu8MBb7.png" tvg-id="T2TV.ir" group-title="ایران • موسیقی",T2 TV
-https://t2hls.wns.live/hls/stream.m3u8
+https://api.polpeisa.arianadevs.com/st/T2TV.ir
 #EXTINF:-1 tvg-logo="https://i.imgur.com/7FQxaII.png" tvg-id="GEMFit.tr" group-title="ایران • ورزش",GEM Fit
 https://api.polpeisa.arianadevs.com/st/GEMFit.tr
 #EXTINF:-1 tvg-logo="https://www.gemgroup.tv/assets/images/channels/icon_34.png" tvg-id="GEMSport.tr" group-title="ایران • ورزش",GEM Sport
