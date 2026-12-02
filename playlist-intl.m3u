@@ -29,6 +29,8 @@ https://api.polpeisa.arianadevs.com/st/GEMLife.tr
 https://api.polpeisa.arianadevs.com/st/247BoxTV.ir
 #EXTINF:-1 tvg-logo="https://i.imgur.com/PexhKwp.png" tvg-id="4UTV.tr" group-title="ایران • سرگرمی",4U TV
 https://api.polpeisa.arianadevs.com/st/4UTV.tr
+#EXTINF:-1 tvg-id="FX1.ir" group-title="ایران • سرگرمی",FX 1
+https://api.polpeisa.arianadevs.com/st/FX1.ir
 #EXTINF:-1 tvg-id="FX2.ir" group-title="ایران • سرگرمی",FX 2
 https://api.polpeisa.arianadevs.com/st/FX2.ir
 #EXTINF:-1 tvg-logo="https://www.gemgroup.tv/assets/images/channels/icon_8.png" tvg-id="GEMEntertainment.tr" group-title="ایران • سرگرمی",GEM Entertainment
@@ -43,8 +45,6 @@ https://api.polpeisa.arianadevs.com/st/Manoto.uk
 https://api.polpeisa.arianadevs.com/st/NamayeshTV.ir
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Nasim_TV_logo.svg/960px-Nasim_TV_logo.svg.png" tvg-id="Nasim.ir" group-title="ایران • سرگرمی",Nasim
 https://api.polpeisa.arianadevs.com/st/Nasim.ir
-#EXTINF:-1 tvg-logo="https://i.imgur.com/CeMf68L.png" tvg-id="OmideIranTV.us" group-title="ایران • سرگرمی",Omid e Iran TV
-https://api.polpeisa.arianadevs.com/st/OmideIranTV.us
 #EXTINF:-1 tvg-logo="https://i.imgur.com/MGMhUDx.png" tvg-id="OXIRTV.ir" group-title="ایران • سرگرمی",OXIR TV
 https://api.polpeisa.arianadevs.com/st/OXIRTV.ir
 #EXTINF:-1 tvg-id="PersianaReality.fr" group-title="ایران • سرگرمی",Persiana Reality
@@ -147,8 +147,6 @@ https://api.polpeisa.arianadevs.com/st/MahabadTV.ir
 https://api.polpeisa.arianadevs.com/st/NoorTV.ir
 #EXTINF:-1 tvg-logo="https://i.imgur.com/RQ5DzEE.png" tvg-id="ParsTV.us" group-title="ایران • عمومی",Pars TV
 https://api.polpeisa.arianadevs.com/st/ParsTV.us
-#EXTINF:-1 tvg-logo="https://i.imgur.com/50JzsmH.png" tvg-id="PBCTapeshTV.us" group-title="ایران • عمومی",PBC Tapesh TV
-https://api.polpeisa.arianadevs.com/st/PBCTapeshTV.us
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/QazvinTV.svg/960px-QazvinTV.svg.png" tvg-id="QazvinTV.ir" group-title="ایران • عمومی",Qazvin TV
 https://api.polpeisa.arianadevs.com/st/QazvinTV.ir
 #EXTINF:-1 tvg-logo="https://static.telewebion.com/channelsLogo/85f466a7-7d17-4ce8-bee6-13da4ff5deb1/default" tvg-id="RazaviTV.ir" group-title="ایران • عمومی",Razavi TV
@@ -269,6 +267,8 @@ https://api.polpeisa.arianadevs.com/st/MohabatTV.ir
 https://api.polpeisa.arianadevs.com/st/PayvandTV.ir
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/d/df/Quarntvlogo.png" tvg-id="QuranTV.ir" group-title="ایران • مذهبی",Quran TV (Iran)
 https://api.polpeisa.arianadevs.com/st/QuranTV.ir
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Jh5ADee.png" tvg-id="RasoulallahTv.ir" group-title="ایران • مذهبی",RasoulallahTv
+https://avr.host247.net/live/rasoulallahtv/playlist.m3u8
 #EXTINF:-1 tvg-id="EPlanetTV.ir" group-title="ایران • مستند",EPlanet TV
 https://api.polpeisa.arianadevs.com/st/EPlanetTV.ir
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ENvOMDQ.png" tvg-id="GEMNature.tr" group-title="ایران • مستند",GEM Nature
