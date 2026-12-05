@@ -282,6 +282,8 @@ https://uni6rtmp.tulix.tv/ucur1/Payvand/playlist.m3u8
 https://ncdn.telewebion.ir/quran/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Jh5ADee.png" tvg-id="RasoulallahTv.ir" group-title="ایران • مذهبی",RasoulallahTv
 https://avr.host247.net/live/rasoulallahtv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/BT7EtfB.png" tvg-id="WiseHumanTv.ir" group-title="ایران • مذهبی",WiseHumanTv
+https://avr.host247.net/live/WiseHumanTv/playlist.m3u8
 #EXTINF:-1 tvg-id="EPlanetTV.ir" group-title="ایران • مستند",EPlanet TV
 https://eplhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ENvOMDQ.png" tvg-id="GEMNature.tr" group-title="ایران • مستند",GEM Nature
@@ -399,3 +401,5 @@ https://eslahtvhls.wns.live/hls/stream.m3u8
 https://afghantv.app/hls4/imantv/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/yj8RNnG.png" tvg-id="AMC.af" group-title="افغانستان • موسیقی",AMC
 https://amchls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2MDjU7x.png" tvg-id="KayhanTV.af" group-title="افغانستان • موسیقی",Kayhan TV
+https://playout395.livestreamingcdn.com/live/Stream1/playlist.m3u8
