@@ -268,13 +268,11 @@ https://stream.cinimo.ir/st/KalemehTV.uk
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Ig0SPev.png" tvg-id="MohabatTV.ir" group-title="ایران • مذهبی",Mohabat TV (Iran)
 https://stream.cinimo.ir/st/MohabatTV.ir
 #EXTINF:-1 tvg-logo="https://i.imgur.com/o2Ww77N.png" tvg-id="PayvandTV.ir" group-title="ایران • مذهبی",Payvand TV (Iran)
-https://uni6rtmp.tulix.tv/ucur1/Payvand/playlist.m3u8
+https://stream.cinimo.ir/st/PayvandTV.ir
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/d/df/Quarntvlogo.png" tvg-id="QuranTV.ir" group-title="ایران • مذهبی",Quran TV (Iran)
 https://stream.cinimo.ir/st/QuranTV.ir
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Jh5ADee.png" tvg-id="RasoulallahTv.ir" group-title="ایران • مذهبی",RasoulallahTv
 https://avr.host247.net/live/rasoulallahtv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/BT7EtfB.png" tvg-id="WiseHumanTv.ir" group-title="ایران • مذهبی",WiseHumanTv
-https://avr.host247.net/live/WiseHumanTv/playlist.m3u8
 #EXTINF:-1 tvg-id="EPlanetTV.ir" group-title="ایران • مستند",EPlanet TV
 https://stream.cinimo.ir/st/EPlanetTV.ir
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ENvOMDQ.png" tvg-id="GEMNature.tr" group-title="ایران • مستند",GEM Nature
@@ -316,7 +314,8 @@ https://stream.cinimo.ir/st/IRIB3.ir
 #EXTINF:-1 tvg-id="PersianaFight.fr" group-title="ایران • ورزش",Persiana Fight
 https://stream.cinimo.ir/st/PersianaFight.fr
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/f/f5/Iribvarzesh2022.png/960px-Iribvarzesh2022.png" tvg-id="VarzeshTV.ir" group-title="ایران • ورزش",Varzesh TV
-https://stream.cinimo.ir/st/VarzeshTV.ir
+#EXTVLCOPT:http-referrer=https://www.parsatv.com/
+https://cp11.adabmedia.com/hls2/varzeshtest.m3u8
 #EXTINF:-1 tvg-id="ClassicTV.ir" group-title="ایران • کلاسیک",Classic TV
 https://stream.cinimo.ir/st/ClassicTV.ir
 #EXTINF:-1 tvg-logo="https://i.imgur.com/25BhuOf.png" tvg-id="GEMClassic.tr" group-title="ایران • کلاسیک",GEM Classic
@@ -340,7 +339,7 @@ https://stream.cinimo.ir/st/PersianaJunior.fr
 #EXTINF:-1 tvg-id="PersianaTeen.fr" group-title="ایران • کودکان",Persiana Teen
 https://stream.cinimo.ir/st/PersianaTeen.fr
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/5/5a/POOYA_tv_2.png" tvg-id="PooyaTV.ir" group-title="ایران • کودکان",Pooya TV
-https://tgn.bozztv.com/eshgtv-dvrfl05/gin-iribpooya/tracks-v1a1/mono.m3u8
+https://stream.cinimo.ir/st/PooyaTV.ir
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/5/5a/POOYA_tv_2.png" tvg-id="PooyaTVPlus.ir" group-title="ایران • کودکان",Pooya TV Plus
 https://stream.cinimo.ir/st/PooyaTVPlus.ir
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Lsy31iZ.jpeg" tvg-id="ShamsTV.af" group-title="افغانستان • آموزش",Shams TV (Afghanistan)
@@ -350,7 +349,7 @@ https://stream.cinimo.ir/st/AfghanistanInternational.uk
 #EXTINF:-1 tvg-logo="https://i.imgur.com/KXdvPum.png" tvg-id="AmuTV.us" group-title="افغانستان • خبری",Amu TV
 https://stream.cinimo.ir/st/AmuTV.us
 #EXTINF:-1 tvg-logo="https://i.imgur.com/oxaHaTq.png" tvg-id="TOLOnews.af" group-title="افغانستان • خبری",TOLOnews
-https://tgn.bozztv.com/eshgtv-dvrfl05/gin-tolonews/index.m3u8
+https://stream.cinimo.ir/st/TOLOnews.af
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/5/5b/Lemar_logo_2016.png" tvg-id="LemarTV.af" group-title="افغانستان • سرگرمی",Lemar TV
 https://stream.cinimo.ir/st/LemarTV.af
 #EXTINF:-1 tvg-id="1TV.af" group-title="افغانستان • عمومی",1TV Afghanistan
@@ -376,7 +375,7 @@ https://stream.cinimo.ir/st/SohailTV.ca
 #EXTINF:-1 tvg-logo="https://i.imgur.com/edGyj5H.png" tvg-id="TamadonTV.af" group-title="افغانستان • عمومی",Tamadon TV
 https://stream.cinimo.ir/st/TamadonTV.af
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/c/ca/TOLO_TV_logo_2016.png" tvg-id="ToloTV.af" group-title="افغانستان • عمومی",Tolo TV
-https://tgn.bozztv.com/eshgtv-dvrfl05/gin-tolohd/tracks-v1a1/mono.m3u8
+https://stream.cinimo.ir/st/ToloTV.af
 #EXTINF:-1 tvg-logo="https://i.ibb.co/zfdbVSm/logo-1.png" tvg-id="AfghanNobelMovies.ca" group-title="افغانستان • فیلم",Afghan Nobel Movies
 https://stream.cinimo.ir/st/AfghanNobelMovies.ca
 #EXTINF:-1 tvg-logo="https://i.imgur.com/FkyueH6.png" tvg-id="MaahTV.my" group-title="افغانستان • فیلم",Maah TV
@@ -387,7 +386,5 @@ https://stream.cinimo.ir/st/ABNAfghanistan.us
 https://stream.cinimo.ir/st/EslahTV.af
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Vo6cEYi.png" tvg-id="ImanTV.us" group-title="افغانستان • مذهبی",Iman TV
 https://stream.cinimo.ir/st/ImanTV.us
-#EXTINF:-1 tvg-logo="https://i.imgur.com/yj8RNnG.png" tvg-id="AMC.af" group-title="افغانستان • موسیقی",AMC (Afghanistan)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/yj8RNnG.png" tvg-id="AMC.af" group-title="افغانستان • موسیقی",AMC
 https://stream.cinimo.ir/st/AMC.af
-#EXTINF:-1 tvg-logo="https://i.imgur.com/2MDjU7x.png" tvg-id="KayhanTV.af" group-title="افغانستان • موسیقی",Kayhan TV
-https://stream.cinimo.ir/st/KayhanTV.af
