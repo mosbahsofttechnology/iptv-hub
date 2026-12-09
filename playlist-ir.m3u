@@ -345,8 +345,6 @@ https://stream.cinimo.ir/st/AfghanistanInternational.uk
 https://stream.cinimo.ir/st/AmuTV.us
 #EXTINF:-1 tvg-logo="https://i.imgur.com/oxaHaTq.png" tvg-id="TOLOnews.af" group-title="افغانستان • خبری",TOLOnews
 https://stream.cinimo.ir/st/TOLOnews.af
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/5/5b/Lemar_logo_2016.png" tvg-id="LemarTV.af" group-title="افغانستان • سرگرمی",Lemar TV
-https://stream.cinimo.ir/st/LemarTV.af
 #EXTINF:-1 tvg-id="1TV.af" group-title="افغانستان • عمومی",1TV Afghanistan
 https://stream.cinimo.ir/st/1TV.af
 #EXTINF:-1 tvg-id="4Afghanistan.fr" group-title="افغانستان • عمومی",4 Afghanistan
@@ -384,4 +382,4 @@ https://stream.cinimo.ir/st/ImanTV.us
 #EXTINF:-1 tvg-logo="https://i.imgur.com/yj8RNnG.png" tvg-id="AMC.af" group-title="افغانستان • موسیقی",AMC
 https://stream.cinimo.ir/st/AMC.af
 #EXTINF:-1 tvg-logo="https://i.imgur.com/2MDjU7x.png" tvg-id="KayhanTV.af" group-title="افغانستان • موسیقی",Kayhan TV
-https://stream.cinimo.ir/st/KayhanTV.af
+https://playout395.livestreamingcdn.com/live/Stream1/playlist.m3u8
