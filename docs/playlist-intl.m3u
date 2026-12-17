@@ -153,8 +153,6 @@ https://api.polpeisa.arianadevs.com/st/PBCTapeshTV.us
 https://api.polpeisa.arianadevs.com/st/QazvinTV.ir
 #EXTINF:-1 tvg-logo="https://static.telewebion.com/channelsLogo/85f466a7-7d17-4ce8-bee6-13da4ff5deb1/default" tvg-id="RazaviTV.ir" group-title="ایران • عمومی",Razavi TV
 https://api.polpeisa.arianadevs.com/st/RazaviTV.ir
-#EXTINF:-1 tvg-logo="https://static.telewebion.com/channelsLogo/0e3d7425-1a1b-47c4-b020-2e09a5fc2598/default" tvg-id="RoyaTV.ir" group-title="ایران • عمومی",Roya TV (Iran)
-https://api.polpeisa.arianadevs.com/st/RoyaTV.ir
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/f/f2/Ardabil_SABALAN.png" tvg-id="SabalanTV.ir" group-title="ایران • عمومی",Sabalan TV
 https://api.polpeisa.arianadevs.com/st/SabalanTV.ir
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Logo_Golestan.png/960px-Logo_Golestan.png" tvg-id="SabzTV.ir" group-title="ایران • عمومی",Sabz TV
@@ -253,8 +251,6 @@ https://api.polpeisa.arianadevs.com/st/Tamasha.ir
 https://api.polpeisa.arianadevs.com/st/AlWilayah.ir
 #EXTINF:-1 tvg-logo="https://i.ibb.co/mGC5BMR/erfan-halgheh-tv-au.png" tvg-id="ErfanHalghehTV.ca" group-title="ایران • مذهبی",Erfan Halgheh TV
 https://api.polpeisa.arianadevs.com/st/ErfanHalghehTV.ca
-#EXTINF:-1 tvg-logo="https://i.ibb.co/spZRy7mg/habib.png" tvg-id="HabibTV.ir" group-title="ایران • مذهبی",Habib TV
-https://api.polpeisa.arianadevs.com/st/HabibTV.ir
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Ke5xn4E.png" tvg-id="ICnet2.ca" group-title="ایران • مذهبی",ICnet 2
 https://api.polpeisa.arianadevs.com/st/ICnet2.ca
 #EXTINF:-1 tvg-id="icnet3.ca" group-title="ایران • مذهبی",icnet 3
@@ -270,9 +266,9 @@ https://api.polpeisa.arianadevs.com/st/PayvandTV.ir
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/d/df/Quarntvlogo.png" tvg-id="QuranTV.ir" group-title="ایران • مذهبی",Quran TV (Iran)
 https://api.polpeisa.arianadevs.com/st/QuranTV.ir
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Jh5ADee.png" tvg-id="RasoulallahTv.ir" group-title="ایران • مذهبی",RasoulallahTv
-https://avr.host247.net/live/rasoulallahtv/playlist.m3u8
+https://api.polpeisa.arianadevs.com/st/RasoulallahTv.ir
 #EXTINF:-1 tvg-logo="https://i.imgur.com/BT7EtfB.png" tvg-id="WiseHumanTv.ir" group-title="ایران • مذهبی",WiseHumanTv
-https://avr.host247.net/live/WiseHumanTv/playlist.m3u8
+https://api.polpeisa.arianadevs.com/st/WiseHumanTv.ir
 #EXTINF:-1 tvg-id="EPlanetTV.ir" group-title="ایران • مستند",EPlanet TV
 https://api.polpeisa.arianadevs.com/st/EPlanetTV.ir
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ENvOMDQ.png" tvg-id="GEMNature.tr" group-title="ایران • مستند",GEM Nature
