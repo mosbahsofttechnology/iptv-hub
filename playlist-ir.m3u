@@ -32,11 +32,11 @@ https://stream.cinimo.ir/st/FX1.ir
 #EXTINF:-1 tvg-id="FX2.ir" group-title="ایران • سرگرمی",FX 2
 https://stream.cinimo.ir/st/FX2.ir
 #EXTINF:-1 tvg-logo="https://www.gemgroup.tv/assets/images/channels/icon_8.png" tvg-id="GEMEntertainment.tr" group-title="ایران • سرگرمی",GEM Entertainment
-https://ca-rt.onetv.app/gementertainment/index-0.m3u8?token=onetv202
+https://stream.cinimo.ir/st/GEMEntertainment.tr
 #EXTINF:-1 tvg-logo="https://i.imgur.com/yJ6f1B6.png" tvg-id="GEMRiver.tr" group-title="ایران • سرگرمی",GEM River
-https://stream.cinimo.ir/st/GEMRiver.tr
+https://ca-rt.onetv.app/gemriver/index-0.m3u8?token=onetv202
 #EXTINF:-1 tvg-logo="https://gemgroup.tv/assets/images/channels/icon_29.png" tvg-id="GEMRiverPlus.tr" group-title="ایران • سرگرمی",GEM River +
-https://ca-rt.onetv.app/gemriverplus/index-0.m3u8?token=onetv202
+https://stream.cinimo.ir/st/GEMRiverPlus.tr
 #EXTINF:-1 tvg-logo="https://i.imgur.com/8wE1Lbp.png" tvg-id="Manoto.uk" group-title="ایران • سرگرمی",Manoto
 https://ca-rt.onetv.app/manototv/index-0.m3u8?token=onetv202
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Namayesh_TV_logo.svg/960px-Namayesh_TV_logo.svg.png" tvg-id="NamayeshTV.ir" group-title="ایران • سرگرمی",Namayesh TV
@@ -113,7 +113,7 @@ https://stream.cinimo.ir/st/IranNama.fr
 https://stream.cinimo.ir/st/IranNationalRevolutionTV.us
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/IRIBTV1.svg/960px-IRIBTV1.svg.png" tvg-id="IRIB1.ir" group-title="ایران • عمومی",IRIB 1
 https://stream.cinimo.ir/st/IRIB1.ir
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/IRIB_TV2_logo.svg/960px-IRIB_TV2_logo.svg.png" tvg-id="IRIB2.ir" group-title="ایران • عمومی",IRIB 2
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/IRIB_TV2_logo.svg/960px-IRIB_TV2_logo.svg.png" tvg-id="IRIB2.ir" group-title="ایران • عمومی",IRIB 2 (1082p)
 https://stream.cinimo.ir/st/IRIB2.ir
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/8/89/Mostanad-tv.png" tvg-id="IRIBMostanad.ir" group-title="ایران • عمومی",IRIB Mostanad
 https://stream.cinimo.ir/st/IRIBMostanad.ir
@@ -153,6 +153,8 @@ https://stream.cinimo.ir/st/PBCTapeshTV.us
 https://stream.cinimo.ir/st/QazvinTV.ir
 #EXTINF:-1 tvg-logo="https://static.telewebion.com/channelsLogo/85f466a7-7d17-4ce8-bee6-13da4ff5deb1/default" tvg-id="RazaviTV.ir" group-title="ایران • عمومی",Razavi TV
 https://stream.cinimo.ir/st/RazaviTV.ir
+#EXTINF:-1 tvg-logo="https://static.telewebion.com/channelsLogo/0e3d7425-1a1b-47c4-b020-2e09a5fc2598/default" tvg-id="RoyaTV.ir" group-title="ایران • عمومی",Roya TV (Iran)
+https://ncdn.telewebion.ir/iribu/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/f/f2/Ardabil_SABALAN.png" tvg-id="SabalanTV.ir" group-title="ایران • عمومی",Sabalan TV
 https://stream.cinimo.ir/st/SabalanTV.ir
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Logo_Golestan.png/960px-Logo_Golestan.png" tvg-id="SabzTV.ir" group-title="ایران • عمومی",Sabz TV
@@ -210,9 +212,9 @@ https://stream.cinimo.ir/st/GEMFilm.tr
 #EXTINF:-1 tvg-logo="https://i.imgur.com/gXRIAw4.png" tvg-id="GEMOnyx.tr" group-title="ایران • فیلم",GEM Onyx
 https://ca-rt.onetv.app/gemonyx/index-0.m3u8?token=onetv202
 #EXTINF:-1 tvg-logo="https://i.imgur.com/cDjOj58.png" tvg-id="GEMRubix.tr" group-title="ایران • فیلم",GEM Rubix
-https://stream.cinimo.ir/st/GEMRubix.tr
+https://ca-rt.onetv.app/gemrubix/index-0.m3u8?token=onetv202
 #EXTINF:-1 tvg-logo="https://gemgroup.tv/assets/images/channels/icon_31.png" tvg-id="GEMRubixPlus.tr" group-title="ایران • فیلم",GEM Rubix +
-https://stream.cinimo.ir/st/GEMRubixPlus.tr
+https://ca-rt.onetv.app/gemrubixplus/index-0.m3u8?token=onetv202
 #EXTINF:-1 tvg-logo="https://gemgroup.tv/assets/images/channels/icon_16.png" tvg-id="GEMTV.tr" group-title="ایران • فیلم",GEM TV
 https://ca-rt.onetv.app/gem/index-0.m3u8?token=onetv202
 #EXTINF:-1 tvg-logo="https://gemgroup.tv/assets/images/channels/icon_17.png" tvg-id="GEMTVPlus.tr" group-title="ایران • فیلم",GEM TV +
@@ -251,6 +253,8 @@ https://stream.cinimo.ir/st/Tamasha.ir
 https://stream.cinimo.ir/st/AlWilayah.ir
 #EXTINF:-1 tvg-logo="https://i.ibb.co/mGC5BMR/erfan-halgheh-tv-au.png" tvg-id="ErfanHalghehTV.ca" group-title="ایران • مذهبی",Erfan Halgheh TV
 https://stream.cinimo.ir/st/ErfanHalghehTV.ca
+#EXTINF:-1 tvg-logo="https://i.ibb.co/spZRy7mg/habib.png" tvg-id="HabibTV.ir" group-title="ایران • مذهبی",Habib TV
+https://ncdn.telewebion.ir/habib/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Ke5xn4E.png" tvg-id="ICnet2.ca" group-title="ایران • مذهبی",ICnet 2
 https://stream.cinimo.ir/st/ICnet2.ca
 #EXTINF:-1 tvg-id="icnet3.ca" group-title="ایران • مذهبی",icnet 3
@@ -265,14 +269,10 @@ https://stream.cinimo.ir/st/MohabatTV.ir
 https://stream.cinimo.ir/st/PayvandTV.ir
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/d/df/Quarntvlogo.png" tvg-id="QuranTV.ir" group-title="ایران • مذهبی",Quran TV (Iran)
 https://stream.cinimo.ir/st/QuranTV.ir
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Jh5ADee.png" tvg-id="RasoulallahTv.ir" group-title="ایران • مذهبی",RasoulallahTv
-https://stream.cinimo.ir/st/RasoulallahTv.ir
-#EXTINF:-1 tvg-logo="https://i.imgur.com/BT7EtfB.png" tvg-id="WiseHumanTv.ir" group-title="ایران • مذهبی",WiseHumanTv
-https://stream.cinimo.ir/st/WiseHumanTv.ir
 #EXTINF:-1 tvg-id="EPlanetTV.ir" group-title="ایران • مستند",EPlanet TV
 https://stream.cinimo.ir/st/EPlanetTV.ir
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ENvOMDQ.png" tvg-id="GEMNature.tr" group-title="ایران • مستند",GEM Nature
-https://ca-rt.onetv.app/gemnature/index-0.m3u8?token=onetv202
+https://stream.cinimo.ir/st/GEMNature.tr
 #EXTINF:-1 tvg-id="PersianaDocs.fr" group-title="ایران • مستند",Persiana Docs
 https://stream.cinimo.ir/st/PersianaDocs.fr
 #EXTINF:-1 tvg-id="PersianaTravel.fr" group-title="ایران • مستند",Persiana Travel
@@ -288,9 +288,9 @@ https://stream.cinimo.ir/st/AvangTV.us
 #EXTINF:-1 tvg-logo="https://i.imgur.com/8LgdPst.png" tvg-id="GEM24B.tr" group-title="ایران • موسیقی",GEM 24B
 https://ca-rt.onetv.app/gem24b/index-0.m3u8?token=onetv202
 #EXTINF:-1 tvg-logo="https://i.imgur.com/qlI7o7V.png" tvg-id="GEMMifa.tr" group-title="ایران • موسیقی",GEM Mifa
-https://stream.cinimo.ir/st/GEMMifa.tr
+https://ca-rt.onetv.app/gemmifa/index-0.m3u8?token=onetv202
 #EXTINF:-1 tvg-logo="https://i.imgur.com/8FIAqR5.png" tvg-id="GEMMifaPlus.tr" group-title="ایران • موسیقی",GEM Mifa +
-https://ca-rt.onetv.app/gemmifaplus/index-0.m3u8?token=onetv202
+https://stream.cinimo.ir/st/GEMMifaPlus.tr
 #EXTINF:-1 tvg-logo="https://i.imgur.com/zhCgoru.png" tvg-id="HighVisionTV.us" group-title="ایران • موسیقی",High Vision TV
 https://streamer1.connectto.com/HIGHVISION_WEB_1205/index.m3u8
 #EXTINF:-1 tvg-id="PersianaFolk.fr" group-title="ایران • موسیقی",Persiana Folk
@@ -310,7 +310,7 @@ https://stream.cinimo.ir/st/IRIB3.ir
 #EXTINF:-1 tvg-id="PersianaFight.fr" group-title="ایران • ورزش",Persiana Fight
 https://stream.cinimo.ir/st/PersianaFight.fr
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/f/f5/Iribvarzesh2022.png/960px-Iribvarzesh2022.png" tvg-id="VarzeshTV.ir" group-title="ایران • ورزش",Varzesh TV
-https://stream.cinimo.ir/st/VarzeshTV.ir
+https://ncdn.telewebion.ir/varzesh/live/playlist.m3u8
 #EXTINF:-1 tvg-id="ClassicTV.ir" group-title="ایران • کلاسیک",Classic TV
 https://stream.cinimo.ir/st/ClassicTV.ir
 #EXTINF:-1 tvg-logo="https://i.imgur.com/25BhuOf.png" tvg-id="GEMClassic.tr" group-title="ایران • کلاسیک",GEM Classic
