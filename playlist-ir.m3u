@@ -44,7 +44,7 @@ https://stream.cinimo.ir/st/NamayeshTV.ir
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Nasim_TV_logo.svg/960px-Nasim_TV_logo.svg.png" tvg-id="Nasim.ir" group-title="ایران • سرگرمی",Nasim
 https://stream.cinimo.ir/st/Nasim.ir
 #EXTINF:-1 tvg-logo="https://i.imgur.com/CeMf68L.png" tvg-id="OmideIranTV.us" group-title="ایران • سرگرمی",Omid e Iran TV
-https://oitnhls.wns.live/hls/stream.m3u8
+https://stream.cinimo.ir/st/OmideIranTV.us
 #EXTINF:-1 tvg-logo="https://i.imgur.com/MGMhUDx.png" tvg-id="OXIRTV.ir" group-title="ایران • سرگرمی",OXIR TV
 https://stream.cinimo.ir/st/OXIRTV.ir
 #EXTINF:-1 tvg-id="PersianaReality.fr" group-title="ایران • سرگرمی",Persiana Reality
