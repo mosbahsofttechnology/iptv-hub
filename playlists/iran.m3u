@@ -151,7 +151,7 @@ https://ncdn.telewebion.ir/kordestan/live/playlist.m3u8
 https://ncdn.telewebion.ir/labbayk/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/c/cb/Mahabad_tv.png" tvg-id="MahabadTV.ir" group-title="ایران • عمومی",Mahabad TV
 https://ncdn.telewebion.ir/mahabad/live/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/c/ce/Qum_Noor_TV.svg/960px-Qum_Noor_TV.svg.png" tvg-id="NoorTV.ir" group-title="ایران • عمومی",Noor TV (Iran)
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/c/ce/Qum_Noor_TV.svg/960px-Qum_Noor_TV.svg.png" tvg-id="NoorTV.ir" group-title="ایران • عمومی",Noor TV
 https://ncdn.telewebion.ir/noor/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/RQ5DzEE.png" tvg-id="ParsTV.us" group-title="ایران • عمومی",Pars TV
 #EXTVLCOPT:http-referrer=https://www.parsatv.com/
@@ -162,7 +162,7 @@ https://iptv.tapesh.tv/tapesh/playlist.m3u8
 https://ncdn.telewebion.ir/qazvin/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://static.telewebion.com/channelsLogo/85f466a7-7d17-4ce8-bee6-13da4ff5deb1/default" tvg-id="RazaviTV.ir" group-title="ایران • عمومی",Razavi TV
 https://ncdn.telewebion.ir/razavi/live/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://static.telewebion.com/channelsLogo/0e3d7425-1a1b-47c4-b020-2e09a5fc2598/default" tvg-id="RoyaTV.ir" group-title="ایران • عمومی",Roya TV (Iran)
+#EXTINF:-1 tvg-logo="https://static.telewebion.com/channelsLogo/0e3d7425-1a1b-47c4-b020-2e09a5fc2598/default" tvg-id="RoyaTV.ir" group-title="ایران • عمومی",Roya TV
 https://ncdn.telewebion.ir/iribu/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/f/f2/Ardabil_SABALAN.png" tvg-id="SabalanTV.ir" group-title="ایران • عمومی",Sabalan TV
 https://ncdn.telewebion.ir/sabalan/live/playlist.m3u8
@@ -188,7 +188,7 @@ https://ncdn.telewebion.ir/tabarestan/live/playlist.m3u8
 https://hls.nejat.live/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/IRIBTV5.svg/500px-IRIBTV5.svg.png" tvg-id="TehranTV.ir" group-title="ایران • عمومی",Tehran TV
 https://ncdn.telewebion.ir/tehran/live/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://tmlive.tv/wp-content/uploads/2018/07/immigration-consultants-network-en-.png" tvg-id="TMTV.us" group-title="ایران • عمومی",TM TV (United States)
+#EXTINF:-1 tvg-logo="https://tmlive.tv/wp-content/uploads/2018/07/immigration-consultants-network-en-.png" tvg-id="TMTV.us" group-title="ایران • عمومی",TM TV
 https://hls.tmtv.live/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/JRxrsrw.png" tvg-id="TVANava.ir" group-title="ایران • عمومی",TVA Nava
 https://ncdn.telewebion.ir/nava/live/playlist.m3u8
@@ -199,7 +199,7 @@ https://nl.livekadeh.com/hls2/velayattv.m3u8
 https://ncdn.telewebion.ir/azarbayjangharbi/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Yazd_taban.svg/960px-Yazd_taban.svg.png" tvg-id="YazdTV.ir" group-title="ایران • عمومی",Yazd TV
 https://ncdn.telewebion.ir/taban/live/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/e/e4/Kermanshah_Zaghros.svg/960px-Kermanshah_Zaghros.svg.png" tvg-id="ZagrosTV.ir" group-title="ایران • عمومی",Zagros TV (Iran)
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/e/e4/Kermanshah_Zaghros.svg/960px-Kermanshah_Zaghros.svg.png" tvg-id="ZagrosTV.ir" group-title="ایران • عمومی",Zagros TV
 https://ncdn.telewebion.ir/zagros/live/playlist.m3u8
 #EXTINF:-1 tvg-id="ZedTV.ir" group-title="ایران • عمومی",Zed TV
 https://zedhls.wns.live/hls/stream.m3u8
@@ -278,16 +278,12 @@ http://iran620.com:1935/live/IranJewishTv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/RsKKULI.png" tvg-id="KalemehTV.uk" group-title="ایران • مذهبی",Kalemeh TV
 #EXTVLCOPT:http-referrer=https://www.parsatv.com/
 https://player.kalemeh.tv/live/ngrp:kalemeh_all/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Ig0SPev.png" tvg-id="MohabatTV.ir" group-title="ایران • مذهبی",Mohabat TV (Iran)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Ig0SPev.png" tvg-id="MohabatTV.ir" group-title="ایران • مذهبی",Mohabat TV
 http://204.11.235.251:1935/live_transcoder/ngrp:mohabat.stream_all/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/o2Ww77N.png" tvg-id="PayvandTV.ir" group-title="ایران • مذهبی",Payvand TV (Iran)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/o2Ww77N.png" tvg-id="PayvandTV.ir" group-title="ایران • مذهبی",Payvand TV
 https://uni6rtmp.tulix.tv/ucur1/Payvand/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/d/df/Quarntvlogo.png" tvg-id="QuranTV.ir" group-title="ایران • مذهبی",Quran TV (Iran)
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/d/df/Quarntvlogo.png" tvg-id="QuranTV.ir" group-title="ایران • مذهبی",Quran TV
 https://ncdn.telewebion.ir/quran/live/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Jh5ADee.png" tvg-id="RasoulallahTv.ir" group-title="ایران • مذهبی",RasoulallahTv
-https://avr.host247.net/live/rasoulallahtv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/BT7EtfB.png" tvg-id="WiseHumanTv.ir" group-title="ایران • مذهبی",WiseHumanTv
-https://avr.host247.net/live/WiseHumanTv/playlist.m3u8
 #EXTINF:-1 tvg-id="EPlanetTV.ir" group-title="ایران • مستند",EPlanet TV
 https://eplhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ENvOMDQ.png" tvg-id="GEMNature.tr" group-title="ایران • مستند",GEM Nature
@@ -329,8 +325,7 @@ https://ncdn.telewebion.ir/tv3/live/playlist.m3u8
 #EXTINF:-1 tvg-id="PersianaFight.fr" group-title="ایران • ورزش",Persiana Fight
 https://fighthls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/f/f5/Iribvarzesh2022.png/960px-Iribvarzesh2022.png" tvg-id="VarzeshTV.ir" group-title="ایران • ورزش",Varzesh TV
-#EXTVLCOPT:http-referrer=https://www.parsatv.com/
-https://cp11.adabmedia.com/hls2/varzeshtest.m3u8
+https://ncdn.telewebion.ir/varzesh/live/playlist.m3u8
 #EXTINF:-1 tvg-id="ClassicTV.ir" group-title="ایران • کلاسیک",Classic TV
 https://clshls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/25BhuOf.png" tvg-id="GEMClassic.tr" group-title="ایران • کلاسیک",GEM Classic
