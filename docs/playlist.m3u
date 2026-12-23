@@ -122,7 +122,7 @@ https://hls.irannrtv.live/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/IRIBTV1.svg/960px-IRIBTV1.svg.png" tvg-id="IRIB1.ir" group-title="ایران • عمومی",IRIB 1
 https://ncdn.telewebion.ir/tv1/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/IRIB_TV2_logo.svg/960px-IRIB_TV2_logo.svg.png" tvg-id="IRIB2.ir" group-title="ایران • عمومی",IRIB 2 (1082p)
-https://ncdn.telewebion.ir/tv2/live/playlist.m3u8
+http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_2/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/8/89/Mostanad-tv.png" tvg-id="IRIBMostanad.ir" group-title="ایران • عمومی",IRIB Mostanad
 https://ncdn.telewebion.ir/mostanad/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/IRIB_FARATAR_UHD.png/960px-IRIB_FARATAR_UHD.png" tvg-id="IRIBUHD.ir" group-title="ایران • عمومی",IRIB UHD
@@ -151,7 +151,7 @@ https://ncdn.telewebion.ir/kordestan/live/playlist.m3u8
 https://ncdn.telewebion.ir/labbayk/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/c/cb/Mahabad_tv.png" tvg-id="MahabadTV.ir" group-title="ایران • عمومی",Mahabad TV
 https://ncdn.telewebion.ir/mahabad/live/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/c/ce/Qum_Noor_TV.svg/960px-Qum_Noor_TV.svg.png" tvg-id="NoorTV.ir" group-title="ایران • عمومی",Noor TV
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/c/ce/Qum_Noor_TV.svg/960px-Qum_Noor_TV.svg.png" tvg-id="NoorTV.ir" group-title="ایران • عمومی",Noor TV (Iran)
 https://ncdn.telewebion.ir/noor/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/RQ5DzEE.png" tvg-id="ParsTV.us" group-title="ایران • عمومی",Pars TV
 #EXTVLCOPT:http-referrer=https://www.parsatv.com/
@@ -162,7 +162,7 @@ https://iptv.tapesh.tv/tapesh/playlist.m3u8
 https://ncdn.telewebion.ir/qazvin/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://static.telewebion.com/channelsLogo/85f466a7-7d17-4ce8-bee6-13da4ff5deb1/default" tvg-id="RazaviTV.ir" group-title="ایران • عمومی",Razavi TV
 https://ncdn.telewebion.ir/razavi/live/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://static.telewebion.com/channelsLogo/0e3d7425-1a1b-47c4-b020-2e09a5fc2598/default" tvg-id="RoyaTV.ir" group-title="ایران • عمومی",Roya TV
+#EXTINF:-1 tvg-logo="https://static.telewebion.com/channelsLogo/0e3d7425-1a1b-47c4-b020-2e09a5fc2598/default" tvg-id="RoyaTV.ir" group-title="ایران • عمومی",Roya TV (Iran)
 https://ncdn.telewebion.ir/iribu/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/f/f2/Ardabil_SABALAN.png" tvg-id="SabalanTV.ir" group-title="ایران • عمومی",Sabalan TV
 https://ncdn.telewebion.ir/sabalan/live/playlist.m3u8
@@ -188,7 +188,7 @@ https://ncdn.telewebion.ir/tabarestan/live/playlist.m3u8
 https://hls.nejat.live/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/IRIBTV5.svg/500px-IRIBTV5.svg.png" tvg-id="TehranTV.ir" group-title="ایران • عمومی",Tehran TV
 https://ncdn.telewebion.ir/tehran/live/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://tmlive.tv/wp-content/uploads/2018/07/immigration-consultants-network-en-.png" tvg-id="TMTV.us" group-title="ایران • عمومی",TM TV
+#EXTINF:-1 tvg-logo="https://tmlive.tv/wp-content/uploads/2018/07/immigration-consultants-network-en-.png" tvg-id="TMTV.us" group-title="ایران • عمومی",TM TV (United States)
 https://hls.tmtv.live/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/JRxrsrw.png" tvg-id="TVANava.ir" group-title="ایران • عمومی",TVA Nava
 https://ncdn.telewebion.ir/nava/live/playlist.m3u8
@@ -199,12 +199,12 @@ https://nl.livekadeh.com/hls2/velayattv.m3u8
 https://ncdn.telewebion.ir/azarbayjangharbi/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Yazd_taban.svg/960px-Yazd_taban.svg.png" tvg-id="YazdTV.ir" group-title="ایران • عمومی",Yazd TV
 https://ncdn.telewebion.ir/taban/live/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/e/e4/Kermanshah_Zaghros.svg/960px-Kermanshah_Zaghros.svg.png" tvg-id="ZagrosTV.ir" group-title="ایران • عمومی",Zagros TV
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/e/e4/Kermanshah_Zaghros.svg/960px-Kermanshah_Zaghros.svg.png" tvg-id="ZagrosTV.ir" group-title="ایران • عمومی",Zagros TV (Iran)
 https://ncdn.telewebion.ir/zagros/live/playlist.m3u8
 #EXTINF:-1 tvg-id="ZedTV.ir" group-title="ایران • عمومی",Zed TV
 https://zedhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/IRIB_TV4_logo.svg/960px-IRIB_TV4_logo.svg.png" tvg-id="IRIB4.ir" group-title="ایران • فرهنگ",IRIB 4
-https://ncdn.telewebion.ir/tv4/live/playlist.m3u8
+http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_4/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/f/fe/Ofogh_TV_logo.svg/960px-Ofogh_TV_logo.svg.png" tvg-id="OfoghTV.ir" group-title="ایران • فرهنگ",Ofogh TV
 https://ncdn.telewebion.ir/ofogh/live/playlist.m3u8
 #EXTINF:-1 tvg-id="AfraFilm.ir" group-title="ایران • فیلم",Afra Film
@@ -262,7 +262,7 @@ https://sltwohls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="T2Movies.ir" group-title="ایران • فیلم",T2 Movies
 https://ca-rt.onetv.app/T2Movies/index-0.m3u8?token=onetv202
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/f/f2/IRIB_tamashaTV.svg/960px-IRIB_tamashaTV.svg.png" tvg-id="Tamasha.ir" group-title="ایران • فیلم",Tamasha (1082p)
-https://ncdn.telewebion.ir/hdtest/live/playlist.m3u8
+http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_tamasha/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/OI1HQv5.png" tvg-id="AlWilayah.ir" group-title="ایران • مذهبی",Al Wilayah
 https://nl.livekadeh.com/hls2/alwilayah_tv.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/mGC5BMR/erfan-halgheh-tv-au.png" tvg-id="ErfanHalghehTV.ca" group-title="ایران • مذهبی",Erfan Halgheh TV
@@ -278,12 +278,16 @@ http://iran620.com:1935/live/IranJewishTv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/RsKKULI.png" tvg-id="KalemehTV.uk" group-title="ایران • مذهبی",Kalemeh TV
 #EXTVLCOPT:http-referrer=https://www.parsatv.com/
 https://player.kalemeh.tv/live/ngrp:kalemeh_all/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Ig0SPev.png" tvg-id="MohabatTV.ir" group-title="ایران • مذهبی",Mohabat TV
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Ig0SPev.png" tvg-id="MohabatTV.ir" group-title="ایران • مذهبی",Mohabat TV (Iran)
 http://204.11.235.251:1935/live_transcoder/ngrp:mohabat.stream_all/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/o2Ww77N.png" tvg-id="PayvandTV.ir" group-title="ایران • مذهبی",Payvand TV
+#EXTINF:-1 tvg-logo="https://i.imgur.com/o2Ww77N.png" tvg-id="PayvandTV.ir" group-title="ایران • مذهبی",Payvand TV (Iran)
 https://uni6rtmp.tulix.tv/ucur1/Payvand/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/d/df/Quarntvlogo.png" tvg-id="QuranTV.ir" group-title="ایران • مذهبی",Quran TV
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/d/df/Quarntvlogo.png" tvg-id="QuranTV.ir" group-title="ایران • مذهبی",Quran TV (Iran)
 https://ncdn.telewebion.ir/quran/live/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Jh5ADee.png" tvg-id="RasoulallahTv.ir" group-title="ایران • مذهبی",RasoulallahTv
+https://avr.host247.net/live/rasoulallahtv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/BT7EtfB.png" tvg-id="WiseHumanTv.ir" group-title="ایران • مذهبی",WiseHumanTv
+https://avr.host247.net/live/WiseHumanTv/playlist.m3u8
 #EXTINF:-1 tvg-id="EPlanetTV.ir" group-title="ایران • مستند",EPlanet TV
 https://eplhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ENvOMDQ.png" tvg-id="GEMNature.tr" group-title="ایران • مستند",GEM Nature
@@ -321,7 +325,7 @@ https://ca-rt.onetv.app/gemfit/index-0.m3u8?token=onetv202
 #EXTINF:-1 tvg-logo="https://www.gemgroup.tv/assets/images/channels/icon_34.png" tvg-id="GEMSport.tr" group-title="ایران • ورزش",GEM Sport
 https://steep-wildflower-284d.nhhwkiszzzvcuojxdo.workers.dev/?url=https://gg.hls2.xyz/live/IR+-+GEM+Sport/chunks.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/IRIB_TV3_LOGO.svg/960px-IRIB_TV3_LOGO.svg.png" tvg-id="IRIB3.ir" group-title="ایران • ورزش",IRIB 3 (1082p)
-https://ncdn.telewebion.ir/tv3/live/playlist.m3u8
+http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_3/index.m3u8
 #EXTINF:-1 tvg-id="PersianaFight.fr" group-title="ایران • ورزش",Persiana Fight
 https://fighthls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/f/f5/Iribvarzesh2022.png/960px-Iribvarzesh2022.png" tvg-id="VarzeshTV.ir" group-title="ایران • ورزش",Varzesh TV
@@ -343,7 +347,7 @@ https://ca-rt.onetv.app/gemkids/index-0.m3u8?token=onetv202
 #EXTINF:-1 tvg-logo="https://i.imgur.com/l8XMKTT.png" tvg-id="HodHodFarsiTV.ir" group-title="ایران • کودکان",HodHod Farsi TV
 https://northtelecom.b-cdn.net/hodhodtv.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/IRIB_Omid.svg/500px-IRIB_Omid.svg.png" tvg-id="IRIBOmid.ir" group-title="ایران • کودکان",IRIB Omid (1082p)
-https://ncdn.telewebion.ir/omid/live/playlist.m3u8
+http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_omid/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/zeKHZYG.png" tvg-id="PersianaJunior.fr" group-title="ایران • کودکان",Persiana Junior
 https://junhls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="PersianaTeen.fr" group-title="ایران • کودکان",Persiana Teen
@@ -352,7 +356,7 @@ https://kphls.persiana.live/hls/stream.m3u8
 https://ncdn.telewebion.ir/pooya/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/5/5a/POOYA_tv_2.png" tvg-id="PooyaTVPlus.ir" group-title="ایران • کودکان",Pooya TV Plus
 https://ncdn.telewebion.ir/javaneh/live/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Lsy31iZ.jpeg" tvg-id="ShamsTV.af" group-title="افغانستان • آموزش",Shams TV
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Lsy31iZ.jpeg" tvg-id="ShamsTV.af" group-title="افغانستان • آموزش",Shams TV (Afghanistan)
 https://fflive-darya-educationtv.b-cdn.net/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/r8MmFRX.png" tvg-id="AfghanistanInternational.uk" group-title="افغانستان • خبری",Afghanistan International
 https://hls.afintl.com/hls/stream.m3u8

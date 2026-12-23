@@ -2,7 +2,7 @@
 #EXTINF:-1 tvg-logo="https://i.imgur.com/SMtSinK.png" tvg-id="GEMFood.tr" group-title="ایران • آشپزی",GEM Food
 https://stream.cinimo.ir/st/GEMFood.tr
 #EXTINF:-1 tvg-logo="https://i.imgur.com/GYfsHh9.png" tvg-id="PayamJavanTV.us" group-title="ایران • آموزش",Payam Javan TV
-https://uni01rtmp.tulix.tv/kensecure/pjtv.stream/playlist.m3u8
+https://stream.cinimo.ir/st/PayamJavanTV.us
 #EXTINF:-1 tvg-id="PersianaMedical.fr" group-title="ایران • آموزش",Persiana Medical
 https://stream.cinimo.ir/st/PersianaMedical.fr
 #EXTINF:-1 tvg-logo="https://i.imgur.com/55RpaF3.png" tvg-id="IranInternational.uk" group-title="ایران • خبری",Iran International
@@ -60,7 +60,7 @@ https://stream.cinimo.ir/st/AVASeries.ir
 #EXTINF:-1 tvg-logo="https://gemgroup.tv/assets/images/channels/icon_33.png" tvg-id="GEMSeriesPlus.tr" group-title="ایران • سریال",GEM Series +
 https://stream.cinimo.ir/st/GEMSeriesPlus.tr
 #EXTINF:-1 tvg-id="PersianaSeries.fr" group-title="ایران • سریال",Persiana Series
-https://stream.cinimo.ir/st/PersianaSeries.fr
+https://onehls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/3/39/Abadan_tv.png" tvg-id="AbadanTV.ir" group-title="ایران • عمومی",Abadan TV
 https://stream.cinimo.ir/st/AbadanTV.ir
 #EXTINF:-1 tvg-logo="https://i.imgur.com/LkLCHpf.png" tvg-id="AflakTV.ir" group-title="ایران • عمومی",Aflak TV
@@ -145,7 +145,7 @@ https://stream.cinimo.ir/st/KordestanTV.ir
 https://stream.cinimo.ir/st/LabbaykTV.ir
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/c/cb/Mahabad_tv.png" tvg-id="MahabadTV.ir" group-title="ایران • عمومی",Mahabad TV
 https://stream.cinimo.ir/st/MahabadTV.ir
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/c/ce/Qum_Noor_TV.svg/960px-Qum_Noor_TV.svg.png" tvg-id="NoorTV.ir" group-title="ایران • عمومی",Noor TV
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/c/ce/Qum_Noor_TV.svg/960px-Qum_Noor_TV.svg.png" tvg-id="NoorTV.ir" group-title="ایران • عمومی",Noor TV (Iran)
 https://stream.cinimo.ir/st/NoorTV.ir
 #EXTINF:-1 tvg-logo="https://i.imgur.com/RQ5DzEE.png" tvg-id="ParsTV.us" group-title="ایران • عمومی",Pars TV
 https://stream.cinimo.ir/st/ParsTV.us
@@ -155,7 +155,7 @@ https://stream.cinimo.ir/st/PBCTapeshTV.us
 https://stream.cinimo.ir/st/QazvinTV.ir
 #EXTINF:-1 tvg-logo="https://static.telewebion.com/channelsLogo/85f466a7-7d17-4ce8-bee6-13da4ff5deb1/default" tvg-id="RazaviTV.ir" group-title="ایران • عمومی",Razavi TV
 https://stream.cinimo.ir/st/RazaviTV.ir
-#EXTINF:-1 tvg-logo="https://static.telewebion.com/channelsLogo/0e3d7425-1a1b-47c4-b020-2e09a5fc2598/default" tvg-id="RoyaTV.ir" group-title="ایران • عمومی",Roya TV
+#EXTINF:-1 tvg-logo="https://static.telewebion.com/channelsLogo/0e3d7425-1a1b-47c4-b020-2e09a5fc2598/default" tvg-id="RoyaTV.ir" group-title="ایران • عمومی",Roya TV (Iran)
 https://stream.cinimo.ir/st/RoyaTV.ir
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/f/f2/Ardabil_SABALAN.png" tvg-id="SabalanTV.ir" group-title="ایران • عمومی",Sabalan TV
 https://stream.cinimo.ir/st/SabalanTV.ir
@@ -181,7 +181,7 @@ https://stream.cinimo.ir/st/TabarestanTV.ir
 https://stream.cinimo.ir/st/TBNNejatTV.ir
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/IRIBTV5.svg/500px-IRIBTV5.svg.png" tvg-id="TehranTV.ir" group-title="ایران • عمومی",Tehran TV
 https://stream.cinimo.ir/st/TehranTV.ir
-#EXTINF:-1 tvg-logo="https://tmlive.tv/wp-content/uploads/2018/07/immigration-consultants-network-en-.png" tvg-id="TMTV.us" group-title="ایران • عمومی",TM TV
+#EXTINF:-1 tvg-logo="https://tmlive.tv/wp-content/uploads/2018/07/immigration-consultants-network-en-.png" tvg-id="TMTV.us" group-title="ایران • عمومی",TM TV (United States)
 https://stream.cinimo.ir/st/TMTV.us
 #EXTINF:-1 tvg-logo="https://i.imgur.com/JRxrsrw.png" tvg-id="TVANava.ir" group-title="ایران • عمومی",TVA Nava
 https://stream.cinimo.ir/st/TVANava.ir
@@ -191,7 +191,7 @@ https://stream.cinimo.ir/st/VelayatTV.ir
 https://stream.cinimo.ir/st/WestAzerbaijanTV.ir
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Yazd_taban.svg/960px-Yazd_taban.svg.png" tvg-id="YazdTV.ir" group-title="ایران • عمومی",Yazd TV
 https://stream.cinimo.ir/st/YazdTV.ir
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/e/e4/Kermanshah_Zaghros.svg/960px-Kermanshah_Zaghros.svg.png" tvg-id="ZagrosTV.ir" group-title="ایران • عمومی",Zagros TV
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/e/e4/Kermanshah_Zaghros.svg/960px-Kermanshah_Zaghros.svg.png" tvg-id="ZagrosTV.ir" group-title="ایران • عمومی",Zagros TV (Iran)
 https://stream.cinimo.ir/st/ZagrosTV.ir
 #EXTINF:-1 tvg-id="ZedTV.ir" group-title="ایران • عمومی",Zed TV
 https://stream.cinimo.ir/st/ZedTV.ir
@@ -238,7 +238,7 @@ https://stream.cinimo.ir/st/NewFlix.ir
 #EXTINF:-1 tvg-logo="https://i.imgur.com/hgIro9r.png" tvg-id="PersianaCinema.fr" group-title="ایران • فیلم",Persiana Cinema
 https://stream.cinimo.ir/st/PersianaCinema.fr
 #EXTINF:-1 tvg-logo="https://i.imgur.com/lMZsuWi.png" tvg-id="PersianaFamily.fr" group-title="ایران • فیلم",Persiana Family
-https://stream.cinimo.ir/st/PersianaFamily.fr
+https://familyhls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/vqrrpBi.png" tvg-id="PersianaIranian.fr" group-title="ایران • فیلم",Persiana Iranian
 https://stream.cinimo.ir/st/PersianaIranian.fr
 #EXTINF:-1 tvg-logo="https://i.imgur.com/si2ZnIA.png" tvg-id="PersianaKorea.fr" group-title="ایران • فیلم",Persiana Korea
@@ -269,14 +269,18 @@ https://stream.cinimo.ir/st/icnet3.ca
 https://stream.cinimo.ir/st/IranJewishTV.ir
 #EXTINF:-1 tvg-logo="https://i.imgur.com/RsKKULI.png" tvg-id="KalemehTV.uk" group-title="ایران • مذهبی",Kalemeh TV
 https://stream.cinimo.ir/st/KalemehTV.uk
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Ig0SPev.png" tvg-id="MohabatTV.ir" group-title="ایران • مذهبی",Mohabat TV
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Ig0SPev.png" tvg-id="MohabatTV.ir" group-title="ایران • مذهبی",Mohabat TV (Iran)
 https://stream.cinimo.ir/st/MohabatTV.ir
-#EXTINF:-1 tvg-logo="https://i.imgur.com/o2Ww77N.png" tvg-id="PayvandTV.ir" group-title="ایران • مذهبی",Payvand TV
+#EXTINF:-1 tvg-logo="https://i.imgur.com/o2Ww77N.png" tvg-id="PayvandTV.ir" group-title="ایران • مذهبی",Payvand TV (Iran)
 https://stream.cinimo.ir/st/PayvandTV.ir
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/d/df/Quarntvlogo.png" tvg-id="QuranTV.ir" group-title="ایران • مذهبی",Quran TV
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/d/df/Quarntvlogo.png" tvg-id="QuranTV.ir" group-title="ایران • مذهبی",Quran TV (Iran)
 https://stream.cinimo.ir/st/QuranTV.ir
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Jh5ADee.png" tvg-id="RasoulallahTv.ir" group-title="ایران • مذهبی",RasoulallahTv
+https://avr.host247.net/live/rasoulallahtv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/BT7EtfB.png" tvg-id="WiseHumanTv.ir" group-title="ایران • مذهبی",WiseHumanTv
+https://avr.host247.net/live/WiseHumanTv/playlist.m3u8
 #EXTINF:-1 tvg-id="EPlanetTV.ir" group-title="ایران • مستند",EPlanet TV
-https://stream.cinimo.ir/st/EPlanetTV.ir
+https://eplhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ENvOMDQ.png" tvg-id="GEMNature.tr" group-title="ایران • مستند",GEM Nature
 https://stream.cinimo.ir/st/GEMNature.tr
 #EXTINF:-1 tvg-id="PersianaDocs.fr" group-title="ایران • مستند",Persiana Docs
@@ -290,7 +294,7 @@ https://stream.cinimo.ir/st/4Kurd.fr
 #EXTINF:-1 tvg-logo="https://i.imgur.com/LctanF8.png" tvg-id="AFNTV.ir" group-title="ایران • موسیقی",AFN TV
 https://stream.cinimo.ir/st/AFNTV.ir
 #EXTINF:-1 tvg-logo="https://i.imgur.com/3I1n7fO.png" tvg-id="AvangTV.us" group-title="ایران • موسیقی",Avang TV
-https://stream.cinimo.ir/st/AvangTV.us
+https://hls.avang.live/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/8LgdPst.png" tvg-id="GEM24B.tr" group-title="ایران • موسیقی",GEM 24B
 https://stream.cinimo.ir/st/GEM24B.tr
 #EXTINF:-1 tvg-logo="https://i.imgur.com/qlI7o7V.png" tvg-id="GEMMifa.tr" group-title="ایران • موسیقی",GEM Mifa
@@ -304,7 +308,7 @@ https://stream.cinimo.ir/st/PersianaFolk.fr
 #EXTINF:-1 tvg-id="PersianaVibe.fr" group-title="ایران • موسیقی",Persiana Vibe
 https://stream.cinimo.ir/st/PersianaVibe.fr
 #EXTINF:-1 tvg-logo="https://i.imgur.com/a1zuW2C.png" tvg-id="RJTV.us" group-title="ایران • موسیقی",RJTV
-https://stream.cinimo.ir/st/RJTV.us
+https://rjtvhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Wu8MBb7.png" tvg-id="T2TV.ir" group-title="ایران • موسیقی",T2 TV
 https://stream.cinimo.ir/st/T2TV.ir
 #EXTINF:-1 tvg-logo="https://i.imgur.com/7FQxaII.png" tvg-id="GEMFit.tr" group-title="ایران • ورزش",GEM Fit
@@ -322,7 +326,7 @@ https://stream.cinimo.ir/st/ClassicTV.ir
 #EXTINF:-1 tvg-logo="https://i.imgur.com/25BhuOf.png" tvg-id="GEMClassic.tr" group-title="ایران • کلاسیک",GEM Classic
 https://stream.cinimo.ir/st/GEMClassic.tr
 #EXTINF:-1 tvg-logo="https://i.imgur.com/SWO9CKA.png" tvg-id="PersianaNostalgia.fr" group-title="ایران • کلاسیک",Persiana Nostalgia
-https://stream.cinimo.ir/st/PersianaNostalgia.fr
+https://noshls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/FuscfJW.png" tvg-id="GEMComedy.tr" group-title="ایران • کمدی",GEM Comedy
 https://stream.cinimo.ir/st/GEMComedy.tr
 #EXTINF:-1 tvg-logo="https://i.imgur.com/DBZ3Pi5.png" tvg-id="PersianaComedy.fr" group-title="ایران • کمدی",Persiana Comedy
@@ -343,7 +347,7 @@ https://stream.cinimo.ir/st/PersianaTeen.fr
 https://stream.cinimo.ir/st/PooyaTV.ir
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/5/5a/POOYA_tv_2.png" tvg-id="PooyaTVPlus.ir" group-title="ایران • کودکان",Pooya TV Plus
 https://stream.cinimo.ir/st/PooyaTVPlus.ir
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Lsy31iZ.jpeg" tvg-id="ShamsTV.af" group-title="افغانستان • آموزش",Shams TV
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Lsy31iZ.jpeg" tvg-id="ShamsTV.af" group-title="افغانستان • آموزش",Shams TV (Afghanistan)
 https://stream.cinimo.ir/st/ShamsTV.af
 #EXTINF:-1 tvg-logo="https://i.imgur.com/r8MmFRX.png" tvg-id="AfghanistanInternational.uk" group-title="افغانستان • خبری",Afghanistan International
 https://stream.cinimo.ir/st/AfghanistanInternational.uk
