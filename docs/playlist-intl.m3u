@@ -95,7 +95,7 @@ https://api.polpeisa.arianadevs.com/st/DatisTV.ir
 https://api.polpeisa.arianadevs.com/st/DejTV.ir
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/1/1c/Yasuj_DENA.svg/960px-Yasuj_DENA.svg.png" tvg-id="DenaTV.ir" group-title="ایران • عمومی",Dena TV
 https://api.polpeisa.arianadevs.com/st/DenaTV.ir
-#EXTINF:-1 tvg-logo="https://static.telewebion.com/channelsLogo/9c150d8a-c4ab-4f72-9fb6-4e3fb65fc5ee/default" tvg-id="Energy.ir" group-title="ایران • عمومی",Energy (Iran)
+#EXTINF:-1 tvg-logo="https://static.telewebion.com/channelsLogo/9c150d8a-c4ab-4f72-9fb6-4e3fb65fc5ee/default" tvg-id="Energy.ir" group-title="ایران • عمومی",Energy
 https://api.polpeisa.arianadevs.com/st/Energy.ir
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3AM7W8mE877olzjDXmTN_Sxn_cmR_WAlDKPmE62G8E3cJPJwKdRnIa42quYie9z71Lwo&usqp=CAU" tvg-id="EshraghNetwork.ir" group-title="ایران • عمومی",Eshragh Network
 https://api.polpeisa.arianadevs.com/st/EshraghNetwork.ir
@@ -115,7 +115,7 @@ https://api.polpeisa.arianadevs.com/st/IranNama.fr
 https://api.polpeisa.arianadevs.com/st/IranNationalRevolutionTV.us
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/IRIBTV1.svg/960px-IRIBTV1.svg.png" tvg-id="IRIB1.ir" group-title="ایران • عمومی",IRIB 1
 https://api.polpeisa.arianadevs.com/st/IRIB1.ir
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/IRIB_TV2_logo.svg/960px-IRIB_TV2_logo.svg.png" tvg-id="IRIB2.ir" group-title="ایران • عمومی",IRIB 2 (1082p)
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/IRIB_TV2_logo.svg/960px-IRIB_TV2_logo.svg.png" tvg-id="IRIB2.ir" group-title="ایران • عمومی",IRIB 2
 https://api.polpeisa.arianadevs.com/st/IRIB2.ir
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/8/89/Mostanad-tv.png" tvg-id="IRIBMostanad.ir" group-title="ایران • عمومی",IRIB Mostanad
 https://api.polpeisa.arianadevs.com/st/IRIBMostanad.ir
@@ -196,7 +196,7 @@ https://api.polpeisa.arianadevs.com/st/ZagrosTV.ir
 #EXTINF:-1 tvg-id="ZedTV.ir" group-title="ایران • عمومی",Zed TV
 https://api.polpeisa.arianadevs.com/st/ZedTV.ir
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/IRIB_TV4_logo.svg/960px-IRIB_TV4_logo.svg.png" tvg-id="IRIB4.ir" group-title="ایران • فرهنگ",IRIB 4
-https://ncdn.telewebion.ir/tv4/live/playlist.m3u8
+https://api.polpeisa.arianadevs.com/st/IRIB4.ir
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/f/fe/Ofogh_TV_logo.svg/960px-Ofogh_TV_logo.svg.png" tvg-id="OfoghTV.ir" group-title="ایران • فرهنگ",Ofogh TV
 https://api.polpeisa.arianadevs.com/st/OfoghTV.ir
 #EXTINF:-1 tvg-id="AfraFilm.ir" group-title="ایران • فیلم",Afra Film
@@ -253,10 +253,12 @@ https://api.polpeisa.arianadevs.com/st/SL1.ir
 https://api.polpeisa.arianadevs.com/st/SL2.ir
 #EXTINF:-1 tvg-id="T2Movies.ir" group-title="ایران • فیلم",T2 Movies
 https://api.polpeisa.arianadevs.com/st/T2Movies.ir
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/f/f2/IRIB_tamashaTV.svg/960px-IRIB_tamashaTV.svg.png" tvg-id="Tamasha.ir" group-title="ایران • فیلم",Tamasha (1082p)
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/f/f2/IRIB_tamashaTV.svg/960px-IRIB_tamashaTV.svg.png" tvg-id="Tamasha.ir" group-title="ایران • فیلم",Tamasha
 https://api.polpeisa.arianadevs.com/st/Tamasha.ir
 #EXTINF:-1 tvg-logo="https://i.imgur.com/OI1HQv5.png" tvg-id="AlWilayah.ir" group-title="ایران • مذهبی",Al Wilayah
 https://api.polpeisa.arianadevs.com/st/AlWilayah.ir
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QEHKGnG.png" tvg-id="AlZahraTVTurkic.tr" group-title="ایران • مذهبی",Al-Zahra TV Turkic
+https://api.polpeisa.arianadevs.com/st/AlZahraTVTurkic.tr
 #EXTINF:-1 tvg-logo="https://i.ibb.co/mGC5BMR/erfan-halgheh-tv-au.png" tvg-id="ErfanHalghehTV.ca" group-title="ایران • مذهبی",Erfan Halgheh TV
 https://api.polpeisa.arianadevs.com/st/ErfanHalghehTV.ca
 #EXTINF:-1 tvg-logo="https://i.ibb.co/spZRy7mg/habib.png" tvg-id="HabibTV.ir" group-title="ایران • مذهبی",Habib TV
@@ -265,23 +267,16 @@ https://api.polpeisa.arianadevs.com/st/HabibTV.ir
 https://api.polpeisa.arianadevs.com/st/ICnet2.ca
 #EXTINF:-1 tvg-id="icnet3.ca" group-title="ایران • مذهبی",icnet 3
 https://api.polpeisa.arianadevs.com/st/icnet3.ca
-#EXTINF:-1 tvg-logo="https://live.imamhussein.tv/streamassest/images/1.png" tvg-id="IMAMHUSSEINTV1.ir" group-title="ایران • مذهبی",IMAMHUSSEINTV1
-https://api.polpeisa.arianadevs.com/st/IMAMHUSSEINTV1.ir
 #EXTINF:-1 tvg-logo="https://i.ibb.co/JWXs7csN/en.png" tvg-id="IranJewishTV.ir" group-title="ایران • مذهبی",Iran Jewish TV
 https://api.polpeisa.arianadevs.com/st/IranJewishTV.ir
 #EXTINF:-1 tvg-logo="https://i.imgur.com/RsKKULI.png" tvg-id="KalemehTV.uk" group-title="ایران • مذهبی",Kalemeh TV
-#EXTVLCOPT:http-referrer=https://www.parsatv.com/
-https://player.kalemeh.tv/live/ngrp:kalemeh_all/playlist.m3u8
+https://api.polpeisa.arianadevs.com/st/KalemehTV.uk
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Ig0SPev.png" tvg-id="MohabatTV.ir" group-title="ایران • مذهبی",Mohabat TV (Iran)
 https://api.polpeisa.arianadevs.com/st/MohabatTV.ir
 #EXTINF:-1 tvg-logo="https://i.imgur.com/o2Ww77N.png" tvg-id="PayvandTV.ir" group-title="ایران • مذهبی",Payvand TV (Iran)
 https://api.polpeisa.arianadevs.com/st/PayvandTV.ir
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/d/df/Quarntvlogo.png" tvg-id="QuranTV.ir" group-title="ایران • مذهبی",Quran TV
 https://api.polpeisa.arianadevs.com/st/QuranTV.ir
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Jh5ADee.png" tvg-id="RasoulallahTv.ir" group-title="ایران • مذهبی",RasoulallahTv
-https://api.polpeisa.arianadevs.com/st/RasoulallahTv.ir
-#EXTINF:-1 tvg-logo="https://i.imgur.com/BT7EtfB.png" tvg-id="WiseHumanTv.ir" group-title="ایران • مذهبی",WiseHumanTv
-https://api.polpeisa.arianadevs.com/st/WiseHumanTv.ir
 #EXTINF:-1 tvg-id="EPlanetTV.ir" group-title="ایران • مستند",EPlanet TV
 https://api.polpeisa.arianadevs.com/st/EPlanetTV.ir
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ENvOMDQ.png" tvg-id="GEMNature.tr" group-title="ایران • مستند",GEM Nature
@@ -319,7 +314,7 @@ https://api.polpeisa.arianadevs.com/st/GEMFit.tr
 #EXTINF:-1 tvg-logo="https://www.gemgroup.tv/assets/images/channels/icon_34.png" tvg-id="GEMSport.tr" group-title="ایران • ورزش",GEM Sport
 https://api.polpeisa.arianadevs.com/st/GEMSport.tr
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/IRIB_TV3_LOGO.svg/960px-IRIB_TV3_LOGO.svg.png" tvg-id="IRIB3.ir" group-title="ایران • ورزش",IRIB 3 (1082p)
-https://ncdn.telewebion.ir/tv3/live/playlist.m3u8
+https://api.polpeisa.arianadevs.com/st/IRIB3.ir
 #EXTINF:-1 tvg-id="PersianaFight.fr" group-title="ایران • ورزش",Persiana Fight
 https://api.polpeisa.arianadevs.com/st/PersianaFight.fr
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/f/f5/Iribvarzesh2022.png/960px-Iribvarzesh2022.png" tvg-id="VarzeshTV.ir" group-title="ایران • ورزش",Varzesh TV
@@ -340,7 +335,7 @@ https://api.polpeisa.arianadevs.com/st/GEMJunior.tr
 https://api.polpeisa.arianadevs.com/st/GEMKids.tr
 #EXTINF:-1 tvg-logo="https://i.imgur.com/l8XMKTT.png" tvg-id="HodHodFarsiTV.ir" group-title="ایران • کودکان",HodHod Farsi TV
 https://api.polpeisa.arianadevs.com/st/HodHodFarsiTV.ir
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/IRIB_Omid.svg/500px-IRIB_Omid.svg.png" tvg-id="IRIBOmid.ir" group-title="ایران • کودکان",IRIB Omid (1082p)
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/IRIB_Omid.svg/500px-IRIB_Omid.svg.png" tvg-id="IRIBOmid.ir" group-title="ایران • کودکان",IRIB Omid
 https://api.polpeisa.arianadevs.com/st/IRIBOmid.ir
 #EXTINF:-1 tvg-logo="https://i.imgur.com/zeKHZYG.png" tvg-id="PersianaJunior.fr" group-title="ایران • کودکان",Persiana Junior
 https://api.polpeisa.arianadevs.com/st/PersianaJunior.fr
@@ -390,6 +385,10 @@ https://api.polpeisa.arianadevs.com/st/MaahTV.my
 https://api.polpeisa.arianadevs.com/st/ABNAfghanistan.us
 #EXTINF:-1 tvg-logo="https://i.imgur.com/To7VnsA.png" tvg-id="EslahTV.af" group-title="افغانستان • مذهبی",Eslah TV
 https://api.polpeisa.arianadevs.com/st/EslahTV.af
+#EXTINF:-1 tvg-logo="https://i.imgur.com/0UYcylY.png" tvg-id="ImamHusseinTV4.iq" group-title="افغانستان • مذهبی",Imam Hussein TV 4
+https://api.polpeisa.arianadevs.com/st/ImamHusseinTV4.iq
+#EXTINF:-1 tvg-logo="https://live.imamhussein.tv/streamassest/images/1.png" tvg-id="IMAMHUSSEINTV1.ir" group-title="افغانستان • مذهبی",IMAMHUSSEINTV1
+https://api.polpeisa.arianadevs.com/st/IMAMHUSSEINTV1.ir
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Vo6cEYi.png" tvg-id="ImanTV.us" group-title="افغانستان • مذهبی",Iman TV
 https://api.polpeisa.arianadevs.com/st/ImanTV.us
 #EXTINF:-1 tvg-logo="https://i.imgur.com/yj8RNnG.png" tvg-id="AMC.af" group-title="افغانستان • موسیقی",AMC

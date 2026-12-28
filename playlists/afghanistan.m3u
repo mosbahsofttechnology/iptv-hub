@@ -40,6 +40,10 @@ https://hls.maahtv.live/hls/stream.m3u8
 https://mediaserver.abnvideos.com/streams/abnafghanistan.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/To7VnsA.png" tvg-id="EslahTV.af" group-title="افغانستان • مذهبی",Eslah TV
 https://eslahtvhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/0UYcylY.png" tvg-id="ImamHusseinTV4.iq" group-title="افغانستان • مذهبی",Imam Hussein TV 4
+http://ur.imamhossaintv.com/live/ih4.m3u8
+#EXTINF:-1 tvg-logo="https://live.imamhussein.tv/streamassest/images/1.png" tvg-id="IMAMHUSSEINTV1.ir" group-title="افغانستان • مذهبی",IMAMHUSSEINTV1
+http://fa.imamhossaintv.com/live/ih1.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Vo6cEYi.png" tvg-id="ImanTV.us" group-title="افغانستان • مذهبی",Iman TV
 #EXTVLCOPT:http-referrer=https://www.parsatv.com/
 https://afghantv.app/hls4/imantv/index.m3u8
