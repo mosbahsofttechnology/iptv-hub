@@ -265,7 +265,7 @@ https://ca-rt.onetv.app/T2Movies/index-0.m3u8?token=onetv202
 https://ncdn.telewebion.ir/hdtest/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/OI1HQv5.png" tvg-id="AlWilayah.ir" group-title="ایران • مذهبی",Al Wilayah
 https://nl.livekadeh.com/hls2/alwilayah_tv.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/QEHKGnG.png" tvg-id="AlZahraTVTurkic.tr" group-title="ایران • مذهبی",Al-Zahra TV Turkic
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QEHKGnG.png" tvg-id="AlZahraTVTurkish.tr" group-title="ایران • مذهبی",Al Zahra TV Turkish
 https://live.al-zahratv.com/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/mGC5BMR/erfan-halgheh-tv-au.png" tvg-id="ErfanHalghehTV.ca" group-title="ایران • مذهبی",Erfan Halgheh TV
 https://hls.erfanhalgheh.live/hls/stream.m3u8
@@ -308,6 +308,8 @@ https://ca-rt.onetv.app/gem24b/index-0.m3u8?token=onetv202
 https://ca-rt.onetv.app/gemmifa/index-0.m3u8?token=onetv202
 #EXTINF:-1 tvg-logo="https://i.imgur.com/8FIAqR5.png" tvg-id="GEMMifaPlus.tr" group-title="ایران • موسیقی",GEM Mifa +
 https://ca-rt.onetv.app/gemmifaplus/index-0.m3u8?token=onetv202
+#EXTINF:-1 tvg-logo="https://i.imgur.com/zhCgoru.png" tvg-id="HighVisionTV.us" group-title="ایران • موسیقی",High Vision TV
+https://streamer1.connectto.com/HIGHVISION_WEB_1205/index.m3u8
 #EXTINF:-1 tvg-id="PersianaFolk.fr" group-title="ایران • موسیقی",Persiana Folk
 https://sonhls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="PersianaVibe.fr" group-title="ایران • موسیقی",Persiana Vibe
@@ -394,10 +396,10 @@ https://hls.maahtv.live/hls/stream.m3u8
 https://mediaserver.abnvideos.com/streams/abnafghanistan.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/To7VnsA.png" tvg-id="EslahTV.af" group-title="افغانستان • مذهبی",Eslah TV
 https://eslahtvhls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/0UYcylY.png" tvg-id="ImamHusseinTV4.iq" group-title="افغانستان • مذهبی",Imam Hussein TV 4
-http://ur.imamhossaintv.com/live/ih4.m3u8
-#EXTINF:-1 tvg-logo="https://live.imamhussein.tv/streamassest/images/1.png" tvg-id="IMAMHUSSEINTV1.ir" group-title="افغانستان • مذهبی",IMAMHUSSEINTV1
+#EXTINF:-1 tvg-logo="https://live.imamhussein.tv/streamassest/images/1.png" tvg-id="ImamHusseinTV1Farsi.ir" group-title="افغانستان • مذهبی",Imam Hussein TV1 Farsi
 http://fa.imamhossaintv.com/live/ih1.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/0UYcylY.png" tvg-id="ImamHusseinTV4Urdu.iq" group-title="افغانستان • مذهبی",Imam Hussein TV4 Urdu
+http://ur.imamhossaintv.com/live/ih4.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Vo6cEYi.png" tvg-id="ImanTV.us" group-title="افغانستان • مذهبی",Iman TV
 #EXTVLCOPT:http-referrer=https://www.parsatv.com/
 https://afghantv.app/hls4/imantv/index.m3u8

@@ -257,8 +257,8 @@ https://api.polpeisa.arianadevs.com/st/T2Movies.ir
 https://api.polpeisa.arianadevs.com/st/Tamasha.ir
 #EXTINF:-1 tvg-logo="https://i.imgur.com/OI1HQv5.png" tvg-id="AlWilayah.ir" group-title="ایران • مذهبی",Al Wilayah
 https://api.polpeisa.arianadevs.com/st/AlWilayah.ir
-#EXTINF:-1 tvg-logo="https://i.imgur.com/QEHKGnG.png" tvg-id="AlZahraTVTurkic.tr" group-title="ایران • مذهبی",Al-Zahra TV Turkic
-https://api.polpeisa.arianadevs.com/st/AlZahraTVTurkic.tr
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QEHKGnG.png" tvg-id="AlZahraTVTurkish.tr" group-title="ایران • مذهبی",Al Zahra TV Turkish
+https://api.polpeisa.arianadevs.com/st/AlZahraTVTurkish.tr
 #EXTINF:-1 tvg-logo="https://i.ibb.co/mGC5BMR/erfan-halgheh-tv-au.png" tvg-id="ErfanHalghehTV.ca" group-title="ایران • مذهبی",Erfan Halgheh TV
 https://api.polpeisa.arianadevs.com/st/ErfanHalghehTV.ca
 #EXTINF:-1 tvg-logo="https://i.ibb.co/spZRy7mg/habib.png" tvg-id="HabibTV.ir" group-title="ایران • مذهبی",Habib TV
@@ -299,6 +299,8 @@ https://api.polpeisa.arianadevs.com/st/GEM24B.tr
 https://api.polpeisa.arianadevs.com/st/GEMMifa.tr
 #EXTINF:-1 tvg-logo="https://i.imgur.com/8FIAqR5.png" tvg-id="GEMMifaPlus.tr" group-title="ایران • موسیقی",GEM Mifa +
 https://api.polpeisa.arianadevs.com/st/GEMMifaPlus.tr
+#EXTINF:-1 tvg-logo="https://i.imgur.com/zhCgoru.png" tvg-id="HighVisionTV.us" group-title="ایران • موسیقی",High Vision TV
+https://streamer1.connectto.com/HIGHVISION_WEB_1205/index.m3u8
 #EXTINF:-1 tvg-id="PersianaFolk.fr" group-title="ایران • موسیقی",Persiana Folk
 https://api.polpeisa.arianadevs.com/st/PersianaFolk.fr
 #EXTINF:-1 tvg-id="PersianaVibe.fr" group-title="ایران • موسیقی",Persiana Vibe
@@ -383,10 +385,10 @@ https://api.polpeisa.arianadevs.com/st/MaahTV.my
 https://api.polpeisa.arianadevs.com/st/ABNAfghanistan.us
 #EXTINF:-1 tvg-logo="https://i.imgur.com/To7VnsA.png" tvg-id="EslahTV.af" group-title="افغانستان • مذهبی",Eslah TV
 https://api.polpeisa.arianadevs.com/st/EslahTV.af
-#EXTINF:-1 tvg-logo="https://i.imgur.com/0UYcylY.png" tvg-id="ImamHusseinTV4.iq" group-title="افغانستان • مذهبی",Imam Hussein TV 4
-https://api.polpeisa.arianadevs.com/st/ImamHusseinTV4.iq
-#EXTINF:-1 tvg-logo="https://live.imamhussein.tv/streamassest/images/1.png" tvg-id="IMAMHUSSEINTV1.ir" group-title="افغانستان • مذهبی",IMAMHUSSEINTV1
-https://api.polpeisa.arianadevs.com/st/IMAMHUSSEINTV1.ir
+#EXTINF:-1 tvg-logo="https://live.imamhussein.tv/streamassest/images/1.png" tvg-id="ImamHusseinTV1Farsi.ir" group-title="افغانستان • مذهبی",Imam Hussein TV1 Farsi
+https://api.polpeisa.arianadevs.com/st/ImamHusseinTV1Farsi.ir
+#EXTINF:-1 tvg-logo="https://i.imgur.com/0UYcylY.png" tvg-id="ImamHusseinTV4Urdu.iq" group-title="افغانستان • مذهبی",Imam Hussein TV4 Urdu
+https://api.polpeisa.arianadevs.com/st/ImamHusseinTV4Urdu.iq
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Vo6cEYi.png" tvg-id="ImanTV.us" group-title="افغانستان • مذهبی",Iman TV
 https://api.polpeisa.arianadevs.com/st/ImanTV.us
 #EXTINF:-1 tvg-logo="https://i.imgur.com/yj8RNnG.png" tvg-id="AMC.af" group-title="افغانستان • موسیقی",AMC
