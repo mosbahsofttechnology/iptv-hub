@@ -32,11 +32,11 @@ https://api.polpeisa.arianadevs.com/st/FX1.ir
 #EXTINF:-1 tvg-id="FX2.ir" group-title="ایران • سرگرمی",FX 2
 https://api.polpeisa.arianadevs.com/st/FX2.ir
 #EXTINF:-1 tvg-logo="https://www.gemgroup.tv/assets/images/channels/icon_8.png" tvg-id="GEMEntertainment.tr" group-title="ایران • سرگرمی",GEM Entertainment
-https://ca-rt.onetv.app/gementertainment/index-0.m3u8?token=onetv202
+https://api.polpeisa.arianadevs.com/st/GEMEntertainment.tr
 #EXTINF:-1 tvg-logo="https://i.imgur.com/yJ6f1B6.png" tvg-id="GEMRiver.tr" group-title="ایران • سرگرمی",GEM River
-https://ca-rt.onetv.app/gemriver/index-0.m3u8?token=onetv202
+https://api.polpeisa.arianadevs.com/st/GEMRiver.tr
 #EXTINF:-1 tvg-logo="https://gemgroup.tv/assets/images/channels/icon_29.png" tvg-id="GEMRiverPlus.tr" group-title="ایران • سرگرمی",GEM River +
-https://ca-rt.onetv.app/gemriverplus/index-0.m3u8?token=onetv202
+https://api.polpeisa.arianadevs.com/st/GEMRiverPlus.tr
 #EXTINF:-1 tvg-logo="https://i.imgur.com/8wE1Lbp.png" tvg-id="Manoto.uk" group-title="ایران • سرگرمی",Manoto
 https://ca-rt.onetv.app/manototv/index-0.m3u8?token=onetv202
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Namayesh_TV_logo.svg/960px-Namayesh_TV_logo.svg.png" tvg-id="NamayeshTV.ir" group-title="ایران • سرگرمی",Namayesh TV
@@ -212,15 +212,15 @@ https://ca-rt.onetv.app/gembollywood/index-0.m3u8?token=onetv202
 #EXTINF:-1 tvg-logo="https://i.imgur.com/k2pGyRH.png" tvg-id="GEMDrama.tr" group-title="ایران • فیلم",GEM Drama
 https://ca-rt.onetv.app/gemdrama/index-0.m3u8?token=onetv202
 #EXTINF:-1 tvg-logo="https://gemgroup.tv/assets/images/channels/icon_7.png" tvg-id="GEMDramaPlus.tr" group-title="ایران • فیلم",GEM Drama +
-https://ca-rt.onetv.app/gemdramaplus/index-0.m3u8?token=onetv202
+https://api.polpeisa.arianadevs.com/st/GEMDramaPlus.tr
 #EXTINF:-1 tvg-logo="https://i.imgur.com/nrFz3LU.png" tvg-id="GEMFilm.tr" group-title="ایران • فیلم",GEM Film
-https://ca-rt.onetv.app/gemfilm/index-0.m3u8?token=onetv202
+https://api.polpeisa.arianadevs.com/st/GEMFilm.tr
 #EXTINF:-1 tvg-logo="https://i.imgur.com/gXRIAw4.png" tvg-id="GEMOnyx.tr" group-title="ایران • فیلم",GEM Onyx
 https://ca-rt.onetv.app/gemonyx/index-0.m3u8?token=onetv202
 #EXTINF:-1 tvg-logo="https://i.imgur.com/cDjOj58.png" tvg-id="GEMRubix.tr" group-title="ایران • فیلم",GEM Rubix
-https://ca-rt.onetv.app/gemrubix/index-0.m3u8?token=onetv202
+https://api.polpeisa.arianadevs.com/st/GEMRubix.tr
 #EXTINF:-1 tvg-logo="https://gemgroup.tv/assets/images/channels/icon_31.png" tvg-id="GEMRubixPlus.tr" group-title="ایران • فیلم",GEM Rubix +
-https://ca-rt.onetv.app/gemrubixplus/index-0.m3u8?token=onetv202
+https://api.polpeisa.arianadevs.com/st/GEMRubixPlus.tr
 #EXTINF:-1 tvg-logo="https://gemgroup.tv/assets/images/channels/icon_16.png" tvg-id="GEMTV.tr" group-title="ایران • فیلم",GEM TV
 https://ca-rt.onetv.app/gem/index-0.m3u8?token=onetv202
 #EXTINF:-1 tvg-logo="https://gemgroup.tv/assets/images/channels/icon_17.png" tvg-id="GEMTVPlus.tr" group-title="ایران • فیلم",GEM TV +
@@ -280,7 +280,7 @@ https://api.polpeisa.arianadevs.com/st/QuranTV.ir
 #EXTINF:-1 tvg-id="EPlanetTV.ir" group-title="ایران • مستند",EPlanet TV
 https://api.polpeisa.arianadevs.com/st/EPlanetTV.ir
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ENvOMDQ.png" tvg-id="GEMNature.tr" group-title="ایران • مستند",GEM Nature
-https://ca-rt.onetv.app/gemnature/index-0.m3u8?token=onetv202
+https://api.polpeisa.arianadevs.com/st/GEMNature.tr
 #EXTINF:-1 tvg-id="PersianaDocs.fr" group-title="ایران • مستند",Persiana Docs
 https://api.polpeisa.arianadevs.com/st/PersianaDocs.fr
 #EXTINF:-1 tvg-id="PersianaTravel.fr" group-title="ایران • مستند",Persiana Travel
@@ -296,9 +296,9 @@ https://api.polpeisa.arianadevs.com/st/AvangTV.us
 #EXTINF:-1 tvg-logo="https://i.imgur.com/8LgdPst.png" tvg-id="GEM24B.tr" group-title="ایران • موسیقی",GEM 24B
 https://ca-rt.onetv.app/gem24b/index-0.m3u8?token=onetv202
 #EXTINF:-1 tvg-logo="https://i.imgur.com/qlI7o7V.png" tvg-id="GEMMifa.tr" group-title="ایران • موسیقی",GEM Mifa
-https://ca-rt.onetv.app/gemmifa/index-0.m3u8?token=onetv202
+https://api.polpeisa.arianadevs.com/st/GEMMifa.tr
 #EXTINF:-1 tvg-logo="https://i.imgur.com/8FIAqR5.png" tvg-id="GEMMifaPlus.tr" group-title="ایران • موسیقی",GEM Mifa +
-https://ca-rt.onetv.app/gemmifaplus/index-0.m3u8?token=onetv202
+https://api.polpeisa.arianadevs.com/st/GEMMifaPlus.tr
 #EXTINF:-1 tvg-logo="https://i.imgur.com/zhCgoru.png" tvg-id="HighVisionTV.us" group-title="ایران • موسیقی",High Vision TV
 https://streamer1.connectto.com/HIGHVISION_WEB_1205/index.m3u8
 #EXTINF:-1 tvg-id="PersianaFolk.fr" group-title="ایران • موسیقی",Persiana Folk
@@ -310,9 +310,9 @@ https://api.polpeisa.arianadevs.com/st/RJTV.us
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Wu8MBb7.png" tvg-id="T2TV.ir" group-title="ایران • موسیقی",T2 TV
 https://api.polpeisa.arianadevs.com/st/T2TV.ir
 #EXTINF:-1 tvg-logo="https://i.imgur.com/7FQxaII.png" tvg-id="GEMFit.tr" group-title="ایران • ورزش",GEM Fit
-https://ca-rt.onetv.app/gemfit/index-0.m3u8?token=onetv202
+https://api.polpeisa.arianadevs.com/st/GEMFit.tr
 #EXTINF:-1 tvg-logo="https://www.gemgroup.tv/assets/images/channels/icon_34.png" tvg-id="GEMSport.tr" group-title="ایران • ورزش",GEM Sport
-https://api.polpeisa.arianadevs.com/st/GEMSport.tr
+https://steep-wildflower-284d.nhhwkiszzzvcuojxdo.workers.dev/?url=https://gg.hls2.xyz/live/IR+-+GEM+Sport/chunks.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/IRIB_TV3_LOGO.svg/960px-IRIB_TV3_LOGO.svg.png" tvg-id="IRIB3.ir" group-title="ایران • ورزش",IRIB 3 (1082p)
 https://api.polpeisa.arianadevs.com/st/IRIB3.ir
 #EXTINF:-1 tvg-id="PersianaFight.fr" group-title="ایران • ورزش",Persiana Fight
@@ -330,9 +330,9 @@ https://ca-rt.onetv.app/gemcomedy/index-0.m3u8?token=onetv202
 #EXTINF:-1 tvg-logo="https://i.imgur.com/DBZ3Pi5.png" tvg-id="PersianaComedy.fr" group-title="ایران • کمدی",Persiana Comedy
 https://api.polpeisa.arianadevs.com/st/PersianaComedy.fr
 #EXTINF:-1 tvg-logo="https://i.imgur.com/jK8yzj2.png" tvg-id="GEMJunior.tr" group-title="ایران • کودکان",GEM Junior
-https://ca-rt.onetv.app/gemjunior/index-0.m3u8?token=onetv202
+https://api.polpeisa.arianadevs.com/st/GEMJunior.tr
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ArkjaFk.png" tvg-id="GEMKids.tr" group-title="ایران • کودکان",GEM Kids
-https://ca-rt.onetv.app/gemkids/index-0.m3u8?token=onetv202
+https://api.polpeisa.arianadevs.com/st/GEMKids.tr
 #EXTINF:-1 tvg-logo="https://i.imgur.com/l8XMKTT.png" tvg-id="HodHodFarsiTV.ir" group-title="ایران • کودکان",HodHod Farsi TV
 https://api.polpeisa.arianadevs.com/st/HodHodFarsiTV.ir
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/IRIB_Omid.svg/500px-IRIB_Omid.svg.png" tvg-id="IRIBOmid.ir" group-title="ایران • کودکان",IRIB Omid
@@ -368,9 +368,9 @@ https://api.polpeisa.arianadevs.com/st/MaawjTV.af
 #EXTINF:-1 tvg-logo="https://i.imgur.com/t9wYYY9.png" tvg-id="PayameAfghanTV.us" group-title="افغانستان • عمومی",Payam-e-Afghan TV
 https://api.polpeisa.arianadevs.com/st/PayameAfghanTV.us
 #EXTINF:-1 tvg-logo="https://i.imgur.com/pJU2KPh.png" tvg-id="RTA.af" group-title="افغانستان • عمومی",RTA
-https://rta-tv.akamaized.net/live/SD/RTA-1/RTA/RTA-1.m3u8
+https://api.polpeisa.arianadevs.com/st/RTA.af
 #EXTINF:-1 tvg-logo="https://rta.af/artmedia/2022/12/rta-logo-final-300x185.png" tvg-id="RTAEducation.af" group-title="افغانستان • عمومی",RTA Education
-https://rta-tv.akamaized.net/live/SD/RTA-4/RTA/RTA-4.m3u8
+https://api.polpeisa.arianadevs.com/st/RTAEducation.af
 #EXTINF:-1 tvg-logo="https://i.imgur.com/edGyj5H.png" tvg-id="TamadonTV.af" group-title="افغانستان • عمومی",Tamadon TV
 https://api.polpeisa.arianadevs.com/st/TamadonTV.af
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/c/ca/TOLO_TV_logo_2016.png" tvg-id="ToloTV.af" group-title="افغانستان • عمومی",Tolo TV
@@ -392,4 +392,4 @@ https://api.polpeisa.arianadevs.com/st/ImanTV.us
 #EXTINF:-1 tvg-logo="https://i.imgur.com/yj8RNnG.png" tvg-id="AMC.af" group-title="افغانستان • موسیقی",AMC
 https://api.polpeisa.arianadevs.com/st/AMC.af
 #EXTINF:-1 tvg-logo="https://i.imgur.com/2MDjU7x.png" tvg-id="KayhanTV.af" group-title="افغانستان • موسیقی",Kayhan TV
-https://api.polpeisa.arianadevs.com/st/KayhanTV.af
+https://playout395.livestreamingcdn.com/live/Stream1/playlist.m3u8
