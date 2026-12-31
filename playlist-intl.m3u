@@ -149,8 +149,6 @@ https://api.polpeisa.arianadevs.com/st/MahabadTV.ir
 https://api.polpeisa.arianadevs.com/st/NoorTV.ir
 #EXTINF:-1 tvg-logo="https://i.imgur.com/RQ5DzEE.png" tvg-id="ParsTV.us" group-title="ایران • عمومی",Pars TV
 https://api.polpeisa.arianadevs.com/st/ParsTV.us
-#EXTINF:-1 tvg-logo="https://i.imgur.com/50JzsmH.png" tvg-id="PBCTapeshTV.us" group-title="ایران • عمومی",PBC Tapesh TV
-https://api.polpeisa.arianadevs.com/st/PBCTapeshTV.us
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/QazvinTV.svg/960px-QazvinTV.svg.png" tvg-id="QazvinTV.ir" group-title="ایران • عمومی",Qazvin TV
 https://api.polpeisa.arianadevs.com/st/QazvinTV.ir
 #EXTINF:-1 tvg-logo="https://static.telewebion.com/channelsLogo/85f466a7-7d17-4ce8-bee6-13da4ff5deb1/default" tvg-id="RazaviTV.ir" group-title="ایران • عمومی",Razavi TV
@@ -289,8 +287,6 @@ https://api.polpeisa.arianadevs.com/st/PersianaTravel.fr
 https://api.polpeisa.arianadevs.com/st/4Music.fr
 #EXTINF:-1 tvg-logo="https://www.aparatchi.com/images/chanells-logo/4kurd.svg" tvg-id="4Kurd.fr" group-title="ایران • موسیقی",4Kurd
 https://api.polpeisa.arianadevs.com/st/4Kurd.fr
-#EXTINF:-1 tvg-logo="https://i.imgur.com/LctanF8.png" tvg-id="AFNTV.ir" group-title="ایران • موسیقی",AFN TV
-https://api.polpeisa.arianadevs.com/st/AFNTV.ir
 #EXTINF:-1 tvg-logo="https://i.imgur.com/3I1n7fO.png" tvg-id="AvangTV.us" group-title="ایران • موسیقی",Avang TV
 https://api.polpeisa.arianadevs.com/st/AvangTV.us
 #EXTINF:-1 tvg-logo="https://i.imgur.com/8LgdPst.png" tvg-id="GEM24B.tr" group-title="ایران • موسیقی",GEM 24B
@@ -312,7 +308,7 @@ https://api.polpeisa.arianadevs.com/st/T2TV.ir
 #EXTINF:-1 tvg-logo="https://i.imgur.com/7FQxaII.png" tvg-id="GEMFit.tr" group-title="ایران • ورزش",GEM Fit
 https://api.polpeisa.arianadevs.com/st/GEMFit.tr
 #EXTINF:-1 tvg-logo="https://www.gemgroup.tv/assets/images/channels/icon_34.png" tvg-id="GEMSport.tr" group-title="ایران • ورزش",GEM Sport
-https://steep-wildflower-284d.nhhwkiszzzvcuojxdo.workers.dev/?url=https://gg.hls2.xyz/live/IR+-+GEM+Sport/chunks.m3u8
+https://api.polpeisa.arianadevs.com/st/GEMSport.tr
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/IRIB_TV3_LOGO.svg/960px-IRIB_TV3_LOGO.svg.png" tvg-id="IRIB3.ir" group-title="ایران • ورزش",IRIB 3 (1082p)
 https://api.polpeisa.arianadevs.com/st/IRIB3.ir
 #EXTINF:-1 tvg-id="PersianaFight.fr" group-title="ایران • ورزش",Persiana Fight
@@ -392,4 +388,4 @@ https://api.polpeisa.arianadevs.com/st/ImanTV.us
 #EXTINF:-1 tvg-logo="https://i.imgur.com/yj8RNnG.png" tvg-id="AMC.af" group-title="افغانستان • موسیقی",AMC
 https://api.polpeisa.arianadevs.com/st/AMC.af
 #EXTINF:-1 tvg-logo="https://i.imgur.com/2MDjU7x.png" tvg-id="KayhanTV.af" group-title="افغانستان • موسیقی",Kayhan TV
-https://playout395.livestreamingcdn.com/live/Stream1/playlist.m3u8
+https://api.polpeisa.arianadevs.com/st/KayhanTV.af
