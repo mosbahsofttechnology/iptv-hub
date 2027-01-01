@@ -2,7 +2,7 @@
 #EXTINF:-1 tvg-logo="https://i.imgur.com/SMtSinK.png" tvg-id="GEMFood.tr" group-title="ایران • آشپزی",GEM Food
 https://api.polpeisa.arianadevs.com/st/GEMFood.tr
 #EXTINF:-1 tvg-logo="https://i.imgur.com/GYfsHh9.png" tvg-id="PayamJavanTV.us" group-title="ایران • آموزش",Payam Javan TV
-https://uni01rtmp.tulix.tv/kensecure/pjtv.stream/playlist.m3u8
+https://api.polpeisa.arianadevs.com/st/PayamJavanTV.us
 #EXTINF:-1 tvg-id="PersianaMedical.fr" group-title="ایران • آموزش",Persiana Medical
 https://api.polpeisa.arianadevs.com/st/PersianaMedical.fr
 #EXTINF:-1 tvg-logo="https://i.imgur.com/55RpaF3.png" tvg-id="IranInternational.uk" group-title="ایران • خبری",Iran International
@@ -278,9 +278,9 @@ https://api.polpeisa.arianadevs.com/st/PayvandTV.ir
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/d/df/Quarntvlogo.png" tvg-id="QuranTV.ir" group-title="ایران • مذهبی",Quran TV
 https://api.polpeisa.arianadevs.com/st/QuranTV.ir
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Jh5ADee.png" tvg-id="RasoulallahTv.ir" group-title="ایران • مذهبی",RasoulallahTv
-https://avr.host247.net/live/rasoulallahtv/playlist.m3u8
+https://api.polpeisa.arianadevs.com/st/RasoulallahTv.ir
 #EXTINF:-1 tvg-logo="https://i.imgur.com/BT7EtfB.png" tvg-id="WiseHumanTv.ir" group-title="ایران • مذهبی",WiseHumanTv
-https://avr.host247.net/live/WiseHumanTv/playlist.m3u8
+https://api.polpeisa.arianadevs.com/st/WiseHumanTv.ir
 #EXTINF:-1 tvg-id="EPlanetTV.ir" group-title="ایران • مستند",EPlanet TV
 https://api.polpeisa.arianadevs.com/st/EPlanetTV.ir
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ENvOMDQ.png" tvg-id="GEMNature.tr" group-title="ایران • مستند",GEM Nature
@@ -322,7 +322,7 @@ https://api.polpeisa.arianadevs.com/st/IRIB3.ir
 #EXTINF:-1 tvg-id="PersianaFight.fr" group-title="ایران • ورزش",Persiana Fight
 https://api.polpeisa.arianadevs.com/st/PersianaFight.fr
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/f/f5/Iribvarzesh2022.png/960px-Iribvarzesh2022.png" tvg-id="VarzeshTV.ir" group-title="ایران • ورزش",Varzesh TV
-https://api.polpeisa.arianadevs.com/st/VarzeshTV.ir
+https://ncdn.telewebion.ir/varzesh/live/playlist.m3u8
 #EXTINF:-1 tvg-id="ClassicTV.ir" group-title="ایران • کلاسیک",Classic TV
 https://api.polpeisa.arianadevs.com/st/ClassicTV.ir
 #EXTINF:-1 tvg-logo="https://i.imgur.com/25BhuOf.png" tvg-id="GEMClassic.tr" group-title="ایران • کلاسیک",GEM Classic
@@ -370,7 +370,8 @@ https://api.polpeisa.arianadevs.com/st/HewadTV.af
 #EXTINF:-1 tvg-logo="https://maawj.tv/wp-content/uploads/2025/03/favicon.png" tvg-id="MaawjTV.af" group-title="افغانستان • عمومی",Maawj TV
 https://api.polpeisa.arianadevs.com/st/MaawjTV.af
 #EXTINF:-1 tvg-logo="https://i.imgur.com/t9wYYY9.png" tvg-id="PayameAfghanTV.us" group-title="افغانستان • عمومی",Payam-e-Afghan TV
-https://api.polpeisa.arianadevs.com/st/PayameAfghanTV.us
+#EXTVLCOPT:http-referrer=https://www.parsatv.com/
+https://g5nl6xx5lpq6-hls-live.5centscdn.com/live1234/2621b29e501b445fabf227b086123b70.sdp/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/pJU2KPh.png" tvg-id="RTA.af" group-title="افغانستان • عمومی",RTA
 https://api.polpeisa.arianadevs.com/st/RTA.af
 #EXTINF:-1 tvg-logo="https://rta.af/artmedia/2022/12/rta-logo-final-300x185.png" tvg-id="RTAEducation.af" group-title="افغانستان • عمومی",RTA Education
