@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2027-01-01T21:43:48Z",
+ "updated_at": "2027-01-02T10:33:30Z",
  "channels": [
   {
    "id": "11TV.af",
@@ -1547,16 +1547,16 @@
    "active": 0,
    "status": "dead",
    "http_code": 404,
-   "latency_ms": 285,
-   "last_checked_at": "2027-01-01T21:43:09Z",
+   "latency_ms": 183,
+   "last_checked_at": "2027-01-02T10:32:07Z",
    "last_ok_at": null,
-   "fail_streak": 17,
+   "fail_streak": 18,
    "browser_ok": null,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "1TV.af",
@@ -1566,18 +1566,18 @@
    "source": "manual",
    "priority": 100,
    "active": 1,
-   "status": "ok",
-   "http_code": 206,
-   "latency_ms": 4293,
-   "last_checked_at": "2027-01-01T21:43:13Z",
+   "status": "unstable",
+   "http_code": null,
+   "latency_ms": 10436,
+   "last_checked_at": "2027-01-02T10:32:17Z",
    "last_ok_at": "2027-01-01T21:43:13Z",
    "fail_streak": 0,
-   "browser_ok": 1,
+   "browser_ok": null,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "247BoxTV.ir",
@@ -1589,16 +1589,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 806,
-   "last_checked_at": "2027-01-01T21:43:09Z",
-   "last_ok_at": "2027-01-01T21:43:09Z",
+   "latency_ms": 871,
+   "last_checked_at": "2027-01-02T10:32:08Z",
+   "last_ok_at": "2027-01-02T10:32:08Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "4Afghanistan.fr",
@@ -1610,16 +1610,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 1253,
-   "last_checked_at": "2027-01-01T21:43:10Z",
-   "last_ok_at": "2027-01-01T21:43:10Z",
+   "latency_ms": 1287,
+   "last_checked_at": "2027-01-02T10:32:08Z",
+   "last_ok_at": "2027-01-02T10:32:08Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "4Kurd.fr",
@@ -1631,16 +1631,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 770,
-   "last_checked_at": "2027-01-01T21:43:09Z",
-   "last_ok_at": "2027-01-01T21:43:09Z",
+   "latency_ms": 707,
+   "last_checked_at": "2027-01-02T10:32:07Z",
+   "last_ok_at": "2027-01-02T10:32:07Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "4Music.fr",
@@ -1652,16 +1652,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 753,
-   "last_checked_at": "2027-01-01T21:43:09Z",
-   "last_ok_at": "2027-01-01T21:43:09Z",
+   "latency_ms": 872,
+   "last_checked_at": "2027-01-02T10:32:08Z",
+   "last_ok_at": "2027-01-02T10:32:08Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "4UTV.tr",
@@ -1673,16 +1673,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 822,
-   "last_checked_at": "2027-01-01T21:43:10Z",
-   "last_ok_at": "2027-01-01T21:43:10Z",
+   "latency_ms": 826,
+   "last_checked_at": "2027-01-02T10:32:08Z",
+   "last_ok_at": "2027-01-02T10:32:08Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "ABNAfghanistan.us",
@@ -1694,16 +1694,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 95,
-   "last_checked_at": "2027-01-01T21:43:09Z",
-   "last_ok_at": "2027-01-01T21:43:09Z",
+   "latency_ms": 94,
+   "last_checked_at": "2027-01-02T10:32:07Z",
+   "last_ok_at": "2027-01-02T10:32:07Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "AFNTV.ir",
@@ -1715,16 +1715,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 256,
-   "last_checked_at": "2027-01-01T21:43:09Z",
-   "last_ok_at": "2027-01-01T21:43:09Z",
+   "latency_ms": 258,
+   "last_checked_at": "2027-01-02T10:32:07Z",
+   "last_ok_at": "2027-01-02T10:32:07Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "AMC.af",
@@ -1736,16 +1736,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 1293,
-   "last_checked_at": "2027-01-01T21:43:10Z",
-   "last_ok_at": "2027-01-01T21:43:10Z",
+   "latency_ms": 1243,
+   "last_checked_at": "2027-01-02T10:32:08Z",
+   "last_ok_at": "2027-01-02T10:32:08Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "AVASeries.ir",
@@ -1757,16 +1757,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 774,
-   "last_checked_at": "2027-01-01T21:43:09Z",
-   "last_ok_at": "2027-01-01T21:43:09Z",
+   "latency_ms": 845,
+   "last_checked_at": "2027-01-02T10:32:08Z",
+   "last_ok_at": "2027-01-02T10:32:08Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "AbadanTV.ir",
@@ -1778,16 +1778,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 4164,
-   "last_checked_at": "2027-01-01T21:43:13Z",
-   "last_ok_at": "2027-01-01T21:43:13Z",
+   "latency_ms": 4200,
+   "last_checked_at": "2027-01-02T10:32:11Z",
+   "last_ok_at": "2027-01-02T10:32:11Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "AfghanNobelMovies.ca",
@@ -1799,8 +1799,8 @@
    "active": 1,
    "status": "unstable",
    "http_code": null,
-   "latency_ms": 10116,
-   "last_checked_at": "2027-01-01T21:43:19Z",
+   "latency_ms": 10112,
+   "last_checked_at": "2027-01-02T10:32:17Z",
    "last_ok_at": null,
    "fail_streak": 0,
    "browser_ok": null,
@@ -1808,7 +1808,7 @@
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "AfghanNobelTV.ca",
@@ -1820,8 +1820,8 @@
    "active": 1,
    "status": "unstable",
    "http_code": null,
-   "latency_ms": 10116,
-   "last_checked_at": "2027-01-01T21:43:19Z",
+   "latency_ms": 10108,
+   "last_checked_at": "2027-01-02T10:32:17Z",
    "last_ok_at": null,
    "fail_streak": 0,
    "browser_ok": null,
@@ -1829,7 +1829,7 @@
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "AfghanistanInternational.uk",
@@ -1841,16 +1841,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 966,
-   "last_checked_at": "2027-01-01T21:43:10Z",
-   "last_ok_at": "2027-01-01T21:43:10Z",
+   "latency_ms": 1529,
+   "last_checked_at": "2027-01-02T10:32:08Z",
+   "last_ok_at": "2027-01-02T10:32:08Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "AflakTV.ir",
@@ -1862,16 +1862,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 4063,
-   "last_checked_at": "2027-01-01T21:43:13Z",
-   "last_ok_at": "2027-01-01T21:43:13Z",
+   "latency_ms": 4164,
+   "last_checked_at": "2027-01-02T10:32:11Z",
+   "last_ok_at": "2027-01-02T10:32:11Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "AfraFilm.ir",
@@ -1883,16 +1883,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 866,
-   "last_checked_at": "2027-01-01T21:43:10Z",
-   "last_ok_at": "2027-01-01T21:43:10Z",
+   "latency_ms": 1068,
+   "last_checked_at": "2027-01-02T10:32:08Z",
+   "last_ok_at": "2027-01-02T10:32:08Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "AfraSeries.ir",
@@ -1904,16 +1904,16 @@
    "active": 0,
    "status": "dead",
    "http_code": 404,
-   "latency_ms": 629,
-   "last_checked_at": "2027-01-01T21:43:09Z",
+   "latency_ms": 525,
+   "last_checked_at": "2027-01-02T10:32:07Z",
    "last_ok_at": null,
-   "fail_streak": 80,
+   "fail_streak": 81,
    "browser_ok": null,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "AftabTV.ir",
@@ -1925,16 +1925,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 4343,
-   "last_checked_at": "2027-01-01T21:43:13Z",
-   "last_ok_at": "2027-01-01T21:43:13Z",
+   "latency_ms": 4246,
+   "last_checked_at": "2027-01-02T10:32:11Z",
+   "last_ok_at": "2027-01-02T10:32:11Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "AlWilayah.ir",
@@ -1946,16 +1946,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 1102,
-   "last_checked_at": "2027-01-01T21:43:10Z",
-   "last_ok_at": "2027-01-01T21:43:10Z",
+   "latency_ms": 1086,
+   "last_checked_at": "2027-01-02T10:32:08Z",
+   "last_ok_at": "2027-01-02T10:32:08Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "AlZahraTVTurkish.tr",
@@ -1967,16 +1967,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 1136,
-   "last_checked_at": "2027-01-01T21:43:10Z",
-   "last_ok_at": "2027-01-01T21:43:10Z",
+   "latency_ms": 1338,
+   "last_checked_at": "2027-01-02T10:32:08Z",
+   "last_ok_at": "2027-01-02T10:32:08Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "AlborzTV.ir",
@@ -1988,16 +1988,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 4305,
-   "last_checked_at": "2027-01-01T21:43:13Z",
-   "last_ok_at": "2027-01-01T21:43:13Z",
+   "latency_ms": 3939,
+   "last_checked_at": "2027-01-02T10:32:11Z",
+   "last_ok_at": "2027-01-02T10:32:11Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "AmouzeshTV.ir",
@@ -2009,16 +2009,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 5073,
-   "last_checked_at": "2027-01-01T21:43:14Z",
-   "last_ok_at": "2027-01-01T21:43:14Z",
+   "latency_ms": 4072,
+   "last_checked_at": "2027-01-02T10:32:11Z",
+   "last_ok_at": "2027-01-02T10:32:11Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "AmuTV.us",
@@ -2030,16 +2030,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 2635,
-   "last_checked_at": "2027-01-01T21:43:11Z",
-   "last_ok_at": "2027-01-01T21:43:11Z",
+   "latency_ms": 2191,
+   "last_checked_at": "2027-01-02T10:32:09Z",
+   "last_ok_at": "2027-01-02T10:32:09Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "AraTV.ir",
@@ -2051,16 +2051,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 4273,
-   "last_checked_at": "2027-01-01T21:43:13Z",
-   "last_ok_at": "2027-01-01T21:43:13Z",
+   "latency_ms": 3976,
+   "last_checked_at": "2027-01-02T10:32:11Z",
+   "last_ok_at": "2027-01-02T10:32:11Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "AraxTV.ir",
@@ -2072,16 +2072,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 894,
-   "last_checked_at": "2027-01-01T21:43:10Z",
-   "last_ok_at": "2027-01-01T21:43:10Z",
+   "latency_ms": 859,
+   "last_checked_at": "2027-01-02T10:32:08Z",
+   "last_ok_at": "2027-01-02T10:32:08Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "ArkoTV.ir",
@@ -2093,16 +2093,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 785,
-   "last_checked_at": "2027-01-01T21:43:10Z",
-   "last_ok_at": "2027-01-01T21:43:10Z",
+   "latency_ms": 818,
+   "last_checked_at": "2027-01-02T10:32:08Z",
+   "last_ok_at": "2027-01-02T10:32:08Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "ArvanTV.ir",
@@ -2114,16 +2114,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 1141,
-   "last_checked_at": "2027-01-01T21:43:10Z",
-   "last_ok_at": "2027-01-01T21:43:10Z",
+   "latency_ms": 1112,
+   "last_checked_at": "2027-01-02T10:32:08Z",
+   "last_ok_at": "2027-01-02T10:32:08Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "AsilTV.ir",
@@ -2135,16 +2135,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 1809,
-   "last_checked_at": "2027-01-01T21:43:12Z",
-   "last_ok_at": "2027-01-01T21:43:12Z",
+   "latency_ms": 2457,
+   "last_checked_at": "2027-01-02T10:32:11Z",
+   "last_ok_at": "2027-01-02T10:32:11Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "AtrakTV.ir",
@@ -2156,16 +2156,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 4244,
-   "last_checked_at": "2027-01-01T21:43:14Z",
-   "last_ok_at": "2027-01-01T21:43:14Z",
+   "latency_ms": 3373,
+   "last_checked_at": "2027-01-02T10:32:12Z",
+   "last_ok_at": "2027-01-02T10:32:12Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "AtrinaTV.ir",
@@ -2177,16 +2177,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 1130,
-   "last_checked_at": "2027-01-01T21:43:11Z",
-   "last_ok_at": "2027-01-01T21:43:11Z",
+   "latency_ms": 1176,
+   "last_checked_at": "2027-01-02T10:32:10Z",
+   "last_ok_at": "2027-01-02T10:32:10Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "AvangTV.us",
@@ -2198,16 +2198,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 840,
-   "last_checked_at": "2027-01-01T21:43:11Z",
-   "last_ok_at": "2027-01-01T21:43:11Z",
+   "latency_ms": 790,
+   "last_checked_at": "2027-01-02T10:32:09Z",
+   "last_ok_at": "2027-01-02T10:32:09Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "BaharTV.af",
@@ -2219,16 +2219,16 @@
    "active": 0,
    "status": "dead",
    "http_code": 404,
-   "latency_ms": 141,
-   "last_checked_at": "2027-01-01T21:43:10Z",
+   "latency_ms": 125,
+   "last_checked_at": "2027-01-02T10:32:09Z",
    "last_ok_at": null,
-   "fail_streak": 80,
+   "fail_streak": 81,
    "browser_ok": null,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "BaranTV.ir",
@@ -2240,16 +2240,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 4199,
-   "last_checked_at": "2027-01-01T21:43:14Z",
-   "last_ok_at": "2027-01-01T21:43:14Z",
+   "latency_ms": 3416,
+   "last_checked_at": "2027-01-02T10:32:12Z",
+   "last_ok_at": "2027-01-02T10:32:12Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "BoushehrTV.ir",
@@ -2261,16 +2261,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 3880,
-   "last_checked_at": "2027-01-01T21:43:14Z",
-   "last_ok_at": "2027-01-01T21:43:14Z",
+   "latency_ms": 5156,
+   "last_checked_at": "2027-01-02T10:32:14Z",
+   "last_ok_at": "2027-01-02T10:32:14Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "BravoFarsiTV.ir",
@@ -2282,16 +2282,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 1229,
-   "last_checked_at": "2027-01-01T21:43:12Z",
-   "last_ok_at": "2027-01-01T21:43:12Z",
+   "latency_ms": 1100,
+   "last_checked_at": "2027-01-02T10:32:10Z",
+   "last_ok_at": "2027-01-02T10:32:10Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "CafeFilm.ir",
@@ -2303,16 +2303,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 747,
-   "last_checked_at": "2027-01-01T21:43:11Z",
-   "last_ok_at": "2027-01-01T21:43:11Z",
+   "latency_ms": 746,
+   "last_checked_at": "2027-01-02T10:32:09Z",
+   "last_ok_at": "2027-01-02T10:32:09Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "CafeTradeTV.ir",
@@ -2324,16 +2324,16 @@
    "active": 0,
    "status": "dead",
    "http_code": null,
-   "latency_ms": 29,
-   "last_checked_at": "2027-01-01T21:43:11Z",
+   "latency_ms": 14,
+   "last_checked_at": "2027-01-02T10:32:09Z",
    "last_ok_at": "2026-12-06T12:06:45Z",
-   "fail_streak": 45,
+   "fail_streak": 46,
    "browser_ok": null,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "ClassicTV.ir",
@@ -2345,16 +2345,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 791,
-   "last_checked_at": "2027-01-01T21:43:11Z",
-   "last_ok_at": "2027-01-01T21:43:11Z",
+   "latency_ms": 894,
+   "last_checked_at": "2027-01-02T10:32:10Z",
+   "last_ok_at": "2027-01-02T10:32:10Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "DatisTV.ir",
@@ -2366,16 +2366,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 764,
-   "last_checked_at": "2027-01-01T21:43:11Z",
-   "last_ok_at": "2027-01-01T21:43:11Z",
+   "latency_ms": 751,
+   "last_checked_at": "2027-01-02T10:32:09Z",
+   "last_ok_at": "2027-01-02T10:32:09Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "DatisTV.ir",
@@ -2387,16 +2387,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 1135,
-   "last_checked_at": "2027-01-01T21:43:12Z",
-   "last_ok_at": "2027-01-01T21:43:12Z",
+   "latency_ms": 1127,
+   "last_checked_at": "2027-01-02T10:32:10Z",
+   "last_ok_at": "2027-01-02T10:32:10Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "DejTV.ir",
@@ -2408,16 +2408,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 859,
-   "last_checked_at": "2027-01-01T21:43:12Z",
-   "last_ok_at": "2027-01-01T21:43:12Z",
+   "latency_ms": 741,
+   "last_checked_at": "2027-01-02T10:32:10Z",
+   "last_ok_at": "2027-01-02T10:32:10Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "DenaTV.ir",
@@ -2429,16 +2429,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 3929,
-   "last_checked_at": "2027-01-01T21:43:15Z",
-   "last_ok_at": "2027-01-01T21:43:15Z",
+   "latency_ms": 4326,
+   "last_checked_at": "2027-01-02T10:32:14Z",
+   "last_ok_at": "2027-01-02T10:32:14Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "DunyaNawTV.af",
@@ -2451,15 +2451,15 @@
    "status": "ok",
    "http_code": 206,
    "latency_ms": 739,
-   "last_checked_at": "2027-01-01T21:43:12Z",
-   "last_ok_at": "2027-01-01T21:43:12Z",
+   "last_checked_at": "2027-01-02T10:32:10Z",
+   "last_ok_at": "2027-01-02T10:32:10Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "EPlanetTV.ir",
@@ -2471,16 +2471,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 1186,
-   "last_checked_at": "2027-01-01T21:43:13Z",
-   "last_ok_at": "2027-01-01T21:43:13Z",
+   "latency_ms": 1113,
+   "last_checked_at": "2027-01-02T10:32:11Z",
+   "last_ok_at": "2027-01-02T10:32:11Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "EkranMovies.ir",
@@ -2492,8 +2492,8 @@
    "active": 1,
    "status": "geo",
    "http_code": 403,
-   "latency_ms": 82,
-   "last_checked_at": "2027-01-01T21:43:12Z",
+   "latency_ms": 110,
+   "last_checked_at": "2027-01-02T10:32:10Z",
    "last_ok_at": null,
    "fail_streak": 1,
    "browser_ok": null,
@@ -2501,7 +2501,7 @@
    "ir_status": "unstable",
    "intl_ok": 0,
    "intl_status": "geo",
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "Energy.ir",
@@ -2513,16 +2513,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 3633,
-   "last_checked_at": "2027-01-01T21:43:16Z",
-   "last_ok_at": "2027-01-01T21:43:16Z",
+   "latency_ms": 3497,
+   "last_checked_at": "2027-01-02T10:32:14Z",
+   "last_ok_at": "2027-01-02T10:32:14Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "ErfanHalghehTV.ca",
@@ -2534,16 +2534,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 873,
-   "last_checked_at": "2027-01-01T21:43:13Z",
-   "last_ok_at": "2027-01-01T21:43:13Z",
+   "latency_ms": 851,
+   "last_checked_at": "2027-01-02T10:32:11Z",
+   "last_ok_at": "2027-01-02T10:32:11Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "EshraghNetwork.ir",
@@ -2555,16 +2555,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 4094,
-   "last_checked_at": "2027-01-01T21:43:16Z",
-   "last_ok_at": "2027-01-01T21:43:16Z",
+   "latency_ms": 2991,
+   "last_checked_at": "2027-01-02T10:32:13Z",
+   "last_ok_at": "2027-01-02T10:32:13Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "EslahTV.af",
@@ -2576,16 +2576,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 754,
-   "last_checked_at": "2027-01-01T21:43:13Z",
-   "last_ok_at": "2027-01-01T21:43:13Z",
+   "latency_ms": 706,
+   "last_checked_at": "2027-01-02T10:32:11Z",
+   "last_ok_at": "2027-01-02T10:32:11Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "FX1.ir",
@@ -2597,8 +2597,8 @@
    "active": 1,
    "status": "unstable",
    "http_code": null,
-   "latency_ms": 10015,
-   "last_checked_at": "2027-01-01T21:43:23Z",
+   "latency_ms": 10017,
+   "last_checked_at": "2027-01-02T10:32:21Z",
    "last_ok_at": "2026-11-30T13:54:58Z",
    "fail_streak": 1,
    "browser_ok": null,
@@ -2606,7 +2606,7 @@
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "FX2.ir",
@@ -2618,16 +2618,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 764,
-   "last_checked_at": "2027-01-01T21:43:14Z",
-   "last_ok_at": "2027-01-01T21:43:14Z",
+   "latency_ms": 766,
+   "last_checked_at": "2027-01-02T10:32:12Z",
+   "last_ok_at": "2027-01-02T10:32:12Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "FarsTV.ir",
@@ -2639,16 +2639,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 3974,
-   "last_checked_at": "2027-01-01T21:43:17Z",
-   "last_ok_at": "2027-01-01T21:43:17Z",
+   "latency_ms": 3138,
+   "last_checked_at": "2027-01-02T10:32:14Z",
+   "last_ok_at": "2027-01-02T10:32:14Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "GEM24B.tr",
@@ -2660,8 +2660,8 @@
    "active": 1,
    "status": "geo",
    "http_code": 403,
-   "latency_ms": 71,
-   "last_checked_at": "2027-01-01T21:43:13Z",
+   "latency_ms": 73,
+   "last_checked_at": "2027-01-02T10:32:11Z",
    "last_ok_at": null,
    "fail_streak": 1,
    "browser_ok": null,
@@ -2669,7 +2669,7 @@
    "ir_status": "unstable",
    "intl_ok": 0,
    "intl_status": "geo",
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "GEMBollywood.tr",
@@ -2681,8 +2681,8 @@
    "active": 1,
    "status": "geo",
    "http_code": 403,
-   "latency_ms": 133,
-   "last_checked_at": "2027-01-01T21:43:13Z",
+   "latency_ms": 67,
+   "last_checked_at": "2027-01-02T10:32:11Z",
    "last_ok_at": null,
    "fail_streak": 1,
    "browser_ok": null,
@@ -2690,7 +2690,7 @@
    "ir_status": "unstable",
    "intl_ok": 0,
    "intl_status": "geo",
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "GEMClassic.tr",
@@ -2702,8 +2702,8 @@
    "active": 1,
    "status": "geo",
    "http_code": 403,
-   "latency_ms": 140,
-   "last_checked_at": "2027-01-01T21:43:13Z",
+   "latency_ms": 101,
+   "last_checked_at": "2027-01-02T10:32:11Z",
    "last_ok_at": null,
    "fail_streak": 1,
    "browser_ok": null,
@@ -2711,7 +2711,7 @@
    "ir_status": "unstable",
    "intl_ok": 0,
    "intl_status": "geo",
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "GEMComedy.tr",
@@ -2723,8 +2723,8 @@
    "active": 1,
    "status": "geo",
    "http_code": 403,
-   "latency_ms": 117,
-   "last_checked_at": "2027-01-01T21:43:14Z",
+   "latency_ms": 61,
+   "last_checked_at": "2027-01-02T10:32:11Z",
    "last_ok_at": null,
    "fail_streak": 1,
    "browser_ok": null,
@@ -2732,7 +2732,7 @@
    "ir_status": "unstable",
    "intl_ok": 0,
    "intl_status": "geo",
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "GEMDrama.tr",
@@ -2744,8 +2744,8 @@
    "active": 1,
    "status": "geo",
    "http_code": 403,
-   "latency_ms": 55,
-   "last_checked_at": "2027-01-01T21:43:14Z",
+   "latency_ms": 105,
+   "last_checked_at": "2027-01-02T10:32:11Z",
    "last_ok_at": null,
    "fail_streak": 1,
    "browser_ok": null,
@@ -2753,7 +2753,7 @@
    "ir_status": "unstable",
    "intl_ok": 0,
    "intl_status": "geo",
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "GEMDramaPlus.tr",
@@ -2765,8 +2765,8 @@
    "active": 1,
    "status": "geo",
    "http_code": 403,
-   "latency_ms": 116,
-   "last_checked_at": "2027-01-01T21:43:14Z",
+   "latency_ms": 78,
+   "last_checked_at": "2027-01-02T10:32:11Z",
    "last_ok_at": null,
    "fail_streak": 1,
    "browser_ok": null,
@@ -2774,7 +2774,7 @@
    "ir_status": "unstable",
    "intl_ok": 0,
    "intl_status": "geo",
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "GEMEntertainment.tr",
@@ -2786,8 +2786,8 @@
    "active": 1,
    "status": "geo",
    "http_code": 403,
-   "latency_ms": 108,
-   "last_checked_at": "2027-01-01T21:43:14Z",
+   "latency_ms": 60,
+   "last_checked_at": "2027-01-02T10:32:12Z",
    "last_ok_at": null,
    "fail_streak": 1,
    "browser_ok": null,
@@ -2795,7 +2795,7 @@
    "ir_status": "unstable",
    "intl_ok": 0,
    "intl_status": "geo",
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "GEMFilm.tr",
@@ -2807,8 +2807,8 @@
    "active": 1,
    "status": "geo",
    "http_code": 403,
-   "latency_ms": 64,
-   "last_checked_at": "2027-01-01T21:43:14Z",
+   "latency_ms": 52,
+   "last_checked_at": "2027-01-02T10:32:12Z",
    "last_ok_at": null,
    "fail_streak": 1,
    "browser_ok": null,
@@ -2816,7 +2816,7 @@
    "ir_status": "unstable",
    "intl_ok": 0,
    "intl_status": "geo",
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "GEMFit.tr",
@@ -2828,8 +2828,8 @@
    "active": 1,
    "status": "geo",
    "http_code": 403,
-   "latency_ms": 112,
-   "last_checked_at": "2027-01-01T21:43:14Z",
+   "latency_ms": 79,
+   "last_checked_at": "2027-01-02T10:32:12Z",
    "last_ok_at": null,
    "fail_streak": 1,
    "browser_ok": null,
@@ -2837,7 +2837,7 @@
    "ir_status": "unstable",
    "intl_ok": 0,
    "intl_status": "geo",
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "GEMFood.tr",
@@ -2849,8 +2849,8 @@
    "active": 1,
    "status": "geo",
    "http_code": 403,
-   "latency_ms": 111,
-   "last_checked_at": "2027-01-01T21:43:14Z",
+   "latency_ms": 74,
+   "last_checked_at": "2027-01-02T10:32:12Z",
    "last_ok_at": null,
    "fail_streak": 1,
    "browser_ok": null,
@@ -2858,7 +2858,7 @@
    "ir_status": "unstable",
    "intl_ok": 0,
    "intl_status": "geo",
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "GEMFood.tr",
@@ -2870,8 +2870,8 @@
    "active": 1,
    "status": "geo",
    "http_code": 403,
-   "latency_ms": 349,
-   "last_checked_at": "2027-01-01T21:43:14Z",
+   "latency_ms": 371,
+   "last_checked_at": "2027-01-02T10:32:12Z",
    "last_ok_at": "2026-11-27T23:30:32Z",
    "fail_streak": 0,
    "browser_ok": null,
@@ -2879,7 +2879,7 @@
    "ir_status": "geo",
    "intl_ok": 0,
    "intl_status": "geo",
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "GEMJunior.tr",
@@ -2891,8 +2891,8 @@
    "active": 1,
    "status": "geo",
    "http_code": 403,
-   "latency_ms": 68,
-   "last_checked_at": "2027-01-01T21:43:14Z",
+   "latency_ms": 104,
+   "last_checked_at": "2027-01-02T10:32:12Z",
    "last_ok_at": null,
    "fail_streak": 1,
    "browser_ok": null,
@@ -2900,7 +2900,7 @@
    "ir_status": "unstable",
    "intl_ok": 0,
    "intl_status": "geo",
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "GEMKids.tr",
@@ -2912,8 +2912,8 @@
    "active": 1,
    "status": "geo",
    "http_code": 403,
-   "latency_ms": 66,
-   "last_checked_at": "2027-01-01T21:43:14Z",
+   "latency_ms": 54,
+   "last_checked_at": "2027-01-02T10:32:12Z",
    "last_ok_at": null,
    "fail_streak": 1,
    "browser_ok": null,
@@ -2921,7 +2921,7 @@
    "ir_status": "unstable",
    "intl_ok": 0,
    "intl_status": "geo",
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "GEMLife.tr",
@@ -2933,8 +2933,8 @@
    "active": 1,
    "status": "geo",
    "http_code": 403,
-   "latency_ms": 61,
-   "last_checked_at": "2027-01-01T21:43:14Z",
+   "latency_ms": 124,
+   "last_checked_at": "2027-01-02T10:32:12Z",
    "last_ok_at": null,
    "fail_streak": 1,
    "browser_ok": null,
@@ -2942,7 +2942,7 @@
    "ir_status": "unstable",
    "intl_ok": 0,
    "intl_status": "geo",
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "GEMMifa.tr",
@@ -2954,8 +2954,8 @@
    "active": 1,
    "status": "geo",
    "http_code": 403,
-   "latency_ms": 64,
-   "last_checked_at": "2027-01-01T21:43:14Z",
+   "latency_ms": 148,
+   "last_checked_at": "2027-01-02T10:32:12Z",
    "last_ok_at": null,
    "fail_streak": 1,
    "browser_ok": null,
@@ -2963,7 +2963,7 @@
    "ir_status": "unstable",
    "intl_ok": 0,
    "intl_status": "geo",
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "GEMMifaPlus.tr",
@@ -2975,8 +2975,8 @@
    "active": 1,
    "status": "geo",
    "http_code": 403,
-   "latency_ms": 56,
-   "last_checked_at": "2027-01-01T21:43:14Z",
+   "latency_ms": 131,
+   "last_checked_at": "2027-01-02T10:32:12Z",
    "last_ok_at": null,
    "fail_streak": 1,
    "browser_ok": null,
@@ -2984,7 +2984,7 @@
    "ir_status": "unstable",
    "intl_ok": 0,
    "intl_status": "geo",
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "GEMNature.tr",
@@ -2996,8 +2996,8 @@
    "active": 1,
    "status": "geo",
    "http_code": 403,
-   "latency_ms": 61,
-   "last_checked_at": "2027-01-01T21:43:14Z",
+   "latency_ms": 129,
+   "last_checked_at": "2027-01-02T10:32:12Z",
    "last_ok_at": null,
    "fail_streak": 1,
    "browser_ok": null,
@@ -3005,7 +3005,7 @@
    "ir_status": "unstable",
    "intl_ok": 0,
    "intl_status": "geo",
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "GEMOnyx.tr",
@@ -3017,8 +3017,8 @@
    "active": 1,
    "status": "geo",
    "http_code": 403,
-   "latency_ms": 60,
-   "last_checked_at": "2027-01-01T21:43:14Z",
+   "latency_ms": 87,
+   "last_checked_at": "2027-01-02T10:32:12Z",
    "last_ok_at": null,
    "fail_streak": 1,
    "browser_ok": null,
@@ -3026,7 +3026,7 @@
    "ir_status": "unstable",
    "intl_ok": 0,
    "intl_status": "geo",
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "GEMPixel.tr",
@@ -3038,16 +3038,16 @@
    "active": 0,
    "status": "dead",
    "http_code": null,
-   "latency_ms": 50,
-   "last_checked_at": "2027-01-01T21:43:14Z",
+   "latency_ms": 40,
+   "last_checked_at": "2027-01-02T10:32:12Z",
    "last_ok_at": null,
-   "fail_streak": 55,
+   "fail_streak": 56,
    "browser_ok": null,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "GEMRiver.tr",
@@ -3059,8 +3059,8 @@
    "active": 1,
    "status": "geo",
    "http_code": 403,
-   "latency_ms": 143,
-   "last_checked_at": "2027-01-01T21:43:14Z",
+   "latency_ms": 58,
+   "last_checked_at": "2027-01-02T10:32:12Z",
    "last_ok_at": null,
    "fail_streak": 1,
    "browser_ok": null,
@@ -3068,7 +3068,7 @@
    "ir_status": "unstable",
    "intl_ok": 0,
    "intl_status": "geo",
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "GEMRiverPlus.tr",
@@ -3080,8 +3080,8 @@
    "active": 1,
    "status": "geo",
    "http_code": 403,
-   "latency_ms": 144,
-   "last_checked_at": "2027-01-01T21:43:14Z",
+   "latency_ms": 73,
+   "last_checked_at": "2027-01-02T10:32:12Z",
    "last_ok_at": null,
    "fail_streak": 1,
    "browser_ok": null,
@@ -3089,7 +3089,7 @@
    "ir_status": "unstable",
    "intl_ok": 0,
    "intl_status": "geo",
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "GEMRubix.tr",
@@ -3101,8 +3101,8 @@
    "active": 1,
    "status": "geo",
    "http_code": 403,
-   "latency_ms": 102,
-   "last_checked_at": "2027-01-01T21:43:14Z",
+   "latency_ms": 65,
+   "last_checked_at": "2027-01-02T10:32:12Z",
    "last_ok_at": null,
    "fail_streak": 1,
    "browser_ok": null,
@@ -3110,7 +3110,7 @@
    "ir_status": "unstable",
    "intl_ok": 0,
    "intl_status": "geo",
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "GEMRubixPlus.tr",
@@ -3122,8 +3122,8 @@
    "active": 1,
    "status": "geo",
    "http_code": 403,
-   "latency_ms": 105,
-   "last_checked_at": "2027-01-01T21:43:14Z",
+   "latency_ms": 68,
+   "last_checked_at": "2027-01-02T10:32:12Z",
    "last_ok_at": null,
    "fail_streak": 1,
    "browser_ok": null,
@@ -3131,7 +3131,7 @@
    "ir_status": "unstable",
    "intl_ok": 0,
    "intl_status": "geo",
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "GEMSeriesPlus.tr",
@@ -3143,8 +3143,8 @@
    "active": 1,
    "status": "geo",
    "http_code": 403,
-   "latency_ms": 90,
-   "last_checked_at": "2027-01-01T21:43:14Z",
+   "latency_ms": 54,
+   "last_checked_at": "2027-01-02T10:32:12Z",
    "last_ok_at": null,
    "fail_streak": 1,
    "browser_ok": null,
@@ -3152,7 +3152,7 @@
    "ir_status": "unstable",
    "intl_ok": 0,
    "intl_status": "geo",
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "GEMSport.tr",
@@ -3164,8 +3164,8 @@
    "active": 1,
    "status": "geo",
    "http_code": 403,
-   "latency_ms": 528,
-   "last_checked_at": "2027-01-01T21:43:15Z",
+   "latency_ms": 512,
+   "last_checked_at": "2027-01-02T10:32:13Z",
    "last_ok_at": "2026-11-27T23:30:32Z",
    "fail_streak": 0,
    "browser_ok": null,
@@ -3173,7 +3173,7 @@
    "ir_status": "unstable",
    "intl_ok": 0,
    "intl_status": "geo",
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "GEMTV.tr",
@@ -3185,8 +3185,8 @@
    "active": 1,
    "status": "geo",
    "http_code": 403,
-   "latency_ms": 103,
-   "last_checked_at": "2027-01-01T21:43:14Z",
+   "latency_ms": 104,
+   "last_checked_at": "2027-01-02T10:32:12Z",
    "last_ok_at": null,
    "fail_streak": 1,
    "browser_ok": null,
@@ -3194,7 +3194,7 @@
    "ir_status": "unstable",
    "intl_ok": 0,
    "intl_status": "geo",
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "GEMTVPlus.tr",
@@ -3206,8 +3206,8 @@
    "active": 1,
    "status": "geo",
    "http_code": 403,
-   "latency_ms": 102,
-   "last_checked_at": "2027-01-01T21:43:14Z",
+   "latency_ms": 107,
+   "last_checked_at": "2027-01-02T10:32:12Z",
    "last_ok_at": null,
    "fail_streak": 1,
    "browser_ok": null,
@@ -3215,7 +3215,7 @@
    "ir_status": "unstable",
    "intl_ok": 0,
    "intl_status": "geo",
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "GoldStar.ir",
@@ -3227,16 +3227,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 758,
-   "last_checked_at": "2027-01-01T21:43:15Z",
-   "last_ok_at": "2027-01-01T21:43:15Z",
+   "latency_ms": 720,
+   "last_checked_at": "2027-01-02T10:32:13Z",
+   "last_ok_at": "2027-01-02T10:32:13Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "GolkhaneTv.ir",
@@ -3248,16 +3248,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 3844,
-   "last_checked_at": "2027-01-01T21:43:18Z",
-   "last_ok_at": "2027-01-01T21:43:18Z",
+   "latency_ms": 2973,
+   "last_checked_at": "2027-01-02T10:32:15Z",
+   "last_ok_at": "2027-01-02T10:32:15Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "GrandCinema.tr",
@@ -3269,16 +3269,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 737,
-   "last_checked_at": "2027-01-01T21:43:15Z",
-   "last_ok_at": "2027-01-01T21:43:15Z",
+   "latency_ms": 733,
+   "last_checked_at": "2027-01-02T10:32:13Z",
+   "last_ok_at": "2027-01-02T10:32:13Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "HabibTV.ir",
@@ -3290,16 +3290,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 4687,
-   "last_checked_at": "2027-01-01T21:43:19Z",
-   "last_ok_at": "2027-01-01T21:43:19Z",
+   "latency_ms": 2874,
+   "last_checked_at": "2027-01-02T10:32:15Z",
+   "last_ok_at": "2027-01-02T10:32:15Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "HamedanTV.ir",
@@ -3311,16 +3311,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 5727,
-   "last_checked_at": "2027-01-01T21:43:20Z",
-   "last_ok_at": "2027-01-01T21:43:20Z",
+   "latency_ms": 3050,
+   "last_checked_at": "2027-01-02T10:32:15Z",
+   "last_ok_at": "2027-01-02T10:32:15Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "HamoonTV.ir",
@@ -3332,16 +3332,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 3985,
-   "last_checked_at": "2027-01-01T21:43:18Z",
-   "last_ok_at": "2027-01-01T21:43:18Z",
+   "latency_ms": 3096,
+   "last_checked_at": "2027-01-02T10:32:16Z",
+   "last_ok_at": "2027-01-02T10:32:16Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "HewadTV.af",
@@ -3353,8 +3353,8 @@
    "active": 1,
    "status": "unstable",
    "http_code": null,
-   "latency_ms": 10001,
-   "last_checked_at": "2027-01-01T21:43:25Z",
+   "latency_ms": 10010,
+   "last_checked_at": "2027-01-02T10:32:23Z",
    "last_ok_at": null,
    "fail_streak": 0,
    "browser_ok": null,
@@ -3362,7 +3362,7 @@
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "HighVisionTV.us",
@@ -3374,16 +3374,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 834,
-   "last_checked_at": "2027-01-01T21:43:17Z",
-   "last_ok_at": "2027-01-01T21:43:17Z",
+   "latency_ms": 768,
+   "last_checked_at": "2027-01-02T10:32:14Z",
+   "last_ok_at": "2027-01-02T10:32:14Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "HodHodFarsiTV.ir",
@@ -3395,8 +3395,8 @@
    "active": 1,
    "status": "geo",
    "http_code": 403,
-   "latency_ms": 95,
-   "last_checked_at": "2027-01-01T21:43:16Z",
+   "latency_ms": 68,
+   "last_checked_at": "2027-01-02T10:32:14Z",
    "last_ok_at": null,
    "fail_streak": 0,
    "browser_ok": null,
@@ -3404,7 +3404,7 @@
    "ir_status": "unstable",
    "intl_ok": 0,
    "intl_status": "geo",
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "ICCplus.us",
@@ -3416,16 +3416,16 @@
    "active": 0,
    "status": "dead",
    "http_code": 404,
-   "latency_ms": 293,
-   "last_checked_at": "2027-01-01T21:43:16Z",
+   "latency_ms": 273,
+   "last_checked_at": "2027-01-02T10:32:14Z",
    "last_ok_at": null,
-   "fail_streak": 80,
+   "fail_streak": 81,
    "browser_ok": null,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "ICnet2.ca",
@@ -3437,16 +3437,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 730,
-   "last_checked_at": "2027-01-01T21:43:17Z",
-   "last_ok_at": "2027-01-01T21:43:17Z",
+   "latency_ms": 754,
+   "last_checked_at": "2027-01-02T10:32:14Z",
+   "last_ok_at": "2027-01-02T10:32:14Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "IRIB1.ir",
@@ -3458,16 +3458,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 3958,
-   "last_checked_at": "2027-01-01T21:43:21Z",
-   "last_ok_at": "2027-01-01T21:43:21Z",
+   "latency_ms": 2798,
+   "last_checked_at": "2027-01-02T10:32:17Z",
+   "last_ok_at": "2027-01-02T10:32:17Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "IRIB2.ir",
@@ -3479,8 +3479,8 @@
    "active": 1,
    "status": "unstable",
    "http_code": 401,
-   "latency_ms": 243,
-   "last_checked_at": "2027-01-01T21:43:17Z",
+   "latency_ms": 233,
+   "last_checked_at": "2027-01-02T10:32:14Z",
    "last_ok_at": "2026-12-20T09:30:16Z",
    "fail_streak": 0,
    "browser_ok": null,
@@ -3488,7 +3488,7 @@
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "IRIB2.ir",
@@ -3500,8 +3500,8 @@
    "active": 1,
    "status": "unstable",
    "http_code": 401,
-   "latency_ms": 231,
-   "last_checked_at": "2027-01-01T21:43:17Z",
+   "latency_ms": 216,
+   "last_checked_at": "2027-01-02T10:32:14Z",
    "last_ok_at": "2026-12-27T10:27:31Z",
    "fail_streak": 0,
    "browser_ok": null,
@@ -3509,7 +3509,7 @@
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "IRIB2.ir",
@@ -3521,16 +3521,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 3898,
-   "last_checked_at": "2027-01-01T21:43:21Z",
-   "last_ok_at": "2027-01-01T21:43:21Z",
+   "latency_ms": 3183,
+   "last_checked_at": "2027-01-02T10:32:17Z",
+   "last_ok_at": "2027-01-02T10:32:17Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "IRIB3.ir",
@@ -3542,8 +3542,8 @@
    "active": 1,
    "status": "unstable",
    "http_code": 401,
-   "latency_ms": 234,
-   "last_checked_at": "2027-01-01T21:43:17Z",
+   "latency_ms": 188,
+   "last_checked_at": "2027-01-02T10:32:14Z",
    "last_ok_at": "2026-12-20T09:30:16Z",
    "fail_streak": 0,
    "browser_ok": null,
@@ -3551,7 +3551,7 @@
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "IRIB3.ir",
@@ -3563,8 +3563,8 @@
    "active": 1,
    "status": "unstable",
    "http_code": 401,
-   "latency_ms": 224,
-   "last_checked_at": "2027-01-01T21:43:17Z",
+   "latency_ms": 208,
+   "last_checked_at": "2027-01-02T10:32:14Z",
    "last_ok_at": "2026-12-27T10:27:31Z",
    "fail_streak": 0,
    "browser_ok": null,
@@ -3572,7 +3572,7 @@
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "IRIB3.ir",
@@ -3584,16 +3584,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 3708,
-   "last_checked_at": "2027-01-01T21:43:21Z",
-   "last_ok_at": "2027-01-01T21:43:21Z",
+   "latency_ms": 2872,
+   "last_checked_at": "2027-01-02T10:32:17Z",
+   "last_ok_at": "2027-01-02T10:32:17Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "IRIB4.ir",
@@ -3605,8 +3605,8 @@
    "active": 1,
    "status": "unstable",
    "http_code": 401,
-   "latency_ms": 216,
-   "last_checked_at": "2027-01-01T21:43:17Z",
+   "latency_ms": 193,
+   "last_checked_at": "2027-01-02T10:32:15Z",
    "last_ok_at": "2026-12-20T09:30:17Z",
    "fail_streak": 0,
    "browser_ok": null,
@@ -3614,7 +3614,7 @@
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "IRIB4.ir",
@@ -3626,8 +3626,8 @@
    "active": 1,
    "status": "unstable",
    "http_code": 401,
-   "latency_ms": 213,
-   "last_checked_at": "2027-01-01T21:43:17Z",
+   "latency_ms": 176,
+   "last_checked_at": "2027-01-02T10:32:15Z",
    "last_ok_at": "2026-12-27T10:27:32Z",
    "fail_streak": 0,
    "browser_ok": null,
@@ -3635,7 +3635,7 @@
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "IRIB4.ir",
@@ -3647,16 +3647,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 4037,
-   "last_checked_at": "2027-01-01T21:43:21Z",
-   "last_ok_at": "2027-01-01T21:43:21Z",
+   "latency_ms": 2980,
+   "last_checked_at": "2027-01-02T10:32:17Z",
+   "last_ok_at": "2027-01-02T10:32:17Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "IRIBMostanad.ir",
@@ -3668,16 +3668,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 3740,
-   "last_checked_at": "2027-01-01T21:43:21Z",
-   "last_ok_at": "2027-01-01T21:43:21Z",
+   "latency_ms": 3072,
+   "last_checked_at": "2027-01-02T10:32:18Z",
+   "last_ok_at": "2027-01-02T10:32:18Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "IRIBOmid.ir",
@@ -3689,8 +3689,8 @@
    "active": 1,
    "status": "unstable",
    "http_code": 401,
-   "latency_ms": 232,
-   "last_checked_at": "2027-01-01T21:43:18Z",
+   "latency_ms": 199,
+   "last_checked_at": "2027-01-02T10:32:15Z",
    "last_ok_at": "2026-12-20T09:30:37Z",
    "fail_streak": 0,
    "browser_ok": null,
@@ -3698,7 +3698,7 @@
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "IRIBOmid.ir",
@@ -3710,8 +3710,8 @@
    "active": 1,
    "status": "unstable",
    "http_code": 401,
-   "latency_ms": 218,
-   "last_checked_at": "2027-01-01T21:43:18Z",
+   "latency_ms": 222,
+   "last_checked_at": "2027-01-02T10:32:15Z",
    "last_ok_at": "2026-12-27T10:27:33Z",
    "fail_streak": 0,
    "browser_ok": null,
@@ -3719,7 +3719,7 @@
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "IRIBOmid.ir",
@@ -3731,16 +3731,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 3708,
-   "last_checked_at": "2027-01-01T21:43:21Z",
-   "last_ok_at": "2027-01-01T21:43:21Z",
+   "latency_ms": 3013,
+   "last_checked_at": "2027-01-02T10:32:18Z",
+   "last_ok_at": "2027-01-02T10:32:18Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "IRIBUHD.ir",
@@ -3752,16 +3752,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 3848,
-   "last_checked_at": "2027-01-01T21:43:22Z",
-   "last_ok_at": "2027-01-01T21:43:22Z",
+   "latency_ms": 2895,
+   "last_checked_at": "2027-01-02T10:32:18Z",
+   "last_ok_at": "2027-01-02T10:32:18Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "IRINN.ir",
@@ -3773,16 +3773,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 798,
-   "last_checked_at": "2027-01-01T21:43:19Z",
-   "last_ok_at": "2027-01-01T21:43:19Z",
+   "latency_ms": 828,
+   "last_checked_at": "2027-01-02T10:32:16Z",
+   "last_ok_at": "2027-01-02T10:32:16Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "IRINN.ir",
@@ -3794,16 +3794,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 3756,
-   "last_checked_at": "2027-01-01T21:43:22Z",
-   "last_ok_at": "2027-01-01T21:43:22Z",
+   "latency_ms": 2935,
+   "last_checked_at": "2027-01-02T10:32:18Z",
+   "last_ok_at": "2027-01-02T10:32:18Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "IRINN2.ir",
@@ -3815,16 +3815,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 3741,
-   "last_checked_at": "2027-01-01T21:43:22Z",
-   "last_ok_at": "2027-01-01T21:43:22Z",
+   "latency_ms": 2820,
+   "last_checked_at": "2027-01-02T10:32:18Z",
+   "last_ok_at": "2027-01-02T10:32:18Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "IlamTV.ir",
@@ -3836,16 +3836,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 3632,
-   "last_checked_at": "2027-01-01T21:43:22Z",
-   "last_ok_at": "2027-01-01T21:43:22Z",
+   "latency_ms": 2933,
+   "last_checked_at": "2027-01-02T10:32:19Z",
+   "last_ok_at": "2027-01-02T10:32:19Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "ImamHusseinTV1Farsi.ir",
@@ -3857,16 +3857,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 1515,
-   "last_checked_at": "2027-01-01T21:43:20Z",
-   "last_ok_at": "2027-01-01T21:43:20Z",
+   "latency_ms": 912,
+   "last_checked_at": "2027-01-02T10:32:17Z",
+   "last_ok_at": "2027-01-02T10:32:17Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "ImamHusseinTV4Urdu.iq",
@@ -3878,16 +3878,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 1843,
-   "last_checked_at": "2027-01-01T21:43:21Z",
-   "last_ok_at": "2027-01-01T21:43:21Z",
+   "latency_ms": 1519,
+   "last_checked_at": "2027-01-02T10:32:18Z",
+   "last_ok_at": "2027-01-02T10:32:18Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "ImanTV.us",
@@ -3899,16 +3899,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 1076,
-   "last_checked_at": "2027-01-01T21:43:20Z",
-   "last_ok_at": "2027-01-01T21:43:20Z",
+   "latency_ms": 970,
+   "last_checked_at": "2027-01-02T10:32:18Z",
+   "last_ok_at": "2027-01-02T10:32:18Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "ImanTV.us",
@@ -3920,8 +3920,8 @@
    "active": 1,
    "status": "unstable",
    "http_code": null,
-   "latency_ms": 10106,
-   "last_checked_at": "2027-01-01T21:43:29Z",
+   "latency_ms": 10077,
+   "last_checked_at": "2027-01-02T10:32:27Z",
    "last_ok_at": null,
    "fail_streak": 0,
    "browser_ok": null,
@@ -3929,7 +3929,7 @@
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "IranInternational.uk",
@@ -3941,16 +3941,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 195,
-   "last_checked_at": "2027-01-01T21:43:20Z",
-   "last_ok_at": "2027-01-01T21:43:20Z",
+   "latency_ms": 298,
+   "last_checked_at": "2027-01-02T10:32:17Z",
+   "last_ok_at": "2027-01-02T10:32:17Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "IranInternational.uk",
@@ -3962,16 +3962,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 551,
-   "last_checked_at": "2027-01-01T21:43:20Z",
-   "last_ok_at": "2027-01-01T21:43:20Z",
+   "latency_ms": 379,
+   "last_checked_at": "2027-01-02T10:32:17Z",
+   "last_ok_at": "2027-01-02T10:32:17Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "IranJewishTV.ir",
@@ -3983,16 +3983,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 1511,
-   "last_checked_at": "2027-01-01T21:43:22Z",
-   "last_ok_at": "2027-01-01T21:43:22Z",
+   "latency_ms": 1476,
+   "last_checked_at": "2027-01-02T10:32:19Z",
+   "last_ok_at": "2027-01-02T10:32:19Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "IranNama.fr",
@@ -4004,16 +4004,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 1160,
-   "last_checked_at": "2027-01-01T21:43:22Z",
-   "last_ok_at": "2027-01-01T21:43:22Z",
+   "latency_ms": 1136,
+   "last_checked_at": "2027-01-02T10:32:18Z",
+   "last_ok_at": "2027-01-02T10:32:18Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "IranNationalRevolutionTV.us",
@@ -4025,16 +4025,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 813,
-   "last_checked_at": "2027-01-01T21:43:21Z",
-   "last_ok_at": "2027-01-01T21:43:21Z",
+   "latency_ms": 834,
+   "last_checked_at": "2027-01-02T10:32:18Z",
+   "last_ok_at": "2027-01-02T10:32:18Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "IranPress.ir",
@@ -4046,16 +4046,16 @@
    "active": 0,
    "status": "dead",
    "http_code": null,
-   "latency_ms": 581,
-   "last_checked_at": "2027-01-01T21:43:21Z",
+   "latency_ms": 1860,
+   "last_checked_at": "2027-01-02T10:32:19Z",
    "last_ok_at": null,
-   "fail_streak": 80,
+   "fail_streak": 81,
    "browser_ok": null,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "IraneFardaTV.uk",
@@ -4067,16 +4067,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 844,
-   "last_checked_at": "2027-01-01T21:43:22Z",
-   "last_ok_at": "2027-01-01T21:43:22Z",
+   "latency_ms": 803,
+   "last_checked_at": "2027-01-02T10:32:19Z",
+   "last_ok_at": "2027-01-02T10:32:19Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "IsfahanTV.ir",
@@ -4088,16 +4088,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 3919,
-   "last_checked_at": "2027-01-01T21:43:25Z",
-   "last_ok_at": "2027-01-01T21:43:25Z",
+   "latency_ms": 3260,
+   "last_checked_at": "2027-01-02T10:32:21Z",
+   "last_ok_at": "2027-01-02T10:32:21Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "JahanbinTV.ir",
@@ -4109,16 +4109,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 3734,
-   "last_checked_at": "2027-01-01T21:43:25Z",
-   "last_ok_at": "2027-01-01T21:43:25Z",
+   "latency_ms": 2857,
+   "last_checked_at": "2027-01-02T10:32:21Z",
+   "last_ok_at": "2027-01-02T10:32:21Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "KalemehTV.uk",
@@ -4130,8 +4130,8 @@
    "active": 1,
    "status": "geo",
    "http_code": 403,
-   "latency_ms": 174,
-   "last_checked_at": "2027-01-01T21:43:22Z",
+   "latency_ms": 126,
+   "last_checked_at": "2027-01-02T10:32:19Z",
    "last_ok_at": null,
    "fail_streak": 0,
    "browser_ok": null,
@@ -4139,7 +4139,7 @@
    "ir_status": "unstable",
    "intl_ok": 0,
    "intl_status": "geo",
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "KalemehTV.uk",
@@ -4151,16 +4151,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 783,
-   "last_checked_at": "2027-01-01T21:43:22Z",
-   "last_ok_at": "2027-01-01T21:43:22Z",
+   "latency_ms": 759,
+   "last_checked_at": "2027-01-02T10:32:19Z",
+   "last_ok_at": "2027-01-02T10:32:19Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "KalemehTV.uk",
@@ -4172,16 +4172,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 782,
-   "last_checked_at": "2027-01-01T21:43:23Z",
-   "last_ok_at": "2027-01-01T21:43:23Z",
+   "latency_ms": 530,
+   "last_checked_at": "2027-01-02T10:32:19Z",
+   "last_ok_at": "2027-01-02T10:32:19Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "KanalJadid.uk",
@@ -4193,16 +4193,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 773,
-   "last_checked_at": "2027-01-01T21:43:23Z",
-   "last_ok_at": "2027-01-01T21:43:23Z",
+   "latency_ms": 718,
+   "last_checked_at": "2027-01-02T10:32:19Z",
+   "last_ok_at": "2027-01-02T10:32:19Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "KayhanTV.af",
@@ -4214,16 +4214,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 632,
-   "last_checked_at": "2027-01-01T21:43:23Z",
-   "last_ok_at": "2027-01-01T21:43:23Z",
+   "latency_ms": 688,
+   "last_checked_at": "2027-01-02T10:32:19Z",
+   "last_ok_at": "2027-01-02T10:32:19Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "KermanTV.ir",
@@ -4235,16 +4235,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 3666,
-   "last_checked_at": "2027-01-01T21:43:26Z",
-   "last_ok_at": "2027-01-01T21:43:26Z",
+   "latency_ms": 2936,
+   "last_checked_at": "2027-01-02T10:32:22Z",
+   "last_ok_at": "2027-01-02T10:32:22Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "KhalijeFarsTV.ir",
@@ -4256,16 +4256,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 3646,
-   "last_checked_at": "2027-01-01T21:43:26Z",
-   "last_ok_at": "2027-01-01T21:43:26Z",
+   "latency_ms": 3011,
+   "last_checked_at": "2027-01-02T10:32:22Z",
+   "last_ok_at": "2027-01-02T10:32:22Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "KhavaranTV.ir",
@@ -4277,16 +4277,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 3613,
-   "last_checked_at": "2027-01-01T21:43:27Z",
-   "last_ok_at": "2027-01-01T21:43:27Z",
+   "latency_ms": 2871,
+   "last_checked_at": "2027-01-02T10:32:22Z",
+   "last_ok_at": "2027-01-02T10:32:22Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "KhorasanRazaviTV.ir",
@@ -4298,16 +4298,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 3715,
-   "last_checked_at": "2027-01-01T21:43:27Z",
-   "last_ok_at": "2027-01-01T21:43:27Z",
+   "latency_ms": 2932,
+   "last_checked_at": "2027-01-02T10:32:22Z",
+   "last_ok_at": "2027-01-02T10:32:22Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "KhozestanTV.ir",
@@ -4319,16 +4319,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 3844,
-   "last_checked_at": "2027-01-01T21:43:27Z",
-   "last_ok_at": "2027-01-01T21:43:27Z",
+   "latency_ms": 3003,
+   "last_checked_at": "2027-01-02T10:32:23Z",
+   "last_ok_at": "2027-01-02T10:32:23Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "KishTV.ir",
@@ -4340,16 +4340,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 3925,
-   "last_checked_at": "2027-01-01T21:43:27Z",
-   "last_ok_at": "2027-01-01T21:43:27Z",
+   "latency_ms": 2924,
+   "last_checked_at": "2027-01-02T10:32:23Z",
+   "last_ok_at": "2027-01-02T10:32:23Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "KordestanTV.ir",
@@ -4361,16 +4361,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 3841,
-   "last_checked_at": "2027-01-01T21:43:27Z",
-   "last_ok_at": "2027-01-01T21:43:27Z",
+   "latency_ms": 2970,
+   "last_checked_at": "2027-01-02T10:32:23Z",
+   "last_ok_at": "2027-01-02T10:32:23Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "LabbaykTV.ir",
@@ -4382,16 +4382,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 3643,
-   "last_checked_at": "2027-01-01T21:43:27Z",
-   "last_ok_at": "2027-01-01T21:43:27Z",
+   "latency_ms": 3010,
+   "last_checked_at": "2027-01-02T10:32:23Z",
+   "last_ok_at": "2027-01-02T10:32:23Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "LemarTV.af",
@@ -4403,16 +4403,16 @@
    "active": 0,
    "status": "dead",
    "http_code": 404,
-   "latency_ms": 104,
-   "last_checked_at": "2027-01-01T21:43:24Z",
+   "latency_ms": 368,
+   "last_checked_at": "2027-01-02T10:32:21Z",
    "last_ok_at": "2026-12-08T04:28:23Z",
-   "fail_streak": 42,
+   "fail_streak": 43,
    "browser_ok": null,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "MaahTV.my",
@@ -4424,16 +4424,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 894,
-   "last_checked_at": "2027-01-01T21:43:25Z",
-   "last_ok_at": "2027-01-01T21:43:25Z",
+   "latency_ms": 820,
+   "last_checked_at": "2027-01-02T10:32:21Z",
+   "last_ok_at": "2027-01-02T10:32:21Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "MaawjTV.af",
@@ -4445,16 +4445,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 1155,
-   "last_checked_at": "2027-01-01T21:43:25Z",
-   "last_ok_at": "2027-01-01T21:43:25Z",
+   "latency_ms": 1111,
+   "last_checked_at": "2027-01-02T10:32:22Z",
+   "last_ok_at": "2027-01-02T10:32:22Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "MahabadTV.ir",
@@ -4466,16 +4466,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 3834,
-   "last_checked_at": "2027-01-01T21:43:29Z",
-   "last_ok_at": "2027-01-01T21:43:29Z",
+   "latency_ms": 2972,
+   "last_checked_at": "2027-01-02T10:32:24Z",
+   "last_ok_at": "2027-01-02T10:32:24Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "Manoto.uk",
@@ -4487,8 +4487,8 @@
    "active": 1,
    "status": "geo",
    "http_code": 403,
-   "latency_ms": 83,
-   "last_checked_at": "2027-01-01T21:43:25Z",
+   "latency_ms": 62,
+   "last_checked_at": "2027-01-02T10:32:21Z",
    "last_ok_at": null,
    "fail_streak": 1,
    "browser_ok": null,
@@ -4496,7 +4496,7 @@
    "ir_status": "unstable",
    "intl_ok": 0,
    "intl_status": "geo",
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "MetaFilmTV.ir",
@@ -4508,16 +4508,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 729,
-   "last_checked_at": "2027-01-01T21:43:26Z",
-   "last_ok_at": "2027-01-01T21:43:26Z",
+   "latency_ms": 721,
+   "last_checked_at": "2027-01-02T10:32:21Z",
+   "last_ok_at": "2027-01-02T10:32:21Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "MihanTV.ir",
@@ -4529,16 +4529,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 855,
-   "last_checked_at": "2027-01-01T21:43:26Z",
-   "last_ok_at": "2027-01-01T21:43:26Z",
+   "latency_ms": 875,
+   "last_checked_at": "2027-01-02T10:32:22Z",
+   "last_ok_at": "2027-01-02T10:32:22Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "MohabatTV.ir",
@@ -4550,8 +4550,8 @@
    "active": 1,
    "status": "unstable",
    "http_code": 200,
-   "latency_ms": 93,
-   "last_checked_at": "2027-01-01T21:43:26Z",
+   "latency_ms": 86,
+   "last_checked_at": "2027-01-02T10:32:21Z",
    "last_ok_at": null,
    "fail_streak": 0,
    "browser_ok": null,
@@ -4559,7 +4559,7 @@
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "NamayeshTV.ir",
@@ -4571,16 +4571,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 4848,
-   "last_checked_at": "2027-01-01T21:43:30Z",
-   "last_ok_at": "2027-01-01T21:43:30Z",
+   "latency_ms": 3157,
+   "last_checked_at": "2027-01-02T10:32:24Z",
+   "last_ok_at": "2027-01-02T10:32:24Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "Nasim.ir",
@@ -4592,16 +4592,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 4734,
-   "last_checked_at": "2027-01-01T21:43:30Z",
-   "last_ok_at": "2027-01-01T21:43:30Z",
+   "latency_ms": 2843,
+   "last_checked_at": "2027-01-02T10:32:24Z",
+   "last_ok_at": "2027-01-02T10:32:24Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "NationalIranianCongressTV.us",
@@ -4613,16 +4613,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 1018,
-   "last_checked_at": "2027-01-01T21:43:27Z",
-   "last_ok_at": "2027-01-01T21:43:27Z",
+   "latency_ms": 756,
+   "last_checked_at": "2027-01-02T10:32:22Z",
+   "last_ok_at": "2027-01-02T10:32:22Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "NewFlix.ir",
@@ -4634,16 +4634,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 1174,
-   "last_checked_at": "2027-01-01T21:43:27Z",
-   "last_ok_at": "2027-01-01T21:43:27Z",
+   "latency_ms": 1102,
+   "last_checked_at": "2027-01-02T10:32:22Z",
+   "last_ok_at": "2027-01-02T10:32:22Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "NoorTV.ir",
@@ -4655,16 +4655,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 3824,
-   "last_checked_at": "2027-01-01T21:43:30Z",
-   "last_ok_at": "2027-01-01T21:43:30Z",
+   "latency_ms": 3051,
+   "last_checked_at": "2027-01-02T10:32:24Z",
+   "last_ok_at": "2027-01-02T10:32:24Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "OXIRTV.ir",
@@ -4676,16 +4676,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 873,
-   "last_checked_at": "2027-01-01T21:43:27Z",
-   "last_ok_at": "2027-01-01T21:43:27Z",
+   "latency_ms": 852,
+   "last_checked_at": "2027-01-02T10:32:22Z",
+   "last_ok_at": "2027-01-02T10:32:22Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "OfoghTV.ir",
@@ -4697,16 +4697,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 4059,
-   "last_checked_at": "2027-01-01T21:43:30Z",
-   "last_ok_at": "2027-01-01T21:43:30Z",
+   "latency_ms": 2944,
+   "last_checked_at": "2027-01-02T10:32:25Z",
+   "last_ok_at": "2027-01-02T10:32:25Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "OmideIranTV.us",
@@ -4718,16 +4718,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 755,
-   "last_checked_at": "2027-01-01T21:43:27Z",
-   "last_ok_at": "2027-01-01T21:43:27Z",
+   "latency_ms": 726,
+   "last_checked_at": "2027-01-02T10:32:23Z",
+   "last_ok_at": "2027-01-02T10:32:23Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "PBCTapeshTV.us",
@@ -4739,16 +4739,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 767,
-   "last_checked_at": "2027-01-01T21:43:27Z",
-   "last_ok_at": "2027-01-01T21:43:27Z",
+   "latency_ms": 752,
+   "last_checked_at": "2027-01-02T10:32:23Z",
+   "last_ok_at": "2027-01-02T10:32:23Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "Palestinetv.ir",
@@ -4760,8 +4760,8 @@
    "active": 0,
    "status": "unstable",
    "http_code": 200,
-   "latency_ms": 2194,
-   "last_checked_at": "2027-01-01T21:43:28Z",
+   "latency_ms": 1774,
+   "last_checked_at": "2027-01-02T10:32:24Z",
    "last_ok_at": null,
    "fail_streak": 42,
    "browser_ok": null,
@@ -4769,7 +4769,7 @@
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "ParsTV.us",
@@ -4781,16 +4781,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 605,
-   "last_checked_at": "2027-01-01T21:43:27Z",
-   "last_ok_at": "2027-01-01T21:43:27Z",
+   "latency_ms": 520,
+   "last_checked_at": "2027-01-02T10:32:23Z",
+   "last_ok_at": "2027-01-02T10:32:23Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "ParsTV.us",
@@ -4802,16 +4802,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 762,
-   "last_checked_at": "2027-01-01T21:43:28Z",
-   "last_ok_at": "2027-01-01T21:43:28Z",
+   "latency_ms": 734,
+   "last_checked_at": "2027-01-02T10:32:23Z",
+   "last_ok_at": "2027-01-02T10:32:23Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "PayamJavanTV.us",
@@ -4823,16 +4823,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 753,
-   "last_checked_at": "2027-01-01T21:43:28Z",
-   "last_ok_at": "2027-01-01T21:43:28Z",
+   "latency_ms": 668,
+   "last_checked_at": "2027-01-02T10:32:23Z",
+   "last_ok_at": "2027-01-02T10:32:23Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "PayameAfghanTV.us",
@@ -4844,16 +4844,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 383,
-   "last_checked_at": "2027-01-01T21:43:28Z",
-   "last_ok_at": "2027-01-01T21:43:28Z",
+   "latency_ms": 348,
+   "last_checked_at": "2027-01-02T10:32:23Z",
+   "last_ok_at": "2027-01-02T10:32:23Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "PayameAfghanTV.us",
@@ -4865,16 +4865,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 403,
-   "last_checked_at": "2027-01-01T21:43:28Z",
-   "last_ok_at": "2027-01-01T21:43:28Z",
+   "latency_ms": 223,
+   "last_checked_at": "2027-01-02T10:32:24Z",
+   "last_ok_at": "2027-01-02T10:32:24Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "PayvandTV.ir",
@@ -4886,16 +4886,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 477,
-   "last_checked_at": "2027-01-01T21:43:28Z",
-   "last_ok_at": "2027-01-01T21:43:28Z",
+   "latency_ms": 431,
+   "last_checked_at": "2027-01-02T10:32:24Z",
+   "last_ok_at": "2027-01-02T10:32:24Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "PersianaCinema.fr",
@@ -4907,16 +4907,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 841,
-   "last_checked_at": "2027-01-01T21:43:28Z",
-   "last_ok_at": "2027-01-01T21:43:28Z",
+   "latency_ms": 765,
+   "last_checked_at": "2027-01-02T10:32:24Z",
+   "last_ok_at": "2027-01-02T10:32:24Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "PersianaComedy.fr",
@@ -4928,16 +4928,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 793,
-   "last_checked_at": "2027-01-01T21:43:29Z",
-   "last_ok_at": "2027-01-01T21:43:29Z",
+   "latency_ms": 830,
+   "last_checked_at": "2027-01-02T10:32:24Z",
+   "last_ok_at": "2027-01-02T10:32:24Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "PersianaDocs.fr",
@@ -4949,16 +4949,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 813,
-   "last_checked_at": "2027-01-01T21:43:29Z",
-   "last_ok_at": "2027-01-01T21:43:29Z",
+   "latency_ms": 749,
+   "last_checked_at": "2027-01-02T10:32:24Z",
+   "last_ok_at": "2027-01-02T10:32:24Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "PersianaFamily.fr",
@@ -4970,16 +4970,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 772,
-   "last_checked_at": "2027-01-01T21:43:29Z",
-   "last_ok_at": "2027-01-01T21:43:29Z",
+   "latency_ms": 859,
+   "last_checked_at": "2027-01-02T10:32:25Z",
+   "last_ok_at": "2027-01-02T10:32:25Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "PersianaFight.fr",
@@ -4991,16 +4991,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 754,
-   "last_checked_at": "2027-01-01T21:43:29Z",
-   "last_ok_at": "2027-01-01T21:43:29Z",
+   "latency_ms": 748,
+   "last_checked_at": "2027-01-02T10:32:25Z",
+   "last_ok_at": "2027-01-02T10:32:25Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "PersianaFolk.fr",
@@ -5012,16 +5012,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 865,
-   "last_checked_at": "2027-01-01T21:43:29Z",
-   "last_ok_at": "2027-01-01T21:43:29Z",
+   "latency_ms": 727,
+   "last_checked_at": "2027-01-02T10:32:25Z",
+   "last_ok_at": "2027-01-02T10:32:25Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "PersianaIranian.fr",
@@ -5033,16 +5033,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 739,
-   "last_checked_at": "2027-01-01T21:43:29Z",
-   "last_ok_at": "2027-01-01T21:43:29Z",
+   "latency_ms": 768,
+   "last_checked_at": "2027-01-02T10:32:25Z",
+   "last_ok_at": "2027-01-02T10:32:25Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "PersianaJunior.fr",
@@ -5054,16 +5054,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 776,
-   "last_checked_at": "2027-01-01T21:43:29Z",
-   "last_ok_at": "2027-01-01T21:43:29Z",
+   "latency_ms": 768,
+   "last_checked_at": "2027-01-02T10:32:25Z",
+   "last_ok_at": "2027-01-02T10:32:25Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "PersianaKorea.fr",
@@ -5075,16 +5075,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 821,
-   "last_checked_at": "2027-01-01T21:43:30Z",
-   "last_ok_at": "2027-01-01T21:43:30Z",
+   "latency_ms": 711,
+   "last_checked_at": "2027-01-02T10:32:25Z",
+   "last_ok_at": "2027-01-02T10:32:25Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "PersianaLatino.fr",
@@ -5096,16 +5096,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 1182,
-   "last_checked_at": "2027-01-01T21:43:30Z",
-   "last_ok_at": "2027-01-01T21:43:30Z",
+   "latency_ms": 1102,
+   "last_checked_at": "2027-01-02T10:32:26Z",
+   "last_ok_at": "2027-01-02T10:32:26Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "PersianaMedical.fr",
@@ -5117,16 +5117,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 803,
-   "last_checked_at": "2027-01-01T21:43:30Z",
-   "last_ok_at": "2027-01-01T21:43:30Z",
+   "latency_ms": 757,
+   "last_checked_at": "2027-01-02T10:32:25Z",
+   "last_ok_at": "2027-01-02T10:32:25Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "PersianaNostalgia.fr",
@@ -5138,16 +5138,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 834,
-   "last_checked_at": "2027-01-01T21:43:30Z",
-   "last_ok_at": "2027-01-01T21:43:30Z",
+   "latency_ms": 720,
+   "last_checked_at": "2027-01-02T10:32:26Z",
+   "last_ok_at": "2027-01-02T10:32:26Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "PersianaPlus.fr",
@@ -5159,16 +5159,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 779,
-   "last_checked_at": "2027-01-01T21:43:30Z",
-   "last_ok_at": "2027-01-01T21:43:30Z",
+   "latency_ms": 732,
+   "last_checked_at": "2027-01-02T10:32:26Z",
+   "last_ok_at": "2027-01-02T10:32:26Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "PersianaReality.fr",
@@ -5180,16 +5180,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 747,
-   "last_checked_at": "2027-01-01T21:43:31Z",
-   "last_ok_at": "2027-01-01T21:43:31Z",
+   "latency_ms": 734,
+   "last_checked_at": "2027-01-02T10:32:26Z",
+   "last_ok_at": "2027-01-02T10:32:26Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "PersianaReality.fr",
@@ -5201,16 +5201,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 1255,
-   "last_checked_at": "2027-01-01T21:43:31Z",
-   "last_ok_at": "2027-01-01T21:43:31Z",
+   "latency_ms": 1160,
+   "last_checked_at": "2027-01-02T10:32:26Z",
+   "last_ok_at": "2027-01-02T10:32:26Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "PersianaSeries.fr",
@@ -5222,16 +5222,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 776,
-   "last_checked_at": "2027-01-01T21:43:31Z",
-   "last_ok_at": "2027-01-01T21:43:31Z",
+   "latency_ms": 726,
+   "last_checked_at": "2027-01-02T10:32:26Z",
+   "last_ok_at": "2027-01-02T10:32:26Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "PersianaTeen.fr",
@@ -5243,8 +5243,8 @@
    "active": 1,
    "status": "unstable",
    "http_code": null,
-   "latency_ms": 10019,
-   "last_checked_at": "2027-01-01T21:43:40Z",
+   "latency_ms": 10022,
+   "last_checked_at": "2027-01-02T10:32:35Z",
    "last_ok_at": null,
    "fail_streak": 0,
    "browser_ok": null,
@@ -5252,7 +5252,7 @@
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "PersianaTravel.fr",
@@ -5264,16 +5264,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 731,
-   "last_checked_at": "2027-01-01T21:43:31Z",
-   "last_ok_at": "2027-01-01T21:43:31Z",
+   "latency_ms": 738,
+   "last_checked_at": "2027-01-02T10:32:26Z",
+   "last_ok_at": "2027-01-02T10:32:26Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "PersianaTurkiye.fr",
@@ -5285,16 +5285,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 759,
-   "last_checked_at": "2027-01-01T21:43:31Z",
-   "last_ok_at": "2027-01-01T21:43:31Z",
+   "latency_ms": 762,
+   "last_checked_at": "2027-01-02T10:32:26Z",
+   "last_ok_at": "2027-01-02T10:32:26Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "PersianaVibe.fr",
@@ -5306,16 +5306,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 777,
-   "last_checked_at": "2027-01-01T21:43:31Z",
-   "last_ok_at": "2027-01-01T21:43:31Z",
+   "latency_ms": 774,
+   "last_checked_at": "2027-01-02T10:32:26Z",
+   "last_ok_at": "2027-01-02T10:32:26Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "PooyaTV.ir",
@@ -5327,16 +5327,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 3649,
-   "last_checked_at": "2027-01-01T21:43:34Z",
-   "last_ok_at": "2027-01-01T21:43:34Z",
+   "latency_ms": 3039,
+   "last_checked_at": "2027-01-02T10:32:29Z",
+   "last_ok_at": "2027-01-02T10:32:29Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "PooyaTV.ir",
@@ -5348,16 +5348,16 @@
    "active": 0,
    "status": "dead",
    "http_code": 404,
-   "latency_ms": 112,
-   "last_checked_at": "2027-01-01T21:43:30Z",
+   "latency_ms": 1592,
+   "last_checked_at": "2027-01-02T10:32:27Z",
    "last_ok_at": "2026-12-08T04:28:30Z",
-   "fail_streak": 42,
+   "fail_streak": 43,
    "browser_ok": null,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "PooyaTVPlus.ir",
@@ -5369,8 +5369,8 @@
    "active": 1,
    "status": "unstable",
    "http_code": 200,
-   "latency_ms": 2145,
-   "last_checked_at": "2027-01-01T21:43:33Z",
+   "latency_ms": 1601,
+   "last_checked_at": "2027-01-02T10:32:27Z",
    "last_ok_at": null,
    "fail_streak": 0,
    "browser_ok": null,
@@ -5378,7 +5378,7 @@
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "PressTV.ir",
@@ -5388,18 +5388,18 @@
    "source": "iptv-org-ir",
    "priority": 0,
    "active": 1,
-   "status": "dead",
-   "http_code": 404,
-   "latency_ms": 154,
-   "last_checked_at": "2027-01-01T21:43:31Z",
-   "last_ok_at": "2027-01-01T11:19:02Z",
-   "fail_streak": 1,
-   "browser_ok": null,
+   "status": "ok",
+   "http_code": 206,
+   "latency_ms": 147,
+   "last_checked_at": "2027-01-02T10:32:26Z",
+   "last_ok_at": "2027-01-02T10:32:26Z",
+   "fail_streak": 0,
+   "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "PressTV.ir",
@@ -5411,16 +5411,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 332,
-   "last_checked_at": "2027-01-01T21:43:31Z",
-   "last_ok_at": "2027-01-01T21:43:31Z",
+   "latency_ms": 449,
+   "last_checked_at": "2027-01-02T10:32:26Z",
+   "last_ok_at": "2027-01-02T10:32:26Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "PressTVFrench.ir",
@@ -5430,18 +5430,18 @@
    "source": "iptv-org-ir",
    "priority": 0,
    "active": 1,
-   "status": "ok",
-   "http_code": 206,
-   "latency_ms": 2038,
-   "last_checked_at": "2027-01-01T21:43:33Z",
+   "status": "dead",
+   "http_code": 404,
+   "latency_ms": 2837,
+   "last_checked_at": "2027-01-02T10:32:29Z",
    "last_ok_at": "2027-01-01T21:43:33Z",
-   "fail_streak": 0,
-   "browser_ok": 1,
+   "fail_streak": 1,
+   "browser_ok": null,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "QazvinTV.ir",
@@ -5453,16 +5453,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 3525,
-   "last_checked_at": "2027-01-01T21:43:34Z",
-   "last_ok_at": "2027-01-01T21:43:34Z",
+   "latency_ms": 2983,
+   "last_checked_at": "2027-01-02T10:32:29Z",
+   "last_ok_at": "2027-01-02T10:32:29Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "QuranTV.ir",
@@ -5474,16 +5474,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 4569,
-   "last_checked_at": "2027-01-01T21:43:35Z",
-   "last_ok_at": "2027-01-01T21:43:35Z",
+   "latency_ms": 2974,
+   "last_checked_at": "2027-01-02T10:32:29Z",
+   "last_ok_at": "2027-01-02T10:32:29Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "RJTV.us",
@@ -5495,16 +5495,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 1027,
-   "last_checked_at": "2027-01-01T21:43:32Z",
-   "last_ok_at": "2027-01-01T21:43:32Z",
+   "latency_ms": 986,
+   "last_checked_at": "2027-01-02T10:32:27Z",
+   "last_ok_at": "2027-01-02T10:32:27Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "RTA.af",
@@ -5516,16 +5516,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 1994,
-   "last_checked_at": "2027-01-01T21:43:33Z",
-   "last_ok_at": "2027-01-01T21:43:33Z",
+   "latency_ms": 2021,
+   "last_checked_at": "2027-01-02T10:32:28Z",
+   "last_ok_at": "2027-01-02T10:32:28Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "RTAEducation.af",
@@ -5537,16 +5537,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 1984,
-   "last_checked_at": "2027-01-01T21:43:33Z",
-   "last_ok_at": "2027-01-01T21:43:33Z",
+   "latency_ms": 1946,
+   "last_checked_at": "2027-01-02T10:32:28Z",
+   "last_ok_at": "2027-01-02T10:32:28Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "RasoulallahTv.ir",
@@ -5556,18 +5556,18 @@
    "source": "iptv-org-ir",
    "priority": 0,
    "active": 1,
-   "status": "ok",
-   "http_code": 206,
-   "latency_ms": 1015,
-   "last_checked_at": "2027-01-01T21:43:32Z",
+   "status": "dead",
+   "http_code": 404,
+   "latency_ms": 767,
+   "last_checked_at": "2027-01-02T10:32:27Z",
    "last_ok_at": "2027-01-01T21:43:32Z",
-   "fail_streak": 0,
-   "browser_ok": 1,
+   "fail_streak": 1,
+   "browser_ok": null,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "RazaviTV.ir",
@@ -5579,16 +5579,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 3634,
-   "last_checked_at": "2027-01-01T21:43:35Z",
-   "last_ok_at": "2027-01-01T21:43:35Z",
+   "latency_ms": 2994,
+   "last_checked_at": "2027-01-02T10:32:30Z",
+   "last_ok_at": "2027-01-02T10:32:30Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "RoyaTV.ir",
@@ -5600,16 +5600,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 3754,
-   "last_checked_at": "2027-01-01T21:43:35Z",
-   "last_ok_at": "2027-01-01T21:43:35Z",
+   "latency_ms": 2997,
+   "last_checked_at": "2027-01-02T10:32:30Z",
+   "last_ok_at": "2027-01-02T10:32:30Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "SL1.ir",
@@ -5621,16 +5621,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 904,
-   "last_checked_at": "2027-01-01T21:43:32Z",
-   "last_ok_at": "2027-01-01T21:43:32Z",
+   "latency_ms": 734,
+   "last_checked_at": "2027-01-02T10:32:27Z",
+   "last_ok_at": "2027-01-02T10:32:27Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "SL2.ir",
@@ -5642,16 +5642,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 739,
-   "last_checked_at": "2027-01-01T21:43:32Z",
-   "last_ok_at": "2027-01-01T21:43:32Z",
+   "latency_ms": 722,
+   "last_checked_at": "2027-01-02T10:32:27Z",
+   "last_ok_at": "2027-01-02T10:32:27Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "SNNTV.ir",
@@ -5661,10 +5661,10 @@
    "source": "iptv-org-ir",
    "priority": 0,
    "active": 0,
-   "status": "dead",
-   "http_code": 404,
-   "latency_ms": 1171,
-   "last_checked_at": "2027-01-01T21:43:33Z",
+   "status": "unstable",
+   "http_code": null,
+   "latency_ms": 10295,
+   "last_checked_at": "2027-01-02T10:32:37Z",
    "last_ok_at": null,
    "fail_streak": 80,
    "browser_ok": null,
@@ -5672,7 +5672,7 @@
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "SabalanTV.ir",
@@ -5684,16 +5684,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 3878,
-   "last_checked_at": "2027-01-01T21:43:36Z",
-   "last_ok_at": "2027-01-01T21:43:36Z",
+   "latency_ms": 2814,
+   "last_checked_at": "2027-01-02T10:32:30Z",
+   "last_ok_at": "2027-01-02T10:32:30Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "SabzTV.ir",
@@ -5705,16 +5705,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 3518,
-   "last_checked_at": "2027-01-01T21:43:35Z",
-   "last_ok_at": "2027-01-01T21:43:35Z",
+   "latency_ms": 2926,
+   "last_checked_at": "2027-01-02T10:32:30Z",
+   "last_ok_at": "2027-01-02T10:32:30Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "SahandTV.ir",
@@ -5726,16 +5726,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 3625,
-   "last_checked_at": "2027-01-01T21:43:35Z",
-   "last_ok_at": "2027-01-01T21:43:35Z",
+   "latency_ms": 2922,
+   "last_checked_at": "2027-01-02T10:32:30Z",
+   "last_ok_at": "2027-01-02T10:32:30Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "SalamatTV.ir",
@@ -5747,16 +5747,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 4484,
-   "last_checked_at": "2027-01-01T21:43:37Z",
-   "last_ok_at": "2027-01-01T21:43:37Z",
+   "latency_ms": 2944,
+   "last_checked_at": "2027-01-02T10:32:30Z",
+   "last_ok_at": "2027-01-02T10:32:30Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "SarbedaranTV.ir",
@@ -5768,8 +5768,8 @@
    "active": 1,
    "status": "unstable",
    "http_code": 200,
-   "latency_ms": 2112,
-   "last_checked_at": "2027-01-01T21:43:34Z",
+   "latency_ms": 1693,
+   "last_checked_at": "2027-01-02T10:32:29Z",
    "last_ok_at": null,
    "fail_streak": 0,
    "browser_ok": null,
@@ -5777,7 +5777,7 @@
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "SemnanTV.ir",
@@ -5789,16 +5789,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 4054,
-   "last_checked_at": "2027-01-01T21:43:37Z",
-   "last_ok_at": "2027-01-01T21:43:37Z",
+   "latency_ms": 3102,
+   "last_checked_at": "2027-01-02T10:32:30Z",
+   "last_ok_at": "2027-01-02T10:32:30Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "SepehrTV.ir",
@@ -5810,8 +5810,8 @@
    "active": 1,
    "status": "unstable",
    "http_code": 200,
-   "latency_ms": 2933,
-   "last_checked_at": "2027-01-01T21:43:36Z",
+   "latency_ms": 1593,
+   "last_checked_at": "2027-01-02T10:32:29Z",
    "last_ok_at": null,
    "fail_streak": 0,
    "browser_ok": null,
@@ -5819,7 +5819,7 @@
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "SetarehTV.uk",
@@ -5831,16 +5831,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 737,
-   "last_checked_at": "2027-01-01T21:43:34Z",
-   "last_ok_at": "2027-01-01T21:43:34Z",
+   "latency_ms": 718,
+   "last_checked_at": "2027-01-02T10:32:28Z",
+   "last_ok_at": "2027-01-02T10:32:28Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "ShamsTV.af",
@@ -5852,8 +5852,8 @@
    "active": 1,
    "status": "unstable",
    "http_code": null,
-   "latency_ms": 524,
-   "last_checked_at": "2027-01-01T21:43:33Z",
+   "latency_ms": 486,
+   "last_checked_at": "2027-01-02T10:32:28Z",
    "last_ok_at": "2026-12-09T16:57:30Z",
    "fail_streak": 0,
    "browser_ok": null,
@@ -5861,7 +5861,7 @@
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "ShamshadTV.af",
@@ -5873,16 +5873,16 @@
    "active": 0,
    "status": "dead",
    "http_code": 404,
-   "latency_ms": 560,
-   "last_checked_at": "2027-01-01T21:43:34Z",
+   "latency_ms": 575,
+   "last_checked_at": "2027-01-02T10:32:28Z",
    "last_ok_at": null,
-   "fail_streak": 80,
+   "fail_streak": 81,
    "browser_ok": null,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "SharqRadioTV.af",
@@ -5894,16 +5894,16 @@
    "active": 0,
    "status": "dead",
    "http_code": 404,
-   "latency_ms": 156,
-   "last_checked_at": "2027-01-01T21:43:33Z",
+   "latency_ms": 218,
+   "last_checked_at": "2027-01-02T10:32:28Z",
    "last_ok_at": null,
-   "fail_streak": 80,
+   "fail_streak": 81,
    "browser_ok": null,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "SimayeAzadi.uk",
@@ -5915,8 +5915,8 @@
    "active": 1,
    "status": "geo",
    "http_code": 403,
-   "latency_ms": 410,
-   "last_checked_at": "2027-01-01T21:43:33Z",
+   "latency_ms": 101,
+   "last_checked_at": "2027-01-02T10:32:28Z",
    "last_ok_at": null,
    "fail_streak": 0,
    "browser_ok": null,
@@ -5924,7 +5924,7 @@
    "ir_status": "unstable",
    "intl_ok": 0,
    "intl_status": "geo",
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "SohailTV.ca",
@@ -5933,19 +5933,19 @@
    "referrer": "",
    "source": "iptv-org-af",
    "priority": 0,
-   "active": 0,
-   "status": "dead",
-   "http_code": 404,
-   "latency_ms": 473,
-   "last_checked_at": "2027-01-01T21:43:34Z",
-   "last_ok_at": "2026-12-29T11:14:27Z",
-   "fail_streak": 7,
-   "browser_ok": null,
+   "active": 1,
+   "status": "ok",
+   "http_code": 206,
+   "latency_ms": 1002,
+   "last_checked_at": "2027-01-02T10:32:29Z",
+   "last_ok_at": "2027-01-02T10:32:29Z",
+   "fail_streak": 0,
+   "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "T2Movies.ir",
@@ -5957,8 +5957,8 @@
    "active": 1,
    "status": "geo",
    "http_code": 403,
-   "latency_ms": 60,
-   "last_checked_at": "2027-01-01T21:43:33Z",
+   "latency_ms": 75,
+   "last_checked_at": "2027-01-02T10:32:28Z",
    "last_ok_at": null,
    "fail_streak": 1,
    "browser_ok": null,
@@ -5966,7 +5966,7 @@
    "ir_status": "unstable",
    "intl_ok": 0,
    "intl_status": "geo",
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "T2TV.ir",
@@ -5978,16 +5978,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 778,
-   "last_checked_at": "2027-01-01T21:43:34Z",
-   "last_ok_at": "2027-01-01T21:43:34Z",
+   "latency_ms": 733,
+   "last_checked_at": "2027-01-02T10:32:29Z",
+   "last_ok_at": "2027-01-02T10:32:29Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "TBNNejatTV.ir",
@@ -5999,16 +5999,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 854,
-   "last_checked_at": "2027-01-01T21:43:34Z",
-   "last_ok_at": "2027-01-01T21:43:34Z",
+   "latency_ms": 803,
+   "last_checked_at": "2027-01-02T10:32:29Z",
+   "last_ok_at": "2027-01-02T10:32:29Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "TMTV.us",
@@ -6020,16 +6020,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 771,
-   "last_checked_at": "2027-01-01T21:43:34Z",
-   "last_ok_at": "2027-01-01T21:43:34Z",
+   "latency_ms": 791,
+   "last_checked_at": "2027-01-02T10:32:29Z",
+   "last_ok_at": "2027-01-02T10:32:29Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "TOLOnews.af",
@@ -6039,18 +6039,18 @@
    "source": "manual",
    "priority": 80,
    "active": 1,
-   "status": "ok",
-   "http_code": 206,
-   "latency_ms": 4150,
-   "last_checked_at": "2027-01-01T21:43:38Z",
+   "status": "unstable",
+   "http_code": null,
+   "latency_ms": 10420,
+   "last_checked_at": "2027-01-02T10:32:39Z",
    "last_ok_at": "2027-01-01T21:43:38Z",
    "fail_streak": 0,
-   "browser_ok": 1,
+   "browser_ok": null,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "TOLOnews.af",
@@ -6062,16 +6062,16 @@
    "active": 0,
    "status": "dead",
    "http_code": 404,
-   "latency_ms": 158,
-   "last_checked_at": "2027-01-01T21:43:34Z",
+   "latency_ms": 101,
+   "last_checked_at": "2027-01-02T10:32:28Z",
    "last_ok_at": "2026-12-08T04:28:34Z",
-   "fail_streak": 42,
+   "fail_streak": 43,
    "browser_ok": null,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "TVANava.ir",
@@ -6083,8 +6083,8 @@
    "active": 1,
    "status": "unstable",
    "http_code": 200,
-   "latency_ms": 2121,
-   "last_checked_at": "2027-01-01T21:43:36Z",
+   "latency_ms": 1686,
+   "last_checked_at": "2027-01-02T10:32:30Z",
    "last_ok_at": null,
    "fail_streak": 0,
    "browser_ok": null,
@@ -6092,7 +6092,7 @@
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "TVITN.ir",
@@ -6104,16 +6104,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 2354,
-   "last_checked_at": "2027-01-01T21:43:36Z",
-   "last_ok_at": "2027-01-01T21:43:36Z",
+   "latency_ms": 706,
+   "last_checked_at": "2027-01-02T10:32:29Z",
+   "last_ok_at": "2027-01-02T10:32:29Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "TabarestanTV.ir",
@@ -6125,16 +6125,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 3664,
-   "last_checked_at": "2027-01-01T21:43:38Z",
-   "last_ok_at": "2027-01-01T21:43:38Z",
+   "latency_ms": 2810,
+   "last_checked_at": "2027-01-02T10:32:31Z",
+   "last_ok_at": "2027-01-02T10:32:31Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "TamadonTV.af",
@@ -6146,16 +6146,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 800,
-   "last_checked_at": "2027-01-01T21:43:35Z",
-   "last_ok_at": "2027-01-01T21:43:35Z",
+   "latency_ms": 868,
+   "last_checked_at": "2027-01-02T10:32:29Z",
+   "last_ok_at": "2027-01-02T10:32:29Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "Tamasha.ir",
@@ -6167,8 +6167,8 @@
    "active": 1,
    "status": "unstable",
    "http_code": 401,
-   "latency_ms": 234,
-   "last_checked_at": "2027-01-01T21:43:35Z",
+   "latency_ms": 220,
+   "last_checked_at": "2027-01-02T10:32:29Z",
    "last_ok_at": "2026-12-20T09:30:37Z",
    "fail_streak": 0,
    "browser_ok": null,
@@ -6176,7 +6176,7 @@
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "Tamasha.ir",
@@ -6188,8 +6188,8 @@
    "active": 1,
    "status": "unstable",
    "http_code": 401,
-   "latency_ms": 232,
-   "last_checked_at": "2027-01-01T21:43:35Z",
+   "latency_ms": 222,
+   "last_checked_at": "2027-01-02T10:32:29Z",
    "last_ok_at": "2026-12-27T10:27:48Z",
    "fail_streak": 0,
    "browser_ok": null,
@@ -6197,7 +6197,7 @@
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "Tamasha.ir",
@@ -6209,16 +6209,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 3834,
-   "last_checked_at": "2027-01-01T21:43:38Z",
-   "last_ok_at": "2027-01-01T21:43:38Z",
+   "latency_ms": 2852,
+   "last_checked_at": "2027-01-02T10:32:32Z",
+   "last_ok_at": "2027-01-02T10:32:32Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "TehranTV.ir",
@@ -6230,16 +6230,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 4848,
-   "last_checked_at": "2027-01-01T21:43:40Z",
-   "last_ok_at": "2027-01-01T21:43:40Z",
+   "latency_ms": 2831,
+   "last_checked_at": "2027-01-02T10:32:32Z",
+   "last_ok_at": "2027-01-02T10:32:32Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "Tekyemadahi.ir",
@@ -6251,16 +6251,16 @@
    "active": 0,
    "status": "dead",
    "http_code": 404,
-   "latency_ms": 1426,
-   "last_checked_at": "2027-01-01T21:43:36Z",
+   "latency_ms": 1090,
+   "last_checked_at": "2027-01-02T10:32:30Z",
    "last_ok_at": null,
-   "fail_streak": 80,
+   "fail_streak": 81,
    "browser_ok": null,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "ToloTV.af",
@@ -6270,18 +6270,18 @@
    "source": "manual",
    "priority": 80,
    "active": 1,
-   "status": "ok",
-   "http_code": 206,
-   "latency_ms": 3724,
-   "last_checked_at": "2027-01-01T21:43:38Z",
+   "status": "unstable",
+   "http_code": null,
+   "latency_ms": 10423,
+   "last_checked_at": "2027-01-02T10:32:40Z",
    "last_ok_at": "2027-01-01T21:43:38Z",
    "fail_streak": 0,
-   "browser_ok": 1,
+   "browser_ok": null,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "ToloTV.af",
@@ -6293,16 +6293,16 @@
    "active": 0,
    "status": "dead",
    "http_code": 404,
-   "latency_ms": 153,
-   "last_checked_at": "2027-01-01T21:43:35Z",
+   "latency_ms": 157,
+   "last_checked_at": "2027-01-02T10:32:30Z",
    "last_ok_at": "2026-12-08T04:28:36Z",
-   "fail_streak": 42,
+   "fail_streak": 43,
    "browser_ok": null,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "VarzeshTV.ir",
@@ -6314,8 +6314,8 @@
    "active": 1,
    "status": "unstable",
    "http_code": null,
-   "latency_ms": 11236,
-   "last_checked_at": "2027-01-01T21:43:46Z",
+   "latency_ms": 60103,
+   "last_checked_at": "2027-01-02T10:33:30Z",
    "last_ok_at": "2027-01-01T11:19:07Z",
    "fail_streak": 0,
    "browser_ok": null,
@@ -6323,7 +6323,7 @@
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "VarzeshTV.ir",
@@ -6335,16 +6335,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 3787,
-   "last_checked_at": "2027-01-01T21:43:39Z",
-   "last_ok_at": "2027-01-01T21:43:39Z",
+   "latency_ms": 3063,
+   "last_checked_at": "2027-01-02T10:32:33Z",
+   "last_ok_at": "2027-01-02T10:32:33Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "VelayatTV.ir",
@@ -6356,16 +6356,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 3641,
-   "last_checked_at": "2027-01-01T21:43:39Z",
-   "last_ok_at": "2027-01-01T21:43:39Z",
+   "latency_ms": 2923,
+   "last_checked_at": "2027-01-02T10:32:33Z",
+   "last_ok_at": "2027-01-02T10:32:33Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "VelayatTV.ir",
@@ -6377,16 +6377,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 920,
-   "last_checked_at": "2027-01-01T21:43:37Z",
-   "last_ok_at": "2027-01-01T21:43:37Z",
+   "latency_ms": 925,
+   "last_checked_at": "2027-01-02T10:32:31Z",
+   "last_ok_at": "2027-01-02T10:32:31Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "WestAzerbaijanTV.ir",
@@ -6398,16 +6398,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 3707,
-   "last_checked_at": "2027-01-01T21:43:39Z",
-   "last_ok_at": "2027-01-01T21:43:39Z",
+   "latency_ms": 2800,
+   "last_checked_at": "2027-01-02T10:32:33Z",
+   "last_ok_at": "2027-01-02T10:32:33Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "WiseHumanTv.ir",
@@ -6419,16 +6419,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 962,
-   "last_checked_at": "2027-01-01T21:43:37Z",
-   "last_ok_at": "2027-01-01T21:43:37Z",
+   "latency_ms": 938,
+   "last_checked_at": "2027-01-02T10:32:31Z",
+   "last_ok_at": "2027-01-02T10:32:31Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "YazdTV.ir",
@@ -6440,16 +6440,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 4809,
-   "last_checked_at": "2027-01-01T21:43:41Z",
-   "last_ok_at": "2027-01-01T21:43:41Z",
+   "latency_ms": 2802,
+   "last_checked_at": "2027-01-02T10:32:33Z",
+   "last_ok_at": "2027-01-02T10:32:33Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "YourTimeTV.ir",
@@ -6461,8 +6461,8 @@
    "active": 1,
    "status": "unstable",
    "http_code": null,
-   "latency_ms": 10549,
-   "last_checked_at": "2027-01-01T21:43:48Z",
+   "latency_ms": 10596,
+   "last_checked_at": "2027-01-02T10:32:42Z",
    "last_ok_at": null,
    "fail_streak": 0,
    "browser_ok": null,
@@ -6470,7 +6470,7 @@
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "YourTimeTV.ir",
@@ -6482,16 +6482,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 656,
-   "last_checked_at": "2027-01-01T21:43:38Z",
-   "last_ok_at": "2027-01-01T21:43:38Z",
+   "latency_ms": 1358,
+   "last_checked_at": "2027-01-02T10:32:33Z",
+   "last_ok_at": "2027-01-02T10:32:33Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "ZagrosTV.ir",
@@ -6503,16 +6503,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 5059,
-   "last_checked_at": "2027-01-01T21:43:43Z",
-   "last_ok_at": "2027-01-01T21:43:43Z",
+   "latency_ms": 2822,
+   "last_checked_at": "2027-01-02T10:32:35Z",
+   "last_ok_at": "2027-01-02T10:32:35Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "ZedTV.ir",
@@ -6524,16 +6524,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 763,
-   "last_checked_at": "2027-01-01T21:43:39Z",
-   "last_ok_at": "2027-01-01T21:43:39Z",
+   "latency_ms": 744,
+   "last_checked_at": "2027-01-02T10:32:33Z",
+   "last_ok_at": "2027-01-02T10:32:33Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "iFilm2.ir",
@@ -6545,16 +6545,16 @@
    "active": 0,
    "status": "dead",
    "http_code": 404,
-   "latency_ms": 390,
-   "last_checked_at": "2027-01-01T21:43:39Z",
+   "latency_ms": 242,
+   "last_checked_at": "2027-01-02T10:32:33Z",
    "last_ok_at": null,
-   "fail_streak": 79,
+   "fail_streak": 80,
    "browser_ok": null,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "iFilmArabic.ir",
@@ -6566,16 +6566,16 @@
    "active": 0,
    "status": "dead",
    "http_code": 404,
-   "latency_ms": 242,
-   "last_checked_at": "2027-01-01T21:43:39Z",
+   "latency_ms": 231,
+   "last_checked_at": "2027-01-02T10:32:33Z",
    "last_ok_at": null,
-   "fail_streak": 80,
+   "fail_streak": 81,
    "browser_ok": null,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "iFilmEnglish.ir",
@@ -6587,16 +6587,16 @@
    "active": 0,
    "status": "dead",
    "http_code": 404,
-   "latency_ms": 313,
-   "last_checked_at": "2027-01-01T21:43:39Z",
+   "latency_ms": 200,
+   "last_checked_at": "2027-01-02T10:32:33Z",
    "last_ok_at": null,
-   "fail_streak": 80,
+   "fail_streak": 81,
    "browser_ok": null,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "iFilmPersian.ir",
@@ -6608,16 +6608,16 @@
    "active": 0,
    "status": "dead",
    "http_code": 404,
-   "latency_ms": 387,
-   "last_checked_at": "2027-01-01T21:43:39Z",
+   "latency_ms": 209,
+   "last_checked_at": "2027-01-02T10:32:33Z",
    "last_ok_at": null,
-   "fail_streak": 80,
+   "fail_streak": 81,
    "browser_ok": null,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "iFilmPersian.ir",
@@ -6629,16 +6629,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 200,
-   "latency_ms": 3629,
-   "last_checked_at": "2027-01-01T21:43:43Z",
-   "last_ok_at": "2027-01-01T21:43:43Z",
+   "latency_ms": 3145,
+   "last_checked_at": "2027-01-02T10:32:36Z",
+   "last_ok_at": "2027-01-02T10:32:36Z",
    "fail_streak": 0,
    "browser_ok": 0,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   },
   {
    "channel_id": "icnet3.ca",
@@ -6650,16 +6650,16 @@
    "active": 1,
    "status": "ok",
    "http_code": 206,
-   "latency_ms": 742,
-   "last_checked_at": "2027-01-01T21:43:40Z",
-   "last_ok_at": "2027-01-01T21:43:40Z",
+   "latency_ms": 718,
+   "last_checked_at": "2027-01-02T10:32:34Z",
+   "last_ok_at": "2027-01-02T10:32:34Z",
    "fail_streak": 0,
    "browser_ok": 1,
    "ir_ok": null,
    "ir_status": null,
    "intl_ok": null,
    "intl_status": null,
-   "added_at": "2027-01-01T21:43:08Z"
+   "added_at": "2027-01-02T10:32:07Z"
   }
  ]
 }

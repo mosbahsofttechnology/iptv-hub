@@ -19,8 +19,6 @@ https://tv.iraniancongress.com/stream/tv.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Press_TV_logo.svg/960px-Press_TV_logo.svg.png" tvg-id="PressTV.ir" group-title="ایران • خبری",Press TV
 #EXTVLCOPT:http-referrer=https://www.parsatv.com/
 https://live.presstv.co.uk/hls/presstv.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Press_TV_logo.svg/960px-Press_TV_logo.svg.png" tvg-id="PressTVFrench.ir" group-title="ایران • خبری",Press TV French
-https://live4.presstv.ir/live/smil:presstvfr.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/t5AUthL.png" tvg-id="247BoxTV.ir" group-title="ایران • سرگرمی",247 Box TV
 https://hls.247box.live/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/PexhKwp.png" tvg-id="4UTV.tr" group-title="ایران • سرگرمی",4U TV
@@ -237,8 +235,6 @@ https://player.kalemeh.tv/live/ngrp:kalemeh_all/playlist.m3u8
 https://uni6rtmp.tulix.tv/ucur1/Payvand/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/d/df/Quarntvlogo.png" tvg-id="QuranTV.ir" group-title="ایران • مذهبی",Quran TV
 https://ncdn.telewebion.ir/quran/live/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Jh5ADee.png" tvg-id="RasoulallahTv.ir" group-title="ایران • مذهبی",RasoulallahTv
-https://avr.host247.net/live/rasoulallahtv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/BT7EtfB.png" tvg-id="WiseHumanTv.ir" group-title="ایران • مذهبی",WiseHumanTv
 https://avr.host247.net/live/WiseHumanTv/playlist.m3u8
 #EXTINF:-1 tvg-id="EPlanetTV.ir" group-title="ایران • مستند",EPlanet TV
@@ -287,10 +283,6 @@ https://ncdn.telewebion.ir/pooya/live/playlist.m3u8
 https://hls.afintl.com/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/KXdvPum.png" tvg-id="AmuTV.us" group-title="افغانستان • خبری",Amu TV
 https://jmc-live.ercdn.net/amutv/amutv.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/oxaHaTq.png" tvg-id="TOLOnews.af" group-title="افغانستان • خبری",TOLOnews
-https://hrt-stream.movie.af/live/smil:tolonewstv.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="1TV.af" group-title="افغانستان • عمومی",1TV Afghanistan
-https://hrt-stream.movie.af/live/smil:1tv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="4Afghanistan.fr" group-title="افغانستان • عمومی",4 Afghanistan
 https://4afghls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/nQkLgyn/dunya-naw-tv.png" tvg-id="DunyaNawTV.af" group-title="افغانستان • عمومی",Dunya Naw TV
@@ -304,10 +296,10 @@ https://g5nl6xx5lpq6-hls-live.5centscdn.com/live1234/2621b29e501b445fabf227b0861
 https://rta-tv.akamaized.net/live/SD/RTA-1/RTA/RTA-1.m3u8
 #EXTINF:-1 tvg-logo="https://rta.af/artmedia/2022/12/rta-logo-final-300x185.png" tvg-id="RTAEducation.af" group-title="افغانستان • عمومی",RTA Education
 https://rta-tv.akamaized.net/live/SD/RTA-4/RTA/RTA-4.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/dtzjKfT/Sohail-TV.png" tvg-id="SohailTV.ca" group-title="افغانستان • عمومی",Sohail TV
+https://iptv.sohailtv.com/sohail/playlist/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/edGyj5H.png" tvg-id="TamadonTV.af" group-title="افغانستان • عمومی",Tamadon TV
 https://hls.tamadon.live/hls/stream.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/c/ca/TOLO_TV_logo_2016.png" tvg-id="ToloTV.af" group-title="افغانستان • عمومی",Tolo TV
-https://hrt-stream.movie.af/live/smil:tolotv.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/FkyueH6.png" tvg-id="MaahTV.my" group-title="افغانستان • فیلم",Maah TV
 https://hls.maahtv.live/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/LI30mAt.png" tvg-id="ABNAfghanistan.us" group-title="افغانستان • مذهبی",ABN Afghanistan
